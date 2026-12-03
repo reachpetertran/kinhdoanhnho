@@ -1,39 +1,124 @@
 # 12 ngành đợt đầu. Khi bài trụ cột của ngành được đăng, thêm `slug:` (slug bài tiếng Việt).
+# `plan:` = bài vệ tinh dự kiến của ngành (khung chương trình). Bài nào đăng thì thêm `slug:` vào mục đó.
 # KHÔNG ghi số vốn/biên lợi nhuận ở đây: các con số đó chỉ đăng trong bài, sau khi có báo giá thực tế.
 sectors:
   - code: quan-an
-    name: Quán ăn, quán nhỏ
-    name_en: Small eatery
+    name: "Quán ăn, quán nhỏ"
+    name_en: "Small eatery"
+    plan:
+      - t: "Vốn và điểm hòa vốn quán ăn nhỏ"
+        t_en: "Capital and break-even for a small eatery"
+      - t: "Bán qua ứng dụng giao đồ ăn: phí và tiền lời thật"
+        t_en: "Selling through food delivery apps: fees and real profit"
+      - t: "Bếp tại nhà: giữ vệ sinh, an toàn thực phẩm"
+        t_en: "Cooking at home for sale: hygiene and food safety"
   - code: ca-phe
-    name: Quán cà phê
-    name_en: Coffee shop
+    name: "Quán cà phê"
+    name_en: "Coffee shop"
+    plan:
+      - t: "Kiosk mang đi hay quán ngồi"
+        t_en: "Takeaway kiosk or sit-down café"
+      - t: "Tính giá vốn một ly"
+        t_en: "Working out the cost of one cup"
+      - t: "Thuê mặt bằng làm quán cà phê: điều khoản cần soát"
+        t_en: "Renting premises for a café: clauses to check"
   - code: tap-hoa
-    name: Tạp hóa, cửa hàng nhỏ
-    name_en: Grocery / corner shop
+    name: "Tạp hóa, cửa hàng nhỏ"
+    name_en: "Grocery / corner shop"
+    plan:
+      - t: "Nhập hàng và công nợ với nhà phân phối"
+        t_en: "Buying stock and credit with distributors"
+      - t: "Hàng cận hạn và hàng tồn"
+        t_en: "Near-expiry goods and slow stock"
+      - t: "Máy tính tiền và hóa đơn cho tạp hóa"
+        t_en: "Cash registers and invoices for a grocery"
   - code: ban-online
-    name: Bán hàng online
-    name_en: Selling online
+    name: "Bán hàng online"
+    name_en: "Selling online"
+    plan:
+      - t: "Chọn sàn hay mạng xã hội"
+        t_en: "Marketplace or social media"
+      - t: "Phí sàn và tiền lời thật mỗi đơn"
+        t_en: "Platform fees and real profit per order"
+      - t: "Đổi trả, hoàn hàng và hàng bị bom"
+        t_en: "Returns, refunds and failed deliveries"
   - code: sua-xe
-    name: Tiệm sửa xe máy
-    name_en: Motorbike repair
+    name: "Tiệm sửa xe máy"
+    name_en: "Motorbike repair"
+    plan:
+      - t: "Học nghề và chứng chỉ"
+        t_en: "Training and certificates"
+      - t: "Đồ nghề tối thiểu để mở tiệm"
+        t_en: "Minimum tools to open a workshop"
+      - t: "Xử lý dầu nhớt thải đúng quy định"
+        t_en: "Handling used oil properly"
   - code: spa-toc-nail
-    name: Spa, tóc, nail
-    name_en: Hair, nails, spa
+    name: "Spa, tóc, nail"
+    name_en: "Hair, nails, spa"
+    plan:
+      - t: "Dịch vụ nào cần giấy phép y tế"
+        t_en: "Which services need a health permit"
+      - t: "Hóa chất và an toàn cho thợ, cho khách"
+        t_en: "Chemicals and safety for staff and clients"
+      - t: "Thuê thợ ăn chia: hợp đồng và thuế"
+        t_en: "Commission-based staff: contracts and tax"
   - code: giat-ui
-    name: Giặt ủi
-    name_en: Laundry
+    name: "Giặt ủi"
+    name_en: "Laundry"
+    plan:
+      - t: "Máy gia đình hay máy công nghiệp"
+        t_en: "Household or commercial machines"
+      - t: "Điện, nước và giá thành mỗi ký đồ"
+        t_en: "Power, water and cost per kilo"
+      - t: "Đền bù khi làm hỏng đồ của khách"
+        t_en: "Compensating customers for damaged items"
   - code: nha-tro
-    name: Nhà trọ, phòng cho thuê
-    name_en: Rooms for rent
+    name: "Nhà trọ, phòng cho thuê"
+    name_en: "Rooms for rent"
+    plan:
+      - t: "Diện tích tối thiểu và PCCC cho nhà trọ"
+        t_en: "Minimum room size and fire safety for rental rooms"
+      - t: "Thuế cho thuê phòng"
+        t_en: "Tax on renting out rooms"
+      - t: "Hợp đồng thuê và đăng ký cư trú cho người thuê"
+        t_en: "Tenancy contracts and residence registration for tenants"
   - code: nong-san
-    name: Nông sản, đặc sản
-    name_en: Farm produce and local specialities
+    name: "Nông sản, đặc sản"
+    name_en: "Farm produce and local specialities"
+    plan:
+      - t: "Ghi nhãn và nguồn gốc hàng hóa"
+        t_en: "Labelling and product origin"
+      - t: "Bán đặc sản online: đóng gói và giao hàng tươi"
+        t_en: "Selling specialities online: packing and fresh delivery"
+      - t: "Nông dân tự bán sản phẩm của mình có phải nộp thuế?"
+        t_en: "Do farmers selling their own produce pay tax?"
   - code: gia-su
-    name: Gia sư, lớp học thêm
-    name_en: Tutoring and extra classes
+    name: "Gia sư, lớp học thêm"
+    name_en: "Tutoring and extra classes"
+    plan:
+      - t: "Gia sư tự do có phải đăng ký kinh doanh?"
+        t_en: "Do freelance tutors need to register?"
+      - t: "Mở lớp học thêm tại nhà: thủ tục"
+        t_en: "Running classes at home: procedures"
+      - t: "Định giá buổi học và giữ học viên"
+        t_en: "Pricing lessons and keeping students"
   - code: in-an
-    name: In ấn, photocopy
-    name_en: Printing and photocopying
+    name: "In ấn, photocopy"
+    name_en: "Printing and photocopying"
+    plan:
+      - t: "Máy in, máy photo: mua mới hay mua cũ"
+        t_en: "Printers and copiers: new or second-hand"
+      - t: "Giá thành mỗi trang và chi phí mực"
+        t_en: "Cost per page and ink"
+      - t: "In ấn có cần giấy phép không"
+        t_en: "Do printing services need a licence?"
   - code: giao-hang
-    name: Giao hàng, chở hàng
-    name_en: Delivery
+    name: "Giao hàng, chở hàng"
+    name_en: "Delivery"
+    plan:
+      - t: "Chạy cho ứng dụng hay tự nhận đơn"
+        t_en: "Riding for an app or taking your own orders"
+      - t: "Chi phí xe, xăng và khấu hao"
+        t_en: "Vehicle, fuel and depreciation costs"
+      - t: "Bảo hiểm và an toàn khi chạy xe"
+        t_en: "Insurance and road safety"

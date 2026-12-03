@@ -41,7 +41,7 @@ main{padding-bottom:40px}
 a.card{display:block;text-decoration:none;color:var(--ink)}
 a.card:hover{border-color:var(--brand-2);box-shadow:0 2px 8px rgba(15,76,69,.10)}
 a.card b{color:var(--brand);display:block;margin-bottom:2px}
-.card.soon{opacity:.72;border-style:dashed}
+.card.soon{border-style:dashed;background:#f7f6f2}
 .tag{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:999px;background:var(--accent-bg);color:var(--warn);margin-right:4px}
 .tag.ok{background:var(--ok-bg);color:var(--ok)}
 .tag.chk{background:var(--warn-bg);color:var(--warn)}
@@ -75,3 +75,8 @@ footer a{color:var(--muted)}
 .hero-badge{float:right;width:190px;height:auto;margin:0 0 10px 18px}
 @media (max-width:640px){.hero-badge{float:none;display:block;width:150px;margin:0 auto 12px}}
 .hero::after{content:"";display:block;clear:both}
+.plan{margin:.4em 0 .2em;padding-left:18px;font-size:.9rem;color:var(--muted)}
+.plan li{margin:.1em 0}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px 16px;margin:1em 0}
+.toc ol{margin:.4em 0;padding-left:22px}
+.toc li{margin:.25em 0}

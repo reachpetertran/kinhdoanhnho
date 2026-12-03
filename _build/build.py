@@ -96,7 +96,7 @@ LANGS = {
         t404="Page not found", m404='This page does not exist. Go to the <a href="{home}">home page</a> or the <a href="{cur}">roadmap</a>.',
     ),
 }
-ART = {"vi": load("content/bai", "content/nhap"), "en": load("content/en")}
+ART = {"vi": load("content/bai", "content/nhap"), "en": load("content/en", "content/nhap/en")}
 ART_BY = {k: {a["slug"]: a for a in v} for k, v in ART.items()}
 EN_OF = {a["pair"]: a["slug"] for a in ART["en"] if a.get("pair")}
 SISTERS = [("https://daynentang.com", "Dạy Nền Tảng"), ("https://kynanglamviec.com", "Kỹ Năng Làm Việc"),
@@ -173,9 +173,23 @@ def card(L, a):
     return f'<li><a class="card" href="{art_url(L, a["slug"])}"><b>{e(a["title"])}</b>{t}<span class="muted small">{e(a["short"])}</span></a></li>'
 
 
-def soon_card(L, title, sub=""):
+def soon_card(L, title, sub="", plan=None):
     s = f'<br><span class="muted small">{e(sub)}</span>' if sub else ""
+    if plan:
+        s += '<ul class="plan">' + "".join(f"<li>{e(x)}</li>" for x in plan) + "</ul>"
     return f'<li><div class="card soon"><b>{e(title)}</b>{s}<br><span class="tag">{L["soon"]}</span></div></li>'
+
+
+def lesson_item(L, ls):
+    """Thẻ cho một bài trong khung chương trình: bài đã đăng hoặc 'Sắp có'. Trả (html, đã_đăng)."""
+    slug = local_slug(L, ls["slug"]) if ls.get("slug") else None
+    if slug and ART_BY[L["code"]][slug].get("status") == "published":
+        return card(L, ART_BY[L["code"]][slug]), True
+    return soon_card(L, f(ls, "t", L)), False
+
+
+def all_lessons():
+    return [ls for m in CUR["modules"] for ls in m.get("lessons", [])]
 
 
 def pillar_arts(L, code):
@@ -189,12 +203,13 @@ def pillar_card(L, p):
             f'<span class="muted small">{e(f(p, "short", L))}</span><br>{tag}</a></li>')
 
 
-def sector_card(L, s):
+def sector_card(L, s, show_plan=False):
     slug = local_slug(L, s["slug"]) if s.get("slug") else None
     if slug and ART_BY[L["code"]][slug].get("status") == "published":
         a = ART_BY[L["code"]][slug]
         return f'<li><a class="card" href="{art_url(L, slug)}"><b>{e(f(s, "name", L))}</b><span class="muted small">{e(a["short"])}</span></a></li>'
-    return soon_card(L, f(s, "name", L))
+    plan = [f(x, "t", L) for x in s.get("plan", [])] if show_plan else None
+    return soon_card(L, f(s, "name", L), plan=plan)
 
 
 HOME = {
@@ -242,9 +257,18 @@ def pillars(L):
     page(L, L["p"]["pil"], L["nav"][1], f"<h1>{L['nav'][1]}</h1><p class=lead>{lead}</p><ul class='cards grid'>{''.join(pillar_card(L, p) for p in PILLARS)}</ul>", o["p"]["pil"])
     for p in PILLARS:
         arts = pillar_arts(L, p["code"])
-        inner = "".join(card(L, a) for a in arts) if arts else f'<li><p class="note">{L["empty"]}</p></li>'
+        shown = {a["slug"] for a in arts}
+        inner = "".join(card(L, a) for a in arts)
+        for ls in all_lessons():
+            if ls.get("pillar") != p["code"]:
+                continue
+            h, pub = lesson_item(L, ls)
+            if not pub:
+                inner += h
         if p["code"] == "nganh":
-            inner = "".join(sector_card(L, s) for s in SECTORS)
+            inner += "".join(sector_card(L, s, True) for s in SECTORS)
+        if not inner:
+            inner = f'<li><p class="note">{L["empty"]}</p></li>'
         b = (f'<p class="crumb"><a href="{{{{R}}}}{L["p"]["pil"]}{{{{I}}}}">{L["crumb_pil"]}</a> ›</p><h1>{e(f(p, "name", L))}</h1>'
              f'<p class=lead>{e(f(p, "short", L))}</p><ul class="cards">{inner}</ul>')
         page(L, f'{L["p"]["pil"]}{p["code"]}/', f(p, "name", L), b, f'{o["p"]["pil"]}{p["code"]}/', f(p, "short", L))
@@ -257,7 +281,7 @@ def sectors(L):
             "Các con số vốn là ước tính tham khảo, có ghi thời điểm và khu vực khảo sát.") if vi else (
             "Pick a trade that fits your money, skills and location. Each guide scores capital, risk, competition, skill barrier and growth potential. "
             "Capital figures are rough estimates, with the date and area of the price check.")
-    page(L, L["p"]["sec"], L["nav"][2], f"<h1>{L['nav'][2]}</h1><p class=lead>{lead}</p><ul class='cards grid'>{''.join(sector_card(L, s) for s in SECTORS)}</ul>",
+    page(L, L["p"]["sec"], L["nav"][2], f"<h1>{L['nav'][2]}</h1><p class=lead>{lead}</p><ul class='cards grid'>{''.join(sector_card(L, s, True) for s in SECTORS)}</ul>",
          o["p"]["sec"], "12 ngành kinh doanh nhỏ phổ biến ở Việt Nam: vốn, rủi ro, ai nên làm." if vi else "12 common small-business trades in Vietnam: capital, risk, who should try.")
 
 
@@ -299,31 +323,33 @@ def curriculum(L):
     vi = L["code"] == "vi"
     o = other_of(L)
     done = total = 0
-    parts = []
-    for m in CUR["modules"]:
+    parts, toc = [], []
+    for i, m in enumerate(CUR["modules"], 1):
         items = []
+        n = 0
+        for ls in m.get("lessons", []):
+            h, pub = lesson_item(L, ls)
+            items.append(h)
+            n += 1
+            done += pub
         if m.get("sectors"):
             for s in SECTORS:
-                total += 1
-                c = sector_card(L, s)
-                done += "soon" not in c
+                c = sector_card(L, s, True)
                 items.append(c)
-        for ls in m.get("lessons", []):
-            total += 1
-            slug = local_slug(L, ls["slug"]) if ls.get("slug") else None
-            if slug and ART_BY[L["code"]][slug].get("status") == "published":
-                done += 1
-                items.append(card(L, ART_BY[L["code"]][slug]))
-            else:
-                items.append(soon_card(L, f(ls, "t", L)))
+                n += 1 + len(s.get("plan", []))
+                done += "soon" not in c
+        total += n
         goals = "".join(f"<li>{e(g)}</li>" for g in (m["goals"] if vi else m["goals_en"]))
-        parts.append(f'<h2>{e(f(m, "title", L))}</h2><div class="sum"><b>{L["goals"]}</b><ul>{goals}</ul></div><ul class="cards">{"".join(items)}</ul>')
-    prog = f"Đã đăng {done}/{total} bài." if vi else f"{done} of {total} lessons published."
+        toc.append(f'<li><a href="#p{i}">{e(f(m, "title", L))}</a> <span class="muted small">({n} {L["n_arts"]})</span></li>')
+        parts.append(f'<h2 id="p{i}">{e(f(m, "title", L))}</h2><div class="sum"><b>{L["goals"]}</b><ul>{goals}</ul></div><ul class="cards">{"".join(items)}</ul>')
+    prog = (f"Khung chương trình gồm {total} bài, chia 8 phần. Đã đăng {done}/{total}. Bài mới được đăng dần sau khi kiểm tra nguồn."
+            if vi else f"The full programme has {total} lessons in 8 parts. {done} of {total} published. New lessons go up once their sources are checked.")
+    head = "Khung chương trình" if vi else "Programme outline"
     body = (f"<h1>{L['nav'][0]}</h1><p class=lead>{e(CUR['intro'] if vi else CUR['intro_en'])}</p>"
-            f'<p class="meta">{prog}</p>' + "".join(parts))
+            f'<p class="meta">{prog}</p><nav class="toc" aria-label="{head}"><b>{head}</b><ol>{"".join(toc)}</ol></nav>' + "".join(parts))
     page(L, L["p"]["cur"], L["nav"][0], body, o["p"]["cur"],
-         "Lộ trình tự học mở hộ kinh doanh: thử nhỏ, thủ tục, thuế, bảo hiểm, chọn ngành." if vi
-         else "Step-by-step roadmap for starting a household business in Vietnam.")
+         "Khung chương trình tự học mở hộ kinh doanh: thử nhỏ, giữ tiền, thủ tục, thuế, lao động, chọn ngành, bán hàng, lớn lên." if vi
+         else "Full self-study programme for starting a household business in Vietnam.")
 
 
 ABOUT = {

@@ -1,7 +1,7 @@
 # Mẫu bài kinhdoanhnho.com
 
 Lưu bài tiếng Việt ở `content/bai/<slug>.md`, bài tiếng Anh ở `content/en/<slug-en>.md` (thêm `pair: <slug-viet>`).
-Bài có chủ đề nhạy cảm: để ở `content/nhap/` (không lên GitHub), chờ Peter duyệt.
+Bài nháp (chờ Peter duyệt) và bài nhạy cảm: VI ở `content/nhap/`, EN ở `content/nhap/en/` (không lên GitHub). Duyệt xong thì chuyển sang `content/bai/` và `content/en/`, đổi `status: published`, thêm `slug:` vào mục tương ứng trong `data/lotrinh.yaml`.
 
 ```yaml
 ---

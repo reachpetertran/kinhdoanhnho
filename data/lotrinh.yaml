@@ -1,82 +1,230 @@
-# Lộ trình học theo thứ tự. Bài nào đã đăng thì ghi `slug:` (slug bài tiếng Việt); chưa có thì chỉ ghi t / t_en.
-intro: Đi lần lượt từ ý tưởng đến cửa hàng đầu tiên. Mỗi phần có mục tiêu rõ ràng. Bài nào chưa đăng sẽ ghi "Sắp có".
-intro_en: Go step by step from an idea to your first shop. Each part has a clear goal. Lessons not yet published are marked "Coming soon".
+# KHUNG CHƯƠNG TRÌNH đầy đủ, học theo thứ tự.
+# Mỗi bài: t / t_en (tiêu đề dự kiến), pillar (mã trong data/chude.yaml).
+# Bài nào đã đăng thì thêm `slug:` (slug bài tiếng Việt); chưa có thì hiện "Sắp có".
+# Bài ngành (Phần 6) lấy từ data/nganh.yaml.
+intro: Đi lần lượt từ ý tưởng đến cửa hàng đầu tiên, rồi giữ cho cửa hàng sống được. Mỗi phần có mục tiêu rõ ràng. Bài nào chưa đăng sẽ ghi "Sắp có".
+intro_en: Go step by step from an idea to your first shop, then keep it alive. Each part has a clear goal. Lessons not yet published are marked "Coming soon".
 modules:
-  - title: "Phần 1. Chuẩn bị: thử nhỏ, giữ tiền"
-    title_en: "Part 1. Getting ready: start small, protect your money"
+  - title: "Phần 1. Chuẩn bị: thử nhỏ trước khi bỏ nhiều tiền"
+    title_en: "Part 1. Getting ready: test small before spending big"
     goals:
+      - Tự đánh giá vốn, thời gian và số tiền mình chịu được nếu lỗ.
       - Bán thử một sản phẩm trong 4–8 tuần trước khi thuê mặt bằng.
-      - Tách tiền kinh doanh khỏi tiền nhà và ghi sổ thu chi mỗi ngày.
-      - Tự tính được điểm hòa vốn và số tiền dự phòng cần có.
+      - Tính được lời trên mỗi đơn, điểm hòa vốn và quỹ dự phòng.
     goals_en:
+      - Assess your capital, your time and how much loss you can bear.
       - Test one product for 4–8 weeks before renting a shop.
-      - Keep business money apart from family money and record income and costs every day.
-      - Work out your break-even point and the cash reserve you need.
+      - Work out profit per order, your break-even point and your cash reserve.
     lessons:
+      - t: "Trước khi mở: năm câu tự hỏi về tiền, thời gian và rủi ro"
+        t_en: "Before you start: five questions about money, time and risk"
+        pillar: kiem-chung
       - t: Bán thử trước khi thuê mặt bằng
         t_en: Sell small before you rent a shop
-      - t: "Tách tiền kinh doanh và tiền nhà: quy tắc hai ngăn"
-        t_en: "Business money and family money: the two-pocket rule"
+        pillar: kiem-chung
+      - t: "Hỏi khách đúng cách: đừng hỏi “có mua không”"
+        t_en: "Talking to customers: don't ask “would you buy it?”"
+        pillar: kiem-chung
+      - t: Giá vốn, giá bán và tiền lời trên mỗi đơn
+        t_en: Unit cost, selling price and profit per order
+        pillar: quan-ly-tien
       - t: Tính điểm hòa vốn bằng một bảng tính
         t_en: Work out your break-even point with one table
-  - title: "Phần 2. Mở hộ kinh doanh đúng luật"
-    title_en: "Part 2. Opening a household business legally"
+        pillar: quan-ly-tien
+      - t: "Quỹ dự phòng: cần để riêng bao nhiêu tháng chi phí"
+        t_en: "Cash reserve: how many months of costs to set aside"
+        pillar: quan-ly-tien
+      - t: "Chọn mặt bằng và đọc hợp đồng thuê: điều khoản cần soát"
+        t_en: "Choosing premises and reading the lease: clauses to check"
+        pillar: phap-ly
+
+  - title: "Phần 2. Giữ tiền mỗi ngày"
+    title_en: "Part 2. Keeping your money safe every day"
     goals:
-      - Nộp được hồ sơ đăng ký hộ kinh doanh ở đúng nơi.
-      - Biết ngành của mình có cần giấy phép con hay không.
-      - Tự kiểm tra cửa hàng theo yêu cầu phòng cháy, chữa cháy.
+      - Tách tiền kinh doanh khỏi tiền nhà và tự trả lương cho mình.
+      - Ghi sổ thu chi mỗi ngày trong 10 phút.
+      - Nhận ra khoản vay nguy hiểm trước khi ký.
     goals_en:
-      - File a household business registration at the right office.
-      - Know whether your trade needs an extra permit.
-      - Check your shop against basic fire safety rules.
+      - Keep business money apart from family money and pay yourself a wage.
+      - Keep a simple daily record of income and costs in 10 minutes.
+      - Spot a dangerous loan before you sign.
     lessons:
+      - t: "Tách tiền kinh doanh và tiền nhà: quy tắc hai ngăn"
+        t_en: "Business money and family money: the two-pocket rule"
+        pillar: quan-ly-tien
+      - t: Sổ thu chi 10 phút mỗi ngày
+        t_en: A 10-minute daily cash book
+        pillar: quan-ly-tien
+      - t: Tự trả lương cho mình
+        t_en: Paying yourself a wage
+        pillar: quan-ly-tien
+      - t: Hàng tồn, hàng hỏng và tiền bị “chôn” trong kho
+        t_en: Stock, spoilage and cash tied up on the shelf
+        pillar: quan-ly-tien
+      - t: "Vay vốn kinh doanh: nguồn vay chính thức và dấu hiệu tín dụng đen"
+        t_en: "Borrowing for business: formal lenders and signs of loan sharks"
+        pillar: quan-ly-tien
+
+  - title: "Phần 3. Mở hộ kinh doanh đúng luật"
+    title_en: "Part 3. Opening a household business legally"
+    goals:
+      - Hiểu hộ kinh doanh là gì và ai được đăng ký.
+      - Nộp được hồ sơ đăng ký ở đúng nơi.
+      - Biết ngành của mình có cần giấy phép con, PCCC, an toàn thực phẩm hay không.
+    goals_en:
+      - Understand what a household business is and who may register one.
+      - File the registration at the right office.
+      - Know whether your trade needs extra permits, fire safety or food safety steps.
+    lessons:
+      - t: "Hộ kinh doanh là gì, ai được đăng ký, khác công ty ra sao"
+        t_en: "What a household business is, who can register one, how it differs from a company"
+        pillar: phap-ly
       - t: "Đăng ký hộ kinh doanh sau sáp nhập: nộp ở đâu, cần gì"
         t_en: "Registering a household business after the 2025 reform: where and what"
+        pillar: phap-ly
+      - t: Ngành nghề kinh doanh có điều kiện và giấy phép con
+        t_en: Conditional trades and extra permits
+        pillar: phap-ly
       - t: Phòng cháy, chữa cháy cho cửa hàng tại nhà
         t_en: Fire safety for a shop at home
+        pillar: phap-ly
       - t: Quán ăn nhỏ có cần giấy chứng nhận an toàn thực phẩm?
         t_en: Does a small eatery need a food safety certificate?
-  - title: "Phần 3. Thuế và hóa đơn"
-    title_en: "Part 3. Tax and invoices"
+        pillar: phap-ly
+      - t: "Biển hiệu, vỉa hè, tiếng ồn: những lỗi cửa hàng nhỏ hay gặp"
+        t_en: "Signboards, pavements, noise: common mistakes of small shops"
+        pillar: phap-ly
+      - t: Tạm ngừng, thay đổi, chấm dứt hộ kinh doanh
+        t_en: Pausing, changing or closing a household business
+        pillar: phap-ly
+
+  - title: "Phần 4. Thuế và hóa đơn"
+    title_en: "Part 4. Tax and invoices"
     goals:
       - Biết hộ của mình thuộc mức doanh thu nào và phải làm gì với cơ quan thuế.
-      - Biết khi nào phải dùng hóa đơn điện tử.
-      - Hiểu sàn thương mại điện tử khấu trừ thuế ra sao.
+      - Tự thông báo doanh thu hoặc khai thuế đúng hạn.
+      - Biết khi nào phải dùng hóa đơn điện tử và sàn khấu trừ thuế ra sao.
     goals_en:
       - Know your revenue band and what you must do with the tax office.
-      - Know when e-invoices become compulsory.
-      - Understand how online marketplaces withhold tax.
+      - Report revenue or file tax returns on time.
+      - Know when e-invoices are compulsory and how marketplaces withhold tax.
     lessons:
-      - t: "Thuế hộ kinh doanh từ 2026: ngưỡng doanh thu và việc phải làm"
-        t_en: "Household business tax from 2026: thresholds and what to do"
+      - t: "Thuế hộ kinh doanh từ 2026: ngưỡng 1 tỷ và những việc phải làm"
+        t_en: "Household business tax from 2026: the 1-billion threshold and what to do"
+        pillar: thue
+      - t: Thông báo doanh thu cho hộ dưới 1 tỷ, từng bước
+        t_en: Reporting revenue for businesses under 1 billion, step by step
+        pillar: thue
+      - t: "Hộ trên 1 tỷ: khai thuế theo quý và chọn cách tính thuế"
+        t_en: "Over 1 billion: quarterly returns and choosing a tax method"
+        pillar: thue
+      - t: Hóa đơn điện tử và máy tính tiền cho hộ kinh doanh
+        t_en: E-invoices and cash registers for household businesses
+        pillar: thue
       - t: "Bán trên sàn thương mại điện tử: sàn trừ thuế ra sao, khi nào được hoàn"
         t_en: "Selling on marketplaces: tax withheld by the platform and refunds"
-  - title: "Phần 4. Thuê người và bảo hiểm"
-    title_en: "Part 4. Hiring and social insurance"
+        pillar: thue
+      - t: "Bán qua Facebook, Zalo, livestream: tự khai thuế thế nào"
+        t_en: "Selling via social media and livestreams: declaring tax yourself"
+        pillar: thue
+      - t: "Sổ sách cần giữ: chứng minh doanh thu và chi phí"
+        t_en: "Records to keep: proving revenue and costs"
+        pillar: thue
+      - t: Cho thuê nhà, phòng trọ phải nộp thuế gì
+        t_en: Tax on renting out a house or rooms
+        pillar: thue
+
+  - title: "Phần 5. Thuê người và bảo hiểm"
+    title_en: "Part 5. Hiring and social insurance"
     goals:
-      - Biết khi nào phải ký hợp đồng lao động và đóng BHXH cho nhân viên.
-      - Biết lộ trình BHXH bắt buộc của chủ hộ kinh doanh.
+      - Biết khi nào phải ký hợp đồng lao động và trả lương tối thiểu vùng.
+      - Biết khi nào phải đóng BHXH cho nhân viên và lộ trình BHXH của chủ hộ.
+      - Giữ an toàn cho mình và người làm trong cửa hàng.
     goals_en:
-      - Know when you must sign an employment contract and pay social insurance for staff.
-      - Know the timeline for compulsory social insurance for business owners.
+      - Know when you must sign an employment contract and pay the regional minimum wage.
+      - Know when staff social insurance is compulsory and the timeline for owners.
+      - Keep yourself and your staff safe at work.
     lessons:
-      - t: Chủ hộ kinh doanh có phải đóng BHXH không?
-        t_en: Must a household business owner pay social insurance?
-  - title: "Phần 5. Chọn ngành phù hợp với mình"
-    title_en: "Part 5. Choosing a trade that fits you"
+      - t: "Thuê người làm: hợp đồng, thử việc, lương tối thiểu vùng"
+        t_en: "Hiring staff: contracts, probation, regional minimum wage"
+        pillar: lao-dong
+      - t: Đóng BHXH cho nhân viên khi nào là bắt buộc
+        t_en: When staff social insurance is compulsory
+        pillar: lao-dong
+      - t: "Chủ hộ kinh doanh có phải đóng BHXH? Lộ trình đến 2029"
+        t_en: "Must a household business owner pay social insurance? Timeline to 2029"
+        pillar: lao-dong
+      - t: "Nhờ người nhà phụ, nhận người dưới 18 tuổi: luật nói gì"
+        t_en: "Family helpers and workers under 18: what the law says"
+        pillar: lao-dong
+      - t: An toàn khi làm việc trong cửa hàng nhỏ
+        t_en: Workplace safety in a small shop
+        pillar: lao-dong
+
+  - title: "Phần 6. Chọn ngành phù hợp với mình"
+    title_en: "Part 6. Choosing a trade that fits you"
     goals:
       - So sánh được 2–3 ngành theo vốn, rủi ro, kỹ năng và cạnh tranh.
       - Chọn được ngành hợp với vốn, kỹ năng và nơi mình sống.
     goals_en:
       - Compare 2–3 trades by capital, risk, skills and competition.
       - Pick a trade that fits your money, skills and where you live.
-    sectors: true
-  - title: "Phần 6. Lớn lên"
-    title_en: "Part 6. Growing"
-    goals:
-      - Biết dấu hiệu nên chuyển từ hộ kinh doanh lên công ty.
-    goals_en:
-      - Recognise when to move from a household business to a company.
     lessons:
+      - t: "Cách đọc bảng điểm ngành: vốn, rủi ro, cạnh tranh, kỹ năng, mở rộng"
+        t_en: "How to read the sector scorecard: capital, risk, competition, skills, growth"
+        pillar: nganh
+    sectors: true
+
+  - title: "Phần 7. Bán hàng và giữ khách"
+    title_en: "Part 7. Selling and keeping customers"
+    goals:
+      - Định giá bán đủ bù chi phí, không chỉ nhìn giá đối thủ.
+      - Quảng bá với chi phí thấp và giữ được khách quen.
+      - Xử lý khiếu nại, đổi trả đúng luật bảo vệ người tiêu dùng.
+    goals_en:
+      - Set prices that cover your costs, not just copy competitors.
+      - Promote at low cost and keep regular customers.
+      - Handle complaints and returns in line with consumer law.
+    lessons:
+      - t: "Định giá bán: đừng chỉ nhìn giá đối thủ"
+        t_en: "Pricing: don't just copy your competitors"
+        pillar: kiem-chung
+      - t: Quảng bá chi phí thấp cho cửa hàng nhỏ
+        t_en: Low-cost promotion for a small shop
+        pillar: kiem-chung
+      - t: Giữ khách quen quan trọng hơn tìm khách mới
+        t_en: Keeping regulars matters more than finding new customers
+        pillar: kiem-chung
+      - t: "Khiếu nại, đổi trả: quyền của khách và nghĩa vụ của bạn"
+        t_en: "Complaints and returns: customer rights and your duties"
+        pillar: phap-ly
+
+  - title: "Phần 8. Lớn lên hoặc dừng đúng lúc"
+    title_en: "Part 8. Growing, or stopping at the right time"
+    goals:
+      - Nhận ra dấu hiệu đang lỗ thật dù vẫn có tiền trong két.
+      - Biết khi nào nên mở thêm điểm bán hoặc chuyển lên công ty.
+      - Biết cách đóng cửa gọn gàng nếu làm ăn không được.
+    goals_en:
+      - Spot real losses even when there is cash in the till.
+      - Know when to open a second outlet or become a company.
+      - Know how to close properly if the business does not work.
+    lessons:
+      - t: Dấu hiệu cửa hàng đang lỗ thật
+        t_en: Signs your shop is really losing money
+        pillar: phat-trien
+      - t: Khi nào nên mở thêm điểm bán
+        t_en: When to open a second outlet
+        pillar: phat-trien
       - t: "Hộ kinh doanh hay công ty TNHH: khi nào nên chuyển?"
         t_en: "Household business or limited company: when to switch?"
+        pillar: phat-trien
+      - t: Chuyển hộ kinh doanh thành doanh nghiệp, từng bước
+        t_en: Converting a household business into a company, step by step
+        pillar: phat-trien
+      - t: "Đóng cửa đúng cách: thuế, hợp đồng, nợ còn lại"
+        t_en: "Closing properly: tax, contracts and remaining debts"
+        pillar: phat-trien
+      - t: Nhật ký thay đổi pháp luật cho hộ kinh doanh
+        t_en: Legal change log for household businesses
+        pillar: phat-trien
