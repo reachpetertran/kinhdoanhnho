@@ -17,7 +17,7 @@ from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 
-DEFAULT = "A"
+DEFAULT = "C"
 HERE = Path(__file__).resolve().parent
 FONT = TTFont("/usr/share/fonts/opentype/inter/Inter-Bold.otf")
 GS, CMAP = FONT.getGlyphSet(), FONT.getBestCmap()
