@@ -1,0 +1,5 @@
+preview/
+__pycache__/
+*.pyc
+content/nhap/
+_build/art/phuong-an/

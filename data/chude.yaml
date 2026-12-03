@@ -1,0 +1,38 @@
+# 7 trụ cột nội dung. status: active (đã có bài) | soon (đang biên soạn)
+# Số bài tự đếm theo trường `pillar` trong front matter của bài.
+pillars:
+  - code: phap-ly
+    name: Pháp lý hộ kinh doanh
+    short: Đăng ký ở đâu, giấy tờ gì, giấy phép con, PCCC, an toàn thực phẩm, mức phạt thường gặp.
+    name_en: Household business law
+    short_en: Where and how to register, permits, fire safety, food safety, common fines.
+  - code: thue
+    name: Thuế và hóa đơn
+    short: Thuế hộ kinh doanh từ 2026, ngưỡng doanh thu, khai thuế, hóa đơn điện tử, thuế bán hàng online.
+    name_en: Tax and invoices
+    short_en: Household business tax from 2026, revenue thresholds, filing, e-invoices, online selling tax.
+  - code: quan-ly-tien
+    name: Quản lý tiền
+    short: Tách tiền kinh doanh và tiền nhà, sổ thu chi, điểm hòa vốn, quỹ dự phòng.
+    name_en: Managing money
+    short_en: Separating business and family money, simple bookkeeping, break-even, cash reserve.
+  - code: kiem-chung
+    name: Kiểm chứng ý tưởng
+    short: Bán thử trước khi thuê mặt bằng, hỏi khách đúng cách, tính lời trên mỗi đơn.
+    name_en: Testing your idea
+    short_en: Sell small before renting a shop, talk to customers, profit per order.
+  - code: nganh
+    name: Phân tích ngành nghề
+    short: 12 ngành phổ biến – vốn, chi phí, kỹ năng, rủi ro, lý do thất bại, ai nên làm.
+    name_en: Sector guides
+    short_en: 12 common trades – capital, costs, skills, risks, why shops fail, who should try.
+  - code: lao-dong
+    name: Thuê người và bảo hiểm
+    short: Hợp đồng lao động, BHXH cho nhân viên và cho chủ hộ.
+    name_en: Hiring and social insurance
+    short_en: Employment contracts, social insurance for staff and for the owner.
+  - code: phat-trien
+    name: Lớn lên và cập nhật luật
+    short: Khi nào chuyển từ hộ kinh doanh lên công ty; nhật ký thay đổi pháp luật.
+    name_en: Growing and legal updates
+    short_en: When to move from a household business to a company; log of legal changes.

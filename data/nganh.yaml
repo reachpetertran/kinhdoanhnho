@@ -1,0 +1,39 @@
+# 12 ngành đợt đầu. Khi bài trụ cột của ngành được đăng, thêm `slug:` (slug bài tiếng Việt).
+# KHÔNG ghi số vốn/biên lợi nhuận ở đây: các con số đó chỉ đăng trong bài, sau khi có báo giá thực tế.
+sectors:
+  - code: quan-an
+    name: Quán ăn, quán nhỏ
+    name_en: Small eatery
+  - code: ca-phe
+    name: Quán cà phê
+    name_en: Coffee shop
+  - code: tap-hoa
+    name: Tạp hóa, cửa hàng nhỏ
+    name_en: Grocery / corner shop
+  - code: ban-online
+    name: Bán hàng online
+    name_en: Selling online
+  - code: sua-xe
+    name: Tiệm sửa xe máy
+    name_en: Motorbike repair
+  - code: spa-toc-nail
+    name: Spa, tóc, nail
+    name_en: Hair, nails, spa
+  - code: giat-ui
+    name: Giặt ủi
+    name_en: Laundry
+  - code: nha-tro
+    name: Nhà trọ, phòng cho thuê
+    name_en: Rooms for rent
+  - code: nong-san
+    name: Nông sản, đặc sản
+    name_en: Farm produce and local specialities
+  - code: gia-su
+    name: Gia sư, lớp học thêm
+    name_en: Tutoring and extra classes
+  - code: in-an
+    name: In ấn, photocopy
+    name_en: Printing and photocopying
+  - code: giao-hang
+    name: Giao hàng, chở hàng
+    name_en: Delivery

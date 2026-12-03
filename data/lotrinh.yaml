@@ -1,0 +1,82 @@
+# Lộ trình học theo thứ tự. Bài nào đã đăng thì ghi `slug:` (slug bài tiếng Việt); chưa có thì chỉ ghi t / t_en.
+intro: Đi lần lượt từ ý tưởng đến cửa hàng đầu tiên. Mỗi phần có mục tiêu rõ ràng. Bài nào chưa đăng sẽ ghi "Sắp có".
+intro_en: Go step by step from an idea to your first shop. Each part has a clear goal. Lessons not yet published are marked "Coming soon".
+modules:
+  - title: "Phần 1. Chuẩn bị: thử nhỏ, giữ tiền"
+    title_en: "Part 1. Getting ready: start small, protect your money"
+    goals:
+      - Bán thử một sản phẩm trong 4–8 tuần trước khi thuê mặt bằng.
+      - Tách tiền kinh doanh khỏi tiền nhà và ghi sổ thu chi mỗi ngày.
+      - Tự tính được điểm hòa vốn và số tiền dự phòng cần có.
+    goals_en:
+      - Test one product for 4–8 weeks before renting a shop.
+      - Keep business money apart from family money and record income and costs every day.
+      - Work out your break-even point and the cash reserve you need.
+    lessons:
+      - t: Bán thử trước khi thuê mặt bằng
+        t_en: Sell small before you rent a shop
+      - t: "Tách tiền kinh doanh và tiền nhà: quy tắc hai ngăn"
+        t_en: "Business money and family money: the two-pocket rule"
+      - t: Tính điểm hòa vốn bằng một bảng tính
+        t_en: Work out your break-even point with one table
+  - title: "Phần 2. Mở hộ kinh doanh đúng luật"
+    title_en: "Part 2. Opening a household business legally"
+    goals:
+      - Nộp được hồ sơ đăng ký hộ kinh doanh ở đúng nơi.
+      - Biết ngành của mình có cần giấy phép con hay không.
+      - Tự kiểm tra cửa hàng theo yêu cầu phòng cháy, chữa cháy.
+    goals_en:
+      - File a household business registration at the right office.
+      - Know whether your trade needs an extra permit.
+      - Check your shop against basic fire safety rules.
+    lessons:
+      - t: "Đăng ký hộ kinh doanh sau sáp nhập: nộp ở đâu, cần gì"
+        t_en: "Registering a household business after the 2025 reform: where and what"
+      - t: Phòng cháy, chữa cháy cho cửa hàng tại nhà
+        t_en: Fire safety for a shop at home
+      - t: Quán ăn nhỏ có cần giấy chứng nhận an toàn thực phẩm?
+        t_en: Does a small eatery need a food safety certificate?
+  - title: "Phần 3. Thuế và hóa đơn"
+    title_en: "Part 3. Tax and invoices"
+    goals:
+      - Biết hộ của mình thuộc mức doanh thu nào và phải làm gì với cơ quan thuế.
+      - Biết khi nào phải dùng hóa đơn điện tử.
+      - Hiểu sàn thương mại điện tử khấu trừ thuế ra sao.
+    goals_en:
+      - Know your revenue band and what you must do with the tax office.
+      - Know when e-invoices become compulsory.
+      - Understand how online marketplaces withhold tax.
+    lessons:
+      - t: "Thuế hộ kinh doanh từ 2026: ngưỡng doanh thu và việc phải làm"
+        t_en: "Household business tax from 2026: thresholds and what to do"
+      - t: "Bán trên sàn thương mại điện tử: sàn trừ thuế ra sao, khi nào được hoàn"
+        t_en: "Selling on marketplaces: tax withheld by the platform and refunds"
+  - title: "Phần 4. Thuê người và bảo hiểm"
+    title_en: "Part 4. Hiring and social insurance"
+    goals:
+      - Biết khi nào phải ký hợp đồng lao động và đóng BHXH cho nhân viên.
+      - Biết lộ trình BHXH bắt buộc của chủ hộ kinh doanh.
+    goals_en:
+      - Know when you must sign an employment contract and pay social insurance for staff.
+      - Know the timeline for compulsory social insurance for business owners.
+    lessons:
+      - t: Chủ hộ kinh doanh có phải đóng BHXH không?
+        t_en: Must a household business owner pay social insurance?
+  - title: "Phần 5. Chọn ngành phù hợp với mình"
+    title_en: "Part 5. Choosing a trade that fits you"
+    goals:
+      - So sánh được 2–3 ngành theo vốn, rủi ro, kỹ năng và cạnh tranh.
+      - Chọn được ngành hợp với vốn, kỹ năng và nơi mình sống.
+    goals_en:
+      - Compare 2–3 trades by capital, risk, skills and competition.
+      - Pick a trade that fits your money, skills and where you live.
+    sectors: true
+  - title: "Phần 6. Lớn lên"
+    title_en: "Part 6. Growing"
+    goals:
+      - Biết dấu hiệu nên chuyển từ hộ kinh doanh lên công ty.
+    goals_en:
+      - Recognise when to move from a household business to a company.
+    lessons:
+      - t: "Hộ kinh doanh hay công ty TNHH: khi nào nên chuyển?"
+        t_en: "Household business or limited company: when to switch?"
