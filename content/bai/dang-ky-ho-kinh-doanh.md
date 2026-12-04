@@ -115,7 +115,7 @@ Chị Lan mở quán cơm tấm tại nhà, vốn 60 triệu đồng.
 
 - ☐ Kiểm tra mình có thuộc diện không cần đăng ký không (mục 2).
 - ☐ Chọn tên hộ kinh doanh, không trùng ý "công ty", "doanh nghiệp".
-- ☐ Xác định ngành nghề. Ngành có điều kiện thì tìm hiểu giấy phép con trước.
+- ☐ Xác định ngành nghề. Ngành có điều kiện thì tìm hiểu [giấy phép con](/bai/nganh-nghe-co-dieu-kien/) trước.
 - ☐ Kích hoạt tài khoản định danh điện tử VNeID nếu muốn nộp online (hỏi xã mức tài khoản cần có). **[Cần kiểm chứng]**
 - ☐ Hỏi xã: lệ phí bao nhiêu, nộp ở đâu.
 - ☐ Điền Mẫu số 1, nộp hồ sơ, lưu biên nhận.
@@ -124,7 +124,7 @@ Chị Lan mở quán cơm tấm tại nhà, vốn 60 triệu đồng.
 ## 8. Rủi ro và lỗi thường gặp
 
 - **Đăng ký hộ thứ hai đứng tên mình.** Không được phép. Muốn mở thêm điểm bán, hỏi xã cách đăng ký thêm địa điểm kinh doanh. **[Cần kiểm chứng]**
-- **Nghĩ đăng ký xong là đủ.** Ngành ăn uống, cầm đồ, karaoke, thuốc… có thể cần thêm giấy phép con, PCCC, an toàn thực phẩm.
+- **Nghĩ đăng ký xong là đủ.** Ngành ăn uống, cầm đồ, karaoke, thuốc… có thể cần thêm [giấy phép con](/bai/nganh-nghe-co-dieu-kien/), [PCCC](/bai/pccc-cua-hang-tai-nha/), [an toàn thực phẩm](/bai/an-toan-thuc-pham-quan-an/).
 - **Quên rằng chủ hộ chịu trách nhiệm bằng toàn bộ tài sản.** Nợ của quán có thể ảnh hưởng nhà, xe của bạn.
 - **Không đăng ký dù thuộc diện phải đăng ký.** Có thể bị xử phạt hành chính. Mức phạt cụ thể theo Nghị định 122/2021/NĐ-CP: **[Cần kiểm chứng]** tình trạng hiệu lực.
 - **Đọc hướng dẫn cũ** ghi "nộp ở Phòng Tài chính – Kế hoạch cấp huyện". Đó là quy định trước 01/7/2025.

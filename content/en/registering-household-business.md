@@ -118,7 +118,7 @@ Ms Lan opens a broken-rice stall at home with VND 60 million capital.
 
 - ☐ Check whether you are exempt from registration (section 2).
 - ☐ Choose a business name without “company” or “enterprise”.
-- ☐ Decide your business lines. For conditional lines, learn about extra permits first.
+- ☐ Decide your business lines. For conditional lines, learn about [extra permits](/en/articles/conditional-trades-permits/) first.
 - ☐ Activate your VNeID account to file online (ask which account level is needed). **[To be verified]**
 - ☐ Ask the commune about the fee and where to file.
 - ☐ Fill in Form No. 1, file it and keep the receipt.
@@ -127,7 +127,7 @@ Ms Lan opens a broken-rice stall at home with VND 60 million capital.
 ## 8. Risks and common mistakes
 
 - **Registering a second household business in your name.** Not allowed. To add an outlet, ask the commune how to register an extra business location. **[To be verified]**
-- **Thinking registration is enough.** Food service, pawnshops, karaoke, pharmacies and others may need extra permits, fire safety and food safety steps.
+- **Thinking registration is enough.** Food service, pawnshops, karaoke, pharmacies and others may need [extra permits](/en/articles/conditional-trades-permits/), [fire safety](/en/articles/fire-safety-shop-at-home/) and [food safety](/en/articles/food-safety-small-eatery/) steps.
 - **Forgetting unlimited liability.** Shop debts can reach your house and vehicle.
 - **Not registering when required.** Administrative fines may apply. Amounts under Decree 122/2021/ND-CP: **[To be verified]** whether still in force.
 - **Following old guides** that say “file at the district Finance–Planning Office”. That was before 1 July 2025.

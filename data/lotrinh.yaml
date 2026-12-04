@@ -89,6 +89,7 @@ modules:
       - Know whether your trade needs extra permits, fire safety or food safety steps.
     lessons:
       - t: "Hộ kinh doanh là gì, ai được đăng ký, khác công ty ra sao"
+        slug: ho-kinh-doanh-va-cong-ty
         t_en: "What a household business is, who can register one, how it differs from a company"
         pillar: phap-ly
       - t: "Đăng ký hộ kinh doanh sau sáp nhập: nộp ở đâu, cần gì"
@@ -96,18 +97,23 @@ modules:
         t_en: "Registering a household business after the 2025 reform: where and what"
         pillar: phap-ly
       - t: Ngành nghề kinh doanh có điều kiện và giấy phép con
+        slug: nganh-nghe-co-dieu-kien
         t_en: Conditional trades and extra permits
         pillar: phap-ly
       - t: Phòng cháy, chữa cháy cho cửa hàng tại nhà
+        slug: pccc-cua-hang-tai-nha
         t_en: Fire safety for a shop at home
         pillar: phap-ly
       - t: Quán ăn nhỏ có cần giấy chứng nhận an toàn thực phẩm?
+        slug: an-toan-thuc-pham-quan-an
         t_en: Does a small eatery need a food safety certificate?
         pillar: phap-ly
       - t: "Biển hiệu, vỉa hè, tiếng ồn: những lỗi cửa hàng nhỏ hay gặp"
+        slug: bien-hieu-via-he-tieng-on
         t_en: "Signboards, pavements, noise: common mistakes of small shops"
         pillar: phap-ly
       - t: Tạm ngừng, thay đổi, chấm dứt hộ kinh doanh
+        slug: tam-ngung-thay-doi-cham-dut
         t_en: Pausing, changing or closing a household business
         pillar: phap-ly
 
