@@ -209,7 +209,8 @@ def plan_items(L, s):
     for x in s.get("plan", []):
         sl = local_slug(L, x["slug"]) if x.get("slug") else None
         if sl and ART_BY[L["code"]][sl].get("status") == "published":
-            out.append(f'<li><a href="{art_url(L, sl)}">{e(ART_BY[L["code"]][sl]["title"])}</a></li>')
+            href = art_url(L, sl) + (f'#{x["anchor"]}' if x.get("anchor") else "")
+            out.append(f'<li><a href="{href}">{e(f(x, "t", L))}</a></li>')
             pub += 1
         else:
             out.append(f'<li>{e(f(x, "t", L))} <span class="tag">{L["soon"]}</span></li>')

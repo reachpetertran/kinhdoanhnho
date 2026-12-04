@@ -36,10 +36,13 @@ sectors:
     name_en: "Grocery / corner shop"
     plan:
       - t: "Nhập hàng và công nợ với nhà phân phối"
+        slug: nhap-hang-cong-no-tap-hoa
         t_en: "Buying stock and credit with distributors"
       - t: "Hàng cận hạn và hàng tồn"
+        slug: hang-can-han-hang-ton-tap-hoa
         t_en: "Near-expiry goods and slow stock"
       - t: "Máy tính tiền và hóa đơn cho tạp hóa"
+        slug: may-tinh-tien-hoa-don-tap-hoa
         t_en: "Cash registers and invoices for a grocery"
   - code: ban-online
     slug: nganh-ban-hang-online
@@ -47,10 +50,13 @@ sectors:
     name_en: "Selling online"
     plan:
       - t: "Chọn sàn hay mạng xã hội"
+        slug: chon-san-hay-mang-xa-hoi
         t_en: "Marketplace or social media"
       - t: "Phí sàn và tiền lời thật mỗi đơn"
+        slug: phi-san-loi-that-moi-don
         t_en: "Platform fees and real profit per order"
       - t: "Đổi trả, hoàn hàng và hàng bị bom"
+        slug: doi-tra-hoan-hang-bom-hang
         t_en: "Returns, refunds and failed deliveries"
   - code: sua-xe
     slug: nganh-sua-xe-may
@@ -93,6 +99,7 @@ sectors:
       - t: "Diện tích tối thiểu và PCCC cho nhà trọ"
         t_en: "Minimum room size and fire safety for rental rooms"
       - t: "Thuế cho thuê phòng"
+        slug: thue-cho-thue-nha-phong-tro  # trỏ sang bài có sẵn (order 27), không viết bài riêng
         t_en: "Tax on renting out rooms"
       - t: "Hợp đồng thuê và đăng ký cư trú cho người thuê"
         t_en: "Tenancy contracts and residence registration for tenants"
@@ -106,6 +113,8 @@ sectors:
       - t: "Bán đặc sản online: đóng gói và giao hàng tươi"
         t_en: "Selling specialities online: packing and fresh delivery"
       - t: "Nông dân tự bán sản phẩm của mình có phải nộp thuế?"
+        slug: nganh-nong-san-dac-san  # trỏ sang mục 2 của bài trụ cột
+        anchor: tu-trong-hay-mua-lai
         t_en: "Do farmers selling their own produce pay tax?"
   - code: gia-su
     slug: nganh-gia-su-lop-hoc-them

@@ -17,6 +17,7 @@ legal:
   - "Decree 37/2026/ND-CP guiding the Law on Product and Goods Quality, issued and effective 23/01/2026; Article 42 (mandatory label content) – in force"
   - "Decree 15/2018/ND-CP guiding the Food Safety Law – applied; Decree 46/2026/ND-CP (including food labelling, Articles 31–32) suspended since 06/04/2026"
   - "Decree 68/2026/ND-CP, issued and effective 05/03/2026; Decree 141/2026/ND-CP applied from 01/01/2026: households with annual revenue of VND 1 billion or less pay no VAT or PIT – in force"
+  - "Decree 168/2025/ND-CP on business registration, issued 30/06/2025, effective 01/07/2025: Article 82(3) (farming, forestry and fishing households need not register) – in force, amended by Decree 296/2026/ND-CP"
 sources:
   - t: "VietNamNet – Do households reselling farmers' produce pay VAT? (Vietnamese)"
     u: https://vietnamnet.vn/ho-kinh-doanh-ban-nong-san-mua-cua-nong-dan-co-chiu-thue-gia-tri-gia-tang-2465823.html
@@ -50,13 +51,13 @@ upcoming: |
 | **Suits** | People with genuine sources back home who know the growers and pack carefully |
 | **Does not suit** | People who just buy from wholesale markets and undercut others |
 
-## 2. Own harvest or buying to resell?
+## 2. Own harvest or buying to resell? {#tu-trong-hay-mua-lai}
 
 | | Grow/raise and sell yourself | Buy from farmers to resell |
 |---|---|---|
 | VAT | Unprocessed or simply pre-processed: **not subject to VAT** **[Verified]** | **Subject to tax** under household rules **[Verified]** |
 | VND 1 billion threshold | **[To be verified]** for farmers selling their own produce | ≤ VND 1 billion: no VAT or PIT **[Verified]** |
-| Household registration | **[To be verified]** at the commune | Advisable |
+| Household registration | Farming, forestry and fishing households need not register (Article 82(3), Decree 168/2025) **[Verified]**. If you open a shop or sell regularly, ask the commune | Advisable |
 
 **Simple pre-processing** means cleaning, sun- or machine-drying, sorting and basic packing. Turning produce into a different product (jam, sausage, liquor, cakes) is **processing**. **[Expert judgement]** Exact boundary: **[To be verified]** with the tax office.
 

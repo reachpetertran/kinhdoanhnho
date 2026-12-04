@@ -16,6 +16,7 @@ legal:
   - "Nghị định 37/2026/NĐ-CP hướng dẫn Luật Chất lượng sản phẩm, hàng hóa, ban hành và hiệu lực 23/01/2026; Điều 42 (nội dung bắt buộc trên nhãn) – còn hiệu lực"
   - "Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm – đang áp dụng; Nghị định 46/2026/NĐ-CP (gồm quy định ghi nhãn thực phẩm Điều 31, 32) tạm ngưng hiệu lực từ 06/04/2026"
   - "Nghị định 68/2026/NĐ-CP, ban hành và hiệu lực 05/03/2026; Nghị định 141/2026/NĐ-CP áp dụng từ 01/01/2026: hộ kinh doanh doanh thu từ 1 tỷ đồng/năm trở xuống không nộp thuế GTGT, TNCN – còn hiệu lực"
+  - "Nghị định 168/2025/NĐ-CP về đăng ký doanh nghiệp, ban hành 30/06/2025, hiệu lực 01/07/2025: khoản 3 Điều 82 (hộ sản xuất nông, lâm, ngư nghiệp không bắt buộc đăng ký hộ kinh doanh) – còn hiệu lực, đã được sửa đổi bởi Nghị định 296/2026/NĐ-CP"
 sources:
   - t: "VietNamNet – Hộ kinh doanh bán nông sản mua của nông dân có chịu thuế GTGT"
     u: https://vietnamnet.vn/ho-kinh-doanh-ban-nong-san-mua-cua-nong-dan-co-chiu-thue-gia-tri-gia-tang-2465823.html
@@ -49,7 +50,7 @@ upcoming: |
 | **Hợp với** | Người có nguồn hàng quê nhà, quen nông dân, chịu khó đóng gói |
 | **Không hợp với** | Người chỉ định mua hàng chợ đầu mối rồi bán lại giá rẻ |
 
-## 2. Tự trồng bán hay mua đi bán lại?
+## 2. Tự trồng bán hay mua đi bán lại? {#tu-trong-hay-mua-lai}
 
 Đây là điểm khác biệt quan trọng nhất về thuế.
 
@@ -57,7 +58,7 @@ upcoming: |
 |---|---|---|
 | Thuế GTGT | Sản phẩm chưa chế biến hoặc chỉ sơ chế thông thường: **không chịu thuế** **[Đã xác nhận]** | **Vẫn chịu thuế** theo quy tắc hộ kinh doanh **[Đã xác nhận]** |
 | Ngưỡng 1 tỷ | **[Cần kiểm chứng]** cách tính với nông dân tự bán | Doanh thu từ 1 tỷ trở xuống không nộp thuế GTGT, TNCN **[Đã xác nhận]** |
-| Đăng ký hộ kinh doanh | **[Cần kiểm chứng]** tại UBND xã | Nên đăng ký |
+| Đăng ký hộ kinh doanh | Hộ sản xuất nông, lâm, ngư nghiệp không bắt buộc (k3 Điều 82 Nghị định 168/2025) **[Đã xác nhận]**. Mở cửa hàng, bán thường xuyên thì hỏi UBND xã | Nên đăng ký |
 
 **"Sơ chế thông thường"** là làm sạch, phơi, sấy khô, phân loại, đóng gói đơn giản. Làm thành sản phẩm khác (mứt, chả, rượu, bánh) là **chế biến**. **[Đánh giá chuyên môn]** Ranh giới cụ thể: **[Cần kiểm chứng]** theo hướng dẫn của cơ quan thuế.
 
