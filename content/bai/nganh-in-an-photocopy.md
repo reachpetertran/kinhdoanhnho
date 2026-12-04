@@ -6,7 +6,7 @@ title: "Ngành in ấn, photocopy: vốn, rủi ro, ai nên làm"
 short: Tiệm photocopy, in nhanh cần máy móc vừa phải và vị trí gần trường học, cơ quan. Hoạt động in là ngành có điều kiện. Tiệm photocopy phải khai báo hoạt động, máy photocopy màu phải đăng ký. Bài này tính giá thành mỗi trang và nêu các việc phải làm.
 pillar: nganh
 sector: in-an
-checked: 04/12/2026
+checked: 05/12/2026
 summary:
   - Tiệm photocopy, in nhanh hợp với vị trí gần trường học, cơ quan, bệnh viện. Lời mỗi trang nhỏ, sống nhờ số lượng. Bảng điểm của trang - 14/25.
   - Hoạt động in là ngành có điều kiện. Hộ kinh doanh dịch vụ photocopy phải khai báo hoạt động với cơ quan nhà nước. Máy photocopy màu phải đăng ký trước khi dùng.
@@ -62,7 +62,7 @@ upcoming: |
 
 Hoạt động in là ngành sản xuất, kinh doanh có điều kiện (Điều 3 Nghị định 60/2014). **[Đã xác nhận]**
 
-## 3. Khai báo và đăng ký
+## 3. Khai báo và đăng ký {#khai-bao-va-dang-ky}
 
 - **Khai báo hoạt động photocopy:** dùng tờ khai theo mẫu, nộp cho cơ quan nhà nước được giao quản lý. Khi thay đổi thông tin phải khai báo lại trong thời hạn quy định. **[Đã xác nhận]**
 - **Nơi nộp:** văn bản cũ ghi UBND cấp huyện. Từ 01/7/2025 không còn cấp huyện. **[Cần kiểm chứng]** nơi nộp hiện tại: UBND xã hay Sở Văn hóa.
@@ -84,6 +84,8 @@ Trang **chưa khảo sát báo giá**. Bảng là **ví dụ giả định**.
 | **Quỹ dự phòng** (sửa máy) | 10 triệu | |
 | **Tổng** | **89 triệu** | Chưa gồm tiền thuê, chưa có máy màu |
 
+Chọn máy mới, máy cũ hay thuê máy: xem [mua máy mới hay máy cũ](/bai/may-in-photocopy-moi-hay-cu/).
+
 ## 5. Giá thành mỗi trang
 
 ### Cách tính (ví dụ giả định)
@@ -99,6 +101,8 @@ Trang **chưa khảo sát báo giá**. Bảng là **ví dụ giả định**.
 | **Lời gộp** | **250 đ/trang** |
 
 Chi phí cố định (công chủ tiệm 8 triệu, thuê chỗ 4 triệu) = 12 triệu/tháng. Số trang hòa vốn = 12.000.000 ÷ 250 = **48.000 trang/tháng**, khoảng **1.850 trang/ngày** (26 ngày). **[Suy luận]** Tiệm cần thêm dịch vụ lời cao hơn: in màu, đóng gáy, ép plastic, scan, đánh máy.
+
+Cách đo giá thành bằng bộ đếm máy và chọn loại mực: xem [giá thành mỗi trang và chi phí mực](/bai/gia-thanh-moi-trang-chi-phi-muc/).
 
 **Thuế:** dịch vụ photocopy là dịch vụ. Cả năm từ 1 tỷ trở xuống, không nộp thuế GTGT, TNCN. Trên 1 tỷ, tỷ lệ phụ thuộc dịch vụ có gắn với hàng hóa hay không. **[Cần kiểm chứng]** – xem [bài thuế 2026](/bai/thue-ho-kinh-doanh-2026/).
 

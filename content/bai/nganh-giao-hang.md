@@ -6,7 +6,7 @@ title: "Ngành giao hàng, chở hàng: vốn, rủi ro, ai nên làm"
 short: Giao hàng bằng xe máy gần như không cần vốn nếu đã có xe. Nhưng tiền xăng, hao mòn xe và tai nạn ăn vào thu nhập. Bài này tính thu nhập thật, so sánh chạy cho ứng dụng với tự nhận đơn, và nêu thuế, bảo hiểm.
 pillar: nganh
 sector: giao-hang
-checked: 04/12/2026
+checked: 05/12/2026
 summary:
   - Giao hàng là cách kiếm tiền nhanh nhất với người đã có xe máy. Nhưng thu nhập phụ thuộc hoàn toàn vào sức mình và rủi ro tai nạn cao. Bảng điểm của trang - 15/25.
   - Chạy cho ứng dụng thì nền tảng khấu trừ, nộp thay thuế. Tự nhận đơn thì tự khai. Doanh thu cả năm từ 1 tỷ trở xuống không nộp thuế GTGT, TNCN.
@@ -58,7 +58,7 @@ upcoming: |
 | Quan hệ | Đối tác của nền tảng, không phải người lao động theo hợp đồng **[Đã xác nhận]** | Tự kinh doanh |
 | Rủi ro bị khóa tài khoản | Có | Không |
 
-**[Suy luận]** Nhiều người làm cả hai: chạy ứng dụng giờ cao điểm, nhận đơn quen giờ thấp điểm.
+**[Suy luận]** Nhiều người làm cả hai: chạy ứng dụng giờ cao điểm, nhận đơn quen giờ thấp điểm. So sánh chi tiết bằng thu nhập mỗi giờ: xem [chạy ứng dụng hay tự nhận đơn](/bai/chay-ung-dung-hay-tu-nhan-don/).
 
 ## 3. Thu nhập thật
 
@@ -69,14 +69,14 @@ Sai lầm hay gặp: lấy số tiền ứng dụng trả rồi gọi đó là t
 | Khoản | Số tiền/tháng |
 |---|---|
 | Tiền nhận từ ứng dụng sau phí nền tảng | 14 triệu |
-| Xăng (giả định 2.500 km) | − 2,5 triệu |
+| Xăng (giả định 2.500 km, 2 lít/100 km, giá 12/2026) | − 1,0 triệu |
 | Bảo dưỡng, thay nhớt, lốp, phanh | − 0,8 triệu |
 | Khấu hao xe (xe 25 triệu, dùng 3 năm) | − 0,7 triệu |
 | Điện thoại, 4G | − 0,3 triệu |
 | Bảo hiểm y tế, tai nạn (tự mua, chia tháng) | − 0,3 triệu |
-| **Thu nhập thật** | **9,4 triệu** |
+| **Thu nhập thật** | **10,9 triệu** |
 
-Thu nhập thật chỉ khoảng **2/3** số ứng dụng trả. **[Suy luận]** Nếu chạy 10 tiếng/ngày, 26 ngày, tức khoảng 36.000 đồng/giờ trước khi tính tiền ăn uống trên đường.
+Thu nhập thật chỉ khoảng **3/4** số ứng dụng trả. **[Suy luận]** Nếu chạy 10 tiếng/ngày, 26 ngày, tức khoảng 42.000 đồng/giờ trước khi tính tiền ăn uống trên đường. Giá xăng tăng thì con số này giảm. Cách tính chi phí mỗi km: xem [chi phí xe, xăng và khấu hao](/bai/chi-phi-xe-xang-khau-hao/).
 
 **Thuế:**
 - Nền tảng khấu trừ thuế không phụ thuộc doanh thu cả năm của bạn có tới 1 tỷ hay không. **[Đã xác nhận]**
@@ -102,7 +102,7 @@ Thu nhập thật chỉ khoảng **2/3** số ứng dụng trả. **[Suy luận]
 | Bảo hiểm xã hội tự nguyện | Nên cân nhắc | Để có lương hưu. Xem [BHXH chủ hộ](/bai/chu-ho-kinh-doanh-dong-bhxh/) |
 | Đăng ký hộ kinh doanh | **[Cần kiểm chứng]** khi tự nhận đơn thường xuyên | |
 
-**[Suy luận]** Người giao hàng tự do thường không có ai đóng bảo hiểm xã hội bắt buộc cho mình. Khi tai nạn hoặc về già, gần như không có gì đỡ. Hãy tự lo phần này sớm.
+**[Suy luận]** Người giao hàng tự do thường không có ai đóng bảo hiểm xã hội bắt buộc cho mình. Khi tai nạn hoặc về già, gần như không có gì đỡ. Hãy tự lo phần này sớm. Xem [bảo hiểm và an toàn khi chạy xe](/bai/bao-hiem-an-toan-chay-xe/).
 
 ## 6. Rủi ro lớn nhất
 

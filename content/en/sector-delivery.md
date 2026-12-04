@@ -7,7 +7,7 @@ title: "Delivery riders: capital, risks, who should try"
 short: Delivering by motorbike needs almost no capital if you already own a bike. But fuel, wear and accidents eat into income. This guide works out real income, compares app work with your own customers, and covers tax and insurance.
 pillar: nganh
 sector: giao-hang
-checked: 04/12/2026
+checked: 05/12/2026
 summary:
   - Delivery is the fastest way to earn for someone who already has a motorbike. But income depends entirely on your own effort and accident risk is high. Site score - 15/25.
   - On apps, the platform withholds and pays tax for you. With your own customers, you self-declare. Annual revenue of VND 1 billion or less pays no VAT or PIT.
@@ -59,7 +59,7 @@ upcoming: |
 | Relationship | Platform partner, not an employee under contract **[Verified]** | Self-employed |
 | Account suspension risk | Yes | No |
 
-**[Inference]** Many riders do both: apps at peak hours, regular customers off-peak.
+**[Inference]** Many riders do both: apps at peak hours, regular customers off-peak. For a detailed comparison by income per hour, see [app or own orders](/en/articles/app-riding-or-own-orders/).
 
 ## 3. Real income
 
@@ -68,14 +68,14 @@ upcoming: |
 | Item | Per month |
 |---|---|
 | Paid by the app after platform fees | VND 14m |
-| Fuel (assumed 2,500 km) | − VND 2.5m |
+| Fuel (assumed 2,500 km, 2 litres/100 km, December 2026 price) | − VND 1.0m |
 | Servicing, oil, tyres, brakes | − VND 0.8m |
 | Bike depreciation (VND 25m over 3 years) | − VND 0.7m |
 | Phone and data | − VND 0.3m |
 | Health and accident insurance (self-paid, monthly) | − VND 0.3m |
-| **Real income** | **VND 9.4m** |
+| **Real income** | **VND 10.9m** |
 
-Real income is only about **two-thirds** of what the app pays. **[Inference]** At 10 hours a day for 26 days, that is roughly VND 36,000 an hour before food and drink on the road.
+Real income is only about **three-quarters** of what the app pays. **[Inference]** At 10 hours a day for 26 days, that is roughly VND 42,000 an hour before food and drink on the road. Higher fuel prices lower this. For cost per km, see [vehicle, fuel and depreciation](/en/articles/vehicle-fuel-depreciation/).
 
 **Tax:**
 - Platforms withhold tax regardless of whether your annual revenue reaches VND 1 billion. **[Verified]**
@@ -98,7 +98,7 @@ Safe riding and route knowledge; confident use of phone, maps and apps; customer
 | Voluntary social insurance | Worth considering | For a pension – see [owner social insurance](/en/articles/owner-social-insurance/) |
 | Household business registration | **[To be verified]** if you regularly take your own orders | |
 
-**[Inference]** Independent riders usually have nobody paying compulsory social insurance for them. After an accident or in old age, there is little support. Sort this out early.
+**[Inference]** Independent riders usually have nobody paying compulsory social insurance for them. After an accident or in old age, there is little support. Sort this out early. See [insurance and road safety](/en/articles/insurance-road-safety/).
 
 ## 6. Main risks
 

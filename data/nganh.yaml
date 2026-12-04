@@ -151,8 +151,10 @@ sectors:
     name_en: "Printing and photocopying"
     plan:
       - t: "Máy in, máy photo: mua mới hay mua cũ"
+        slug: may-in-photocopy-moi-hay-cu
         t_en: "Printers and copiers: new or second-hand"
       - t: "Giá thành mỗi trang và chi phí mực"
+        slug: gia-thanh-moi-trang-chi-phi-muc
         t_en: "Cost per page and ink"
       - t: "In ấn có cần giấy phép không"
         t_en: "Do printing services need a licence?"
@@ -162,8 +164,11 @@ sectors:
     name_en: "Delivery"
     plan:
       - t: "Chạy cho ứng dụng hay tự nhận đơn"
+        slug: chay-ung-dung-hay-tu-nhan-don
         t_en: "Riding for an app or taking your own orders"
       - t: "Chi phí xe, xăng và khấu hao"
+        slug: chi-phi-xe-xang-khau-hao
         t_en: "Vehicle, fuel and depreciation costs"
       - t: "Bảo hiểm và an toàn khi chạy xe"
+        slug: bao-hiem-an-toan-chay-xe
         t_en: "Insurance and road safety"

@@ -7,7 +7,7 @@ title: "Printing and photocopying: capital, risks, who should try"
 short: A copy and quick-print shop needs moderate equipment and a spot near schools or offices. Printing is a conditional trade - copy shops must declare their activity, and colour copiers must be registered. This guide works out cost per page and the paperwork.
 pillar: nganh
 sector: in-an
-checked: 04/12/2026
+checked: 05/12/2026
 summary:
   - Copy and quick-print shops suit locations near schools, offices and hospitals. Margin per page is small; volume decides everything. Site score - 14/25.
   - Printing is a conditional trade. Household copy shops must declare their activity to the authorities, and colour copiers must be registered before use.
@@ -63,7 +63,7 @@ upcoming: |
 
 Printing is a conditional production and business activity (Article 3, Decree 60/2014). **[Verified]**
 
-## 3. Declaration and registration
+## 3. Declaration and registration {#declaration-and-registration}
 
 - **Copy-service declaration:** file the prescribed form with the competent authority; changes must be re-declared within the set deadline. **[Verified]**
 - **Where:** older texts say the district People's Committee; districts were abolished from 01/07/2025. **[To be verified]** current authority (commune or provincial culture department).
@@ -85,6 +85,8 @@ No price survey. **Hypothetical example**:
 | **Reserve** (repairs) | VND 10m | |
 | **Total** | **VND 89m** | Excludes rent and colour machines |
 
+New, used or rented machine: see [new or second-hand](/en/articles/printers-copiers-new-or-used/).
+
 ## 5. Cost per page
 
 ### Example (hypothetical), A4 black-and-white
@@ -100,6 +102,8 @@ No price survey. **Hypothetical example**:
 | **Gross margin** | **VND 250/page** |
 
 Fixed costs (owner's pay VND 8m, rent VND 4m) = VND 12m a month. Break-even = 12,000,000 ÷ 250 = **48,000 pages a month**, about **1,850 pages a day**. **[Inference]** The shop needs higher-margin services: colour, binding, laminating, scanning, typing.
+
+How to measure cost with the page counter and choose toner: see [cost per page and ink](/en/articles/cost-per-page-ink/).
 
 **Tax:** copying is a service. With annual revenue of VND 1 billion or less, no VAT or PIT. Above that, the rate depends on whether services include goods. **[To be verified]** – see [tax 2026](/en/articles/household-business-tax-2026/).
 
