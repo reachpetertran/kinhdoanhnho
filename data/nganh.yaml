@@ -47,6 +47,7 @@ sectors:
       - t: "Đổi trả, hoàn hàng và hàng bị bom"
         t_en: "Returns, refunds and failed deliveries"
   - code: sua-xe
+    slug: nganh-sua-xe-may
     name: "Tiệm sửa xe máy"
     name_en: "Motorbike repair"
     plan:
@@ -57,6 +58,7 @@ sectors:
       - t: "Xử lý dầu nhớt thải đúng quy định"
         t_en: "Handling used oil properly"
   - code: spa-toc-nail
+    slug: nganh-spa-toc-nail
     name: "Spa, tóc, nail"
     name_en: "Hair, nails, spa"
     plan:
@@ -67,6 +69,7 @@ sectors:
       - t: "Thuê thợ ăn chia: hợp đồng và thuế"
         t_en: "Commission-based staff: contracts and tax"
   - code: giat-ui
+    slug: nganh-giat-ui
     name: "Giặt ủi"
     name_en: "Laundry"
     plan:
@@ -77,6 +80,7 @@ sectors:
       - t: "Đền bù khi làm hỏng đồ của khách"
         t_en: "Compensating customers for damaged items"
   - code: nha-tro
+    slug: nganh-nha-tro
     name: "Nhà trọ, phòng cho thuê"
     name_en: "Rooms for rent"
     plan:
