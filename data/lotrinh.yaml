@@ -220,15 +220,19 @@ modules:
       - Handle complaints and returns in line with consumer law.
     lessons:
       - t: "Định giá bán: đừng chỉ nhìn giá đối thủ"
+        slug: dinh-gia-ban
         t_en: "Pricing: don't just copy your competitors"
         pillar: kiem-chung
       - t: Quảng bá chi phí thấp cho cửa hàng nhỏ
+        slug: quang-ba-chi-phi-thap
         t_en: Low-cost promotion for a small shop
         pillar: kiem-chung
       - t: Giữ khách quen quan trọng hơn tìm khách mới
+        slug: giu-khach-quen
         t_en: Keeping regulars matters more than finding new customers
         pillar: kiem-chung
       - t: "Khiếu nại, đổi trả: quyền của khách và nghĩa vụ của bạn"
+        slug: khieu-nai-doi-tra
         t_en: "Complaints and returns: customer rights and your duties"
         pillar: phap-ly
 
