@@ -63,7 +63,7 @@ With only VND 70 million, the reserve is not covered. Look for cheaper premises,
 - Accessible within one or two days.
 - Never used to buy more stock or equipment, or lent to others.
 
-How to separate business money from family money is covered in "Business money and family money: the two-pocket rule" (Part 2).
+How to separate business money from family money: see [Business money and family money: the two-pocket rule](/en/articles/two-pocket-rule/).
 
 ## When may you use it?
 
@@ -90,7 +90,7 @@ Write the rules before you open:
 - **Treating a loan as a reserve.** Loans carry interest and raise fixed costs.
 - **Mixing the reserve with sales money.** You lose track and overspend.
 - **No review point.** The reserve runs out and you borrow more to keep going.
-- **Emergency borrowing when it runs out.** High interest can cost you your home or land. Part 2 will cover borrowing and signs of loan sharks.
+- **Emergency borrowing when it runs out.** High interest can cost you your home or land. See [Borrowing for business: formal lenders and signs of loan sharks](/en/articles/borrowing-and-loan-sharks/).
 
 ## Who to ask
 

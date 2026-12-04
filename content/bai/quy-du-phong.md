@@ -62,7 +62,7 @@ Nếu chỉ có 70 triệu, bạn chưa đủ quỹ. Hãy tìm mặt bằng rẻ
 - Có thể rút ra trong 1–2 ngày khi cần.
 - Không dùng quỹ để nhập thêm hàng, mua thêm máy, hay cho người khác mượn.
 
-Cách tách tiền kinh doanh với tiền nhà sẽ có trong bài "Tách tiền kinh doanh và tiền nhà: quy tắc hai ngăn" (Phần 2).
+Cách tách tiền kinh doanh với tiền nhà: xem bài [Tách tiền kinh doanh và tiền nhà: quy tắc hai ngăn](/bai/tach-tien-hai-ngan/).
 
 ## Khi nào được dùng quỹ?
 
@@ -89,7 +89,7 @@ Viết sẵn quy tắc trước khi mở:
 - **Coi tiền vay là quỹ dự phòng.** Tiền vay phải trả lãi, làm chi phí cố định tăng thêm.
 - **Để quỹ chung với tiền bán hàng.** Không biết còn bao nhiêu, dễ tiêu lẹm.
 - **Không đặt mốc dừng.** Dùng hết quỹ rồi vay thêm để cố.
-- **Vay nóng khi hết quỹ.** Lãi cao có thể làm mất cả nhà, đất. Bài về vay vốn và dấu hiệu tín dụng đen sẽ có ở Phần 2.
+- **Vay nóng khi hết quỹ.** Lãi cao có thể làm mất cả nhà, đất. Xem bài [Vay vốn kinh doanh và dấu hiệu tín dụng đen](/bai/vay-von-tin-dung-den/).
 
 ## Hỏi ai cho chắc
 

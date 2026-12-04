@@ -57,18 +57,23 @@ modules:
       - Spot a dangerous loan before you sign.
     lessons:
       - t: "Tách tiền kinh doanh và tiền nhà: quy tắc hai ngăn"
+        slug: tach-tien-hai-ngan
         t_en: "Business money and family money: the two-pocket rule"
         pillar: quan-ly-tien
       - t: Sổ thu chi 10 phút mỗi ngày
+        slug: so-thu-chi-moi-ngay
         t_en: A 10-minute daily cash book
         pillar: quan-ly-tien
       - t: Tự trả lương cho mình
+        slug: tu-tra-luong-cho-minh
         t_en: Paying yourself a wage
         pillar: quan-ly-tien
       - t: Hàng tồn, hàng hỏng và tiền bị “chôn” trong kho
+        slug: hang-ton-kho
         t_en: Stock, spoilage and cash tied up on the shelf
         pillar: quan-ly-tien
       - t: "Vay vốn kinh doanh: nguồn vay chính thức và dấu hiệu tín dụng đen"
+        slug: vay-von-tin-dung-den
         t_en: "Borrowing for business: formal lenders and signs of loan sharks"
         pillar: quan-ly-tien
 
@@ -87,6 +92,7 @@ modules:
         t_en: "What a household business is, who can register one, how it differs from a company"
         pillar: phap-ly
       - t: "Đăng ký hộ kinh doanh sau sáp nhập: nộp ở đâu, cần gì"
+        slug: dang-ky-ho-kinh-doanh
         t_en: "Registering a household business after the 2025 reform: where and what"
         pillar: phap-ly
       - t: Ngành nghề kinh doanh có điều kiện và giấy phép con
