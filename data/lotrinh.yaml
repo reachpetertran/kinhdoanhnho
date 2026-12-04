@@ -109,7 +109,8 @@ modules:
       - Report revenue or file tax returns on time.
       - Know when e-invoices are compulsory and how marketplaces withhold tax.
     lessons:
-      - t: "Thuế hộ kinh doanh từ 2026: ngưỡng 1 tỷ và những việc phải làm"
+      - slug: thue-ho-kinh-doanh-2026
+        t: "Thuế hộ kinh doanh từ 2026: ngưỡng 1 tỷ và những việc phải làm"
         t_en: "Household business tax from 2026: the 1-billion threshold and what to do"
         pillar: thue
       - t: Thông báo doanh thu cho hộ dưới 1 tỷ, từng bước
