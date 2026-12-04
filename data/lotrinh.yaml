@@ -173,18 +173,23 @@ modules:
       - Keep yourself and your staff safe at work.
     lessons:
       - t: "Thuê người làm: hợp đồng, thử việc, lương tối thiểu vùng"
+        slug: thue-nguoi-lam-hop-dong-luong-toi-thieu
         t_en: "Hiring staff: contracts, probation, regional minimum wage"
         pillar: lao-dong
       - t: Đóng BHXH cho nhân viên khi nào là bắt buộc
+        slug: dong-bhxh-cho-nhan-vien
         t_en: When staff social insurance is compulsory
         pillar: lao-dong
       - t: "Chủ hộ kinh doanh có phải đóng BHXH? Lộ trình đến 2029"
+        slug: chu-ho-kinh-doanh-dong-bhxh
         t_en: "Must a household business owner pay social insurance? Timeline to 2029"
         pillar: lao-dong
       - t: "Nhờ người nhà phụ, nhận người dưới 18 tuổi: luật nói gì"
+        slug: nguoi-nha-phu-lao-dong-duoi-18
         t_en: "Family helpers and workers under 18: what the law says"
         pillar: lao-dong
       - t: An toàn khi làm việc trong cửa hàng nhỏ
+        slug: an-toan-lao-dong-cua-hang-nho
         t_en: Workplace safety in a small shop
         pillar: lao-dong
 
