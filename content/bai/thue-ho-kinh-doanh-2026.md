@@ -126,7 +126,7 @@ Với tạp hóa lời mỏng, cách A thường nộp ít hơn. **[Suy luận]*
 
 - ☐ Cộng doanh thu từng tháng, theo dõi **doanh thu cộng dồn** so với mốc 1 tỷ.
 - ☐ Ghi sổ thu chi mỗi ngày, giữ hóa đơn mua hàng và chứng từ chi phí.
-- ☐ Doanh thu từ 1 tỷ trở xuống: nộp thông báo doanh thu (mẫu 01/TKN-CNKD) đúng hạn.
+- ☐ Doanh thu từ 1 tỷ trở xuống: nộp thông báo doanh thu (mẫu 01/TKN-CNKD) đúng hạn. Xem [từng bước](/bai/thong-bao-doanh-thu-duoi-1-ty/).
 - ☐ Hỏi cơ quan thuế quản lý bạn: mẫu tờ khai nào đang dùng, nộp qua kênh nào. **[Cần kiểm chứng]** từng địa phương.
 - ☐ Thông báo với cơ quan thuế các tài khoản ngân hàng, ví điện tử dùng để kinh doanh, nếu được yêu cầu. **[Cần kiểm chứng]**
 - ☐ Doanh thu sắp vượt 1 tỷ: chuẩn bị hóa đơn điện tử hoặc máy tính tiền kết nối cơ quan thuế.
@@ -137,7 +137,7 @@ Với tạp hóa lời mỏng, cách A thường nộp ít hơn. **[Suy luận]*
 - **Nhầm doanh thu với tiền lời.** Ngưỡng 1 tỷ tính trên doanh thu, tức tổng tiền bán, chưa trừ chi phí.
 - **Tưởng dưới 1 tỷ là không phải làm gì.** Vẫn phải thông báo doanh thu đúng hạn.
 - **Đọc thông tin cũ.** Ngưỡng 100 triệu, 500 triệu, thuế khoán, lệ phí môn bài đều đã thay đổi từ 2026.
-- **Vượt 1 tỷ giữa năm mà không biết.** Hộ mới mở có doanh thu cộng dồn vượt 1 tỷ phải khai thuế theo quý, tính từ quý vượt ngưỡng. **[Đã xác nhận]** Thời điểm bắt đầu dùng hóa đơn điện tử khi vượt giữa năm: **[Cần kiểm chứng]** với cơ quan thuế.
+- **Vượt 1 tỷ giữa năm mà không biết.** Hộ mới mở có doanh thu cộng dồn vượt 1 tỷ phải khai thuế theo quý, tính từ quý vượt ngưỡng. **[Đã xác nhận]** Phải đăng ký hóa đơn điện tử trong 30 ngày kể từ khi vượt 1 tỷ. **[Đã xác nhận]** Xem bài [hóa đơn điện tử](/bai/hoa-don-dien-tu-may-tinh-tien/).
 - **Đã lỡ nộp thuế quý I/2026 dù cả năm dưới 1 tỷ.** Số đã nộp được xử lý như tiền nộp thừa, để bù trừ hoặc hoàn lại. **[Đã xác nhận]** Hãy liên hệ cơ quan thuế để làm thủ tục.
 - **Có nhiều cửa hàng.** Ngưỡng 1 tỷ tính trên tổng doanh thu của cả người kinh doanh, không tính riêng từng điểm. **[Cần kiểm chứng]** cách phân bổ cụ thể.
 

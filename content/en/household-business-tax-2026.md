@@ -140,7 +140,7 @@ For a low-margin grocery, method A usually costs less. **[Inference]** Service t
 - **Mixing up revenue and profit.** The threshold is on revenue, before costs.
 - **Thinking “under 1 billion” means nothing to do.** You must still report revenue on time.
 - **Reading old information.** The 100 million and 500 million thresholds, presumptive tax and the licence fee all changed from 2026.
-- **Crossing 1 billion mid-year without noticing.** A new business whose running revenue passes 1 billion files quarterly from that quarter. **[Verified]** When e-invoices start after crossing mid-year: **[To be verified]** with the tax office.
+- **Crossing 1 billion mid-year without noticing.** A new business whose running revenue passes 1 billion files quarterly from that quarter. **[Verified]** You must register for e-invoices within 30 days of crossing 1 billion. **[Verified]** See [e-invoices](/en/articles/e-invoices-cash-registers/).
 - **Already paid tax for Q1 2026 though the year stays under 1 billion.** The amount is treated as overpaid, for offset or refund. **[Verified]** Contact the tax office.
 - **Several shops.** The threshold applies to the person's total revenue, not each shop separately. **[To be verified]** for allocation details.
 

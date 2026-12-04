@@ -133,24 +133,31 @@ modules:
         t_en: "Household business tax from 2026: the 1-billion threshold and what to do"
         pillar: thue
       - t: Thông báo doanh thu cho hộ dưới 1 tỷ, từng bước
+        slug: thong-bao-doanh-thu-duoi-1-ty
         t_en: Reporting revenue for businesses under 1 billion, step by step
         pillar: thue
       - t: "Hộ trên 1 tỷ: khai thuế theo quý và chọn cách tính thuế"
+        slug: khai-thue-quy-tren-1-ty
         t_en: "Over 1 billion: quarterly returns and choosing a tax method"
         pillar: thue
       - t: Hóa đơn điện tử và máy tính tiền cho hộ kinh doanh
+        slug: hoa-don-dien-tu-may-tinh-tien
         t_en: E-invoices and cash registers for household businesses
         pillar: thue
       - t: "Bán trên sàn thương mại điện tử: sàn trừ thuế ra sao, khi nào được hoàn"
+        slug: ban-tren-san-tmdt-thue
         t_en: "Selling on marketplaces: tax withheld by the platform and refunds"
         pillar: thue
       - t: "Bán qua Facebook, Zalo, livestream: tự khai thuế thế nào"
+        slug: ban-qua-mang-xa-hoi-tu-khai-thue
         t_en: "Selling via social media and livestreams: declaring tax yourself"
         pillar: thue
       - t: "Sổ sách cần giữ: chứng minh doanh thu và chi phí"
+        slug: so-sach-can-giu
         t_en: "Records to keep: proving revenue and costs"
         pillar: thue
       - t: Cho thuê nhà, phòng trọ phải nộp thuế gì
+        slug: thue-cho-thue-nha-phong-tro
         t_en: Tax on renting out a house or rooms
         pillar: thue
 
