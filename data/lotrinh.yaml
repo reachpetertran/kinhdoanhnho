@@ -17,24 +17,31 @@ modules:
       - Work out profit per order, your break-even point and your cash reserve.
     lessons:
       - t: "Trước khi mở: năm câu tự hỏi về tiền, thời gian và rủi ro"
+        slug: truoc-khi-mo-nam-cau-tu-hoi
         t_en: "Before you start: five questions about money, time and risk"
         pillar: kiem-chung
       - t: Bán thử trước khi thuê mặt bằng
+        slug: ban-thu-truoc-khi-thue-mat-bang
         t_en: Sell small before you rent a shop
         pillar: kiem-chung
       - t: "Hỏi khách đúng cách: đừng hỏi “có mua không”"
+        slug: hoi-khach-dung-cach
         t_en: "Talking to customers: don't ask “would you buy it?”"
         pillar: kiem-chung
       - t: Giá vốn, giá bán và tiền lời trên mỗi đơn
+        slug: gia-von-gia-ban-tien-loi
         t_en: Unit cost, selling price and profit per order
         pillar: quan-ly-tien
       - t: Tính điểm hòa vốn bằng một bảng tính
+        slug: diem-hoa-von
         t_en: Work out your break-even point with one table
         pillar: quan-ly-tien
       - t: "Quỹ dự phòng: cần để riêng bao nhiêu tháng chi phí"
+        slug: quy-du-phong
         t_en: "Cash reserve: how many months of costs to set aside"
         pillar: quan-ly-tien
       - t: "Chọn mặt bằng và đọc hợp đồng thuê: điều khoản cần soát"
+        slug: chon-mat-bang-hop-dong-thue
         t_en: "Choosing premises and reading the lease: clauses to check"
         pillar: phap-ly
 
