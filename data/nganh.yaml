@@ -122,8 +122,10 @@ sectors:
     name_en: "Farm produce and local specialities"
     plan:
       - t: "Ghi nhãn và nguồn gốc hàng hóa"
+        slug: ghi-nhan-nguon-goc-nong-san
         t_en: "Labelling and product origin"
       - t: "Bán đặc sản online: đóng gói và giao hàng tươi"
+        slug: dong-goi-giao-dac-san-tuoi
         t_en: "Selling specialities online: packing and fresh delivery"
       - t: "Nông dân tự bán sản phẩm của mình có phải nộp thuế?"
         slug: nganh-nong-san-dac-san  # trỏ sang mục 2 của bài trụ cột
@@ -135,10 +137,13 @@ sectors:
     name_en: "Tutoring and extra classes"
     plan:
       - t: "Gia sư tự do có phải đăng ký kinh doanh?"
+        slug: gia-su-tu-do-dang-ky-kinh-doanh
         t_en: "Do freelance tutors need to register?"
       - t: "Mở lớp học thêm tại nhà: thủ tục"
+        slug: mo-lop-hoc-them-tai-nha-thu-tuc
         t_en: "Running classes at home: procedures"
       - t: "Định giá buổi học và giữ học viên"
+        slug: dinh-gia-buoi-hoc-giu-hoc-vien
         t_en: "Pricing lessons and keeping students"
   - code: in-an
     slug: nganh-in-an-photocopy

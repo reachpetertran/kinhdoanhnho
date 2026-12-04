@@ -92,6 +92,8 @@ No price survey. **Hypothetical example** for selling dry specialities (coffee, 
 
 300 bags a month gives about **VND 6.6 million**, before paying yourself. **[Inference]** Making a living needs several products or steady repeat buyers. **Fresh goods** lose far more; measure real spoilage in month one and reprice.
 
+Detailed guide: [Selling specialities online: packing and fresh delivery](/en/articles/shipping-fresh-specialities/).
+
 ## 5. Skills
 
 Knowing good, genuine regional goods; storage and packing; honest descriptions (see [selling online](/en/articles/sector-selling-online/)); relationships with growers.
@@ -104,6 +106,8 @@ Knowing good, genuine regional goods; storage and packing; honest descriptions (
 - Typically: product name, name and address of the responsible party, origin, quantity, production date, expiry date. **[Expert judgement]** Full list per product: **[To be verified]** in Appendix I of Decree 37/2026.
 - Loose goods weighed at a stall usually have no commercial packaging; labels mainly apply to bagged and boxed goods. **[Expert judgement]**
 
+Detailed guide: [Labelling and product origin](/en/articles/produce-labelling-origin/).
+
 ### 6.2. Food safety
 
 - Small-scale primary production, small-scale pre-processing and small-scale food retail are **exempt from the food safety certificate**. **[Verified]** – see [food safety](/en/articles/food-safety-small-eatery/).
@@ -112,7 +116,7 @@ Knowing good, genuine regional goods; storage and packing; honest descriptions (
 
 ### 6.3. Honest origin
 
-Calling something a "speciality of region X" when it is not from X is misleading. **[Inference]** Some specialities are protected geographical indications. **[To be verified]** before putting a place name on the label.
+Calling something a "speciality of region X" when it is not from X is misleading. **[Inference]** Some specialities are protected geographical indications. **[To be verified]** before putting a place name on the label. See section 5 of the [labelling guide](/en/articles/produce-labelling-origin/).
 
 ## 7. Main risks
 

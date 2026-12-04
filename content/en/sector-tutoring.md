@@ -7,7 +7,7 @@ title: "Tutoring and extra classes: capital, risks, who should try"
 short: Private tutoring and home classes need almost no capital but real subject expertise. Since 2025, running paid extra classes outside school requires business registration, and serving school teachers face specific limits. This guide helps you see which case applies to you.
 pillar: nganh
 sector: gia-su
-checked: 04/12/2026
+checked: 05/12/2026
 summary:
   - Running paid extra classes outside school requires business registration under Circular 29/2024, as amended by Circular 19/2026. Site score - 16/25.
   - Serving teachers may not give paid extra classes outside school to students they are assigned to teach. From 15/05/2026 there are additional reporting duties. Public-school teachers are also subject to civil-servant rules.
@@ -54,13 +54,15 @@ sources:
 
 | Case | What to know |
 |---|---|
-| **A. Running paid extra classes** (general-curriculum subjects) | Must **register a business** **[Verified]**; other requirements such as publishing class information **[To be verified]** |
+| **A. Running paid extra classes** (general-curriculum subjects) | Must **register a business** **[Verified]**; must publish 7 items before enrolment **[Verified]** – see [home class procedures](/en/articles/home-classes-procedures/) |
 | **B. Teachers currently teaching at a school** | May **not** give paid extra classes outside school **to students they are assigned to teach** **[Verified]**. From 15/05/2026, must also report relationships with extra-class operators **[Verified]** |
 | **C. Public-school teachers** | Are public employees and may **not be able to set up a household business themselves** **[To be verified]** under current law. A commonly mentioned route is a contract with a registered provider **[Verified]** |
 | **D. Languages, skills, arts** (outside the general curriculum) | From 15/05/2026, more activities fall **outside the scope of extra classes** **[Verified]**. Language or skills centres may need separate licences **[To be verified]** |
-| **E. One-to-one tutoring at the student's home** | Whether registration is required: **[To be verified]** with the education office or commune |
+| **E. One-to-one tutoring at the student's home** | Whether registration is required: **[To be verified]** with the education office or commune – see [detailed guide](/en/articles/freelance-tutor-registration/) |
 
 **[Inference]** If you are a serving teacher, do not guess. Ask your principal and the education office before taking students.
+
+Detailed guide: [Do freelance tutors need to register a business?](/en/articles/freelance-tutor-registration/)
 
 ### Primary-school pupils
 
@@ -92,6 +94,8 @@ No price survey. **Hypothetical example** for 10 students:
 | **Left** | **VND 12.8m** |
 
 **[Inference]** Income is capped by your teaching hours and swings with holidays, Tết and exam seasons.
+
+Detailed guide: [Pricing lessons and keeping students](/en/articles/pricing-lessons-keeping-students/).
 
 **Tax:** teaching is a service. With annual revenue of VND 1 billion or less, no VAT or PIT; registered households still [report revenue](/en/articles/reporting-revenue-under-1-billion/). **[Verified]** Educational services may be VAT-exempt under the VAT Law. **[To be verified]** for households.
 

@@ -97,6 +97,8 @@ Bán 300 túi/tháng thì lời khoảng **6,6 triệu đồng**, chưa trừ c�
 
 **Hàng tươi** (trái cây, rau, hải sản) hao hụt cao hơn nhiều. Hãy đo tỷ lệ hư thật trong 1 tháng đầu, rồi tính lại giá.
 
+Bài chi tiết: [Bán đặc sản online: đóng gói và giao hàng tươi](/bai/dong-goi-giao-dac-san-tuoi/).
+
 ## 5. Kỹ năng cần có
 
 - **Chọn hàng:** biết hàng ngon, hàng thật, đúng vùng.
@@ -112,6 +114,8 @@ Bán 300 túi/tháng thì lời khoảng **6,6 triệu đồng**, chưa trừ c�
 - Nội dung thường gồm: tên hàng, tên và địa chỉ người chịu trách nhiệm, xuất xứ, định lượng, ngày sản xuất, hạn sử dụng. **[Đánh giá chuyên môn]** Danh mục đầy đủ cho từng loại hàng: **[Cần kiểm chứng]** trong Phụ lục I Nghị định 37/2026.
 - Hàng bán xá ở sạp, cân theo ký, thường không có bao bì thương phẩm. Nhãn bắt buộc chủ yếu với hàng đóng túi, đóng hộp. **[Đánh giá chuyên môn]**
 
+Bài chi tiết: [Ghi nhãn và nguồn gốc hàng hóa](/bai/ghi-nhan-nguon-goc-nong-san/).
+
 ### 6.2. An toàn thực phẩm
 
 - Sản xuất ban đầu nhỏ lẻ, sơ chế nhỏ lẻ, kinh doanh thực phẩm nhỏ lẻ **không thuộc diện cấp giấy chứng nhận ATTP**. **[Đã xác nhận]** – xem [bài ATTP](/bai/an-toan-thuc-pham-quan-an/).
@@ -120,7 +124,7 @@ Bán 300 túi/tháng thì lời khoảng **6,6 triệu đồng**, chưa trừ c�
 
 ### 6.3. Không nói sai về nguồn gốc
 
-Ghi "đặc sản vùng X" khi hàng không từ vùng X là thông tin sai lệch. **[Suy luận]** Có thể vi phạm quy định về nhãn và bảo vệ người tiêu dùng. Một số đặc sản là chỉ dẫn địa lý được bảo hộ. **[Cần kiểm chứng]** trước khi dùng tên vùng trên nhãn.
+Ghi "đặc sản vùng X" khi hàng không từ vùng X là thông tin sai lệch. **[Suy luận]** Có thể vi phạm quy định về nhãn và bảo vệ người tiêu dùng. Một số đặc sản là chỉ dẫn địa lý được bảo hộ. **[Cần kiểm chứng]** trước khi dùng tên vùng trên nhãn. Xem mục 5 của [bài ghi nhãn](/bai/ghi-nhan-nguon-goc-nong-san/).
 
 ## 7. Rủi ro lớn nhất
 

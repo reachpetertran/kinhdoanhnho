@@ -6,7 +6,7 @@ title: "Ngành gia sư, lớp học thêm: vốn, rủi ro, ai nên làm"
 short: Dạy kèm, mở lớp tại nhà cần rất ít vốn nhưng cần chuyên môn thật. Từ 2025, mở lớp dạy thêm có thu tiền ngoài nhà trường phải đăng ký kinh doanh. Giáo viên đang dạy ở trường còn có giới hạn riêng. Bài này giúp bạn biết mình thuộc trường hợp nào.
 pillar: nganh
 sector: gia-su
-checked: 04/12/2026
+checked: 05/12/2026
 summary:
   - Tổ chức dạy thêm ngoài nhà trường có thu tiền phải đăng ký kinh doanh, theo Thông tư 29/2024, sửa bởi Thông tư 19/2026. Bảng điểm của trang - 16/25.
   - Giáo viên đang dạy ở trường không được dạy thêm có thu tiền ngoài nhà trường cho học sinh mình đang được phân công dạy. Từ 15/5/2026 có thêm nghĩa vụ báo cáo. Giáo viên trường công lập còn chịu quy định riêng cho viên chức.
@@ -53,13 +53,15 @@ sources:
 
 | Trường hợp | Điều cần biết |
 |---|---|
-| **A. Mở lớp dạy thêm có thu tiền** (môn trong chương trình phổ thông) | Phải **đăng ký kinh doanh** **[Đã xác nhận]**. Phải đáp ứng các yêu cầu khác của Thông tư, như công khai thông tin lớp **[Cần kiểm chứng]** chi tiết |
+| **A. Mở lớp dạy thêm có thu tiền** (môn trong chương trình phổ thông) | Phải **đăng ký kinh doanh** **[Đã xác nhận]**. Phải công khai 7 thông tin trước khi tuyển sinh **[Đã xác nhận]** – xem [thủ tục mở lớp](/bai/mo-lop-hoc-them-tai-nha-thu-tuc/) |
 | **B. Giáo viên đang dạy ở trường** | **Không được** dạy thêm có thu tiền ngoài nhà trường **cho học sinh mình đang được phân công dạy** **[Đã xác nhận]**. Từ 15/5/2026 phải báo cáo thêm về mối quan hệ với chủ cơ sở dạy thêm **[Đã xác nhận]** |
 | **C. Giáo viên trường công lập** | Là viên chức. Có thể **không được tự thành lập hộ kinh doanh** **[Cần kiểm chứng]** theo Luật Viên chức hiện hành. Cách thường được nhắc là ký hợp đồng với cơ sở dạy thêm đã đăng ký **[Đã xác nhận]** |
 | **D. Dạy ngoại ngữ, kỹ năng, năng khiếu** (không theo chương trình phổ thông) | Từ 15/5/2026, thêm nhiều hoạt động **không thuộc phạm vi dạy thêm** **[Đã xác nhận]**. Trung tâm ngoại ngữ, kỹ năng có thể cần giấy phép riêng **[Cần kiểm chứng]** |
-| **E. Gia sư một kèm một tại nhà học sinh** | Có phải đăng ký kinh doanh không: **[Cần kiểm chứng]** tại phòng giáo dục, UBND xã |
+| **E. Gia sư một kèm một tại nhà học sinh** | Có phải đăng ký kinh doanh không: **[Cần kiểm chứng]** tại phòng giáo dục, UBND xã – xem [bài chi tiết](/bai/gia-su-tu-do-dang-ky-kinh-doanh/) |
 
 **[Suy luận]** Nếu bạn là giáo viên đang dạy ở trường, đừng tự suy luận. Hãy hỏi hiệu trưởng và phòng giáo dục trước khi nhận học sinh.
+
+Bài chi tiết: [Gia sư tự do có phải đăng ký kinh doanh?](/bai/gia-su-tu-do-dang-ky-kinh-doanh/)
 
 ### Học sinh tiểu học
 
@@ -91,6 +93,8 @@ Trang **chưa khảo sát báo giá**. Bảng là **ví dụ giả định** cho
 | **Còn lại** | **12,8 triệu** |
 
 **[Suy luận]** Thu nhập bị giới hạn bởi số giờ bạn dạy được. Hè, Tết, mùa thi học sinh giảm hoặc tăng đột ngột.
+
+Bài chi tiết: [Định giá buổi học và giữ học viên](/bai/dinh-gia-buoi-hoc-giu-hoc-vien/).
 
 **Thuế:** dạy học là dịch vụ. Cả năm từ 1 tỷ trở xuống, không nộp thuế GTGT, TNCN, vẫn [thông báo doanh thu](/bai/thong-bao-doanh-thu-duoi-1-ty/) nếu là hộ kinh doanh. **[Đã xác nhận]** Dịch vụ giáo dục có thể không chịu thuế GTGT theo Luật Thuế GTGT. **[Cần kiểm chứng]** cách áp dụng cho hộ.
 
