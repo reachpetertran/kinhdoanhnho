@@ -94,7 +94,7 @@ Accurate diagnosis; newer bikes (fuel injection, scooters, e-bikes); honest pric
 | Used oil collection | Yes **[Verified]** | 5.1 |
 | Pavement and noise | Local rules | [Signs and pavements](/en/articles/signs-pavements-noise/) |
 
-### 5.1. Used oil
+### 5.1. Used oil {#dau-nhot-thai}
 
 - Used engine, gear and lubricating oils are **always hazardous waste**. **[Verified]**
 - Store in **sealed, undamaged containers**, no more than 90% full. The storage area needs a roof, an impermeable floor, absorbent sand or sawdust, and warning signs. **[Verified]**

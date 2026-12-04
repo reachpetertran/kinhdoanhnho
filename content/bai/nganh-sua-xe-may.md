@@ -101,7 +101,7 @@ Học nghề: trường nghề, trung tâm dạy nghề, hoặc làm thợ phụ
 | Thu gom, giao dầu thải | Có **[Đã xác nhận]** | Mục 5.1 |
 | Không lấn vỉa hè, giữ tiếng ồn | Theo quy định địa phương | [Vỉa hè, tiếng ồn](/bai/bien-hieu-via-he-tieng-on/) |
 
-### 5.1. Dầu nhớt thải
+### 5.1. Dầu nhớt thải {#dau-nhot-thai}
 
 - Dầu thải động cơ, hộp số, dầu bôi trơn **luôn là chất thải nguy hại**. **[Đã xác nhận]**
 - Chứa trong thùng **kín, không thủng**, không đổ đầy quá 90%. Khu chứa có mái che, nền không thấm, có cát hoặc mùn cưa thấm dầu và biển cảnh báo. **[Đã xác nhận]**

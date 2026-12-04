@@ -64,10 +64,14 @@ sectors:
     name_en: "Motorbike repair"
     plan:
       - t: "Học nghề và chứng chỉ"
+        slug: hoc-nghe-sua-xe-may
         t_en: "Training and certificates"
       - t: "Đồ nghề tối thiểu để mở tiệm"
+        slug: do-nghe-mo-tiem-sua-xe
         t_en: "Minimum tools to open a workshop"
       - t: "Xử lý dầu nhớt thải đúng quy định"
+        slug: nganh-sua-xe-may  # trỏ sang mục 5.1 của bài trụ cột
+        anchor: dau-nhot-thai
         t_en: "Handling used oil properly"
   - code: spa-toc-nail
     slug: nganh-spa-toc-nail
@@ -75,10 +79,14 @@ sectors:
     name_en: "Hair, nails, spa"
     plan:
       - t: "Dịch vụ nào cần giấy phép y tế"
+        slug: nganh-spa-toc-nail  # trỏ sang mục 2 (và 6.1) của bài trụ cột
+        anchor: nhom-dich-vu
         t_en: "Which services need a health permit"
       - t: "Hóa chất và an toàn cho thợ, cho khách"
+        slug: hoa-chat-an-toan-tiem-toc-nail
         t_en: "Chemicals and safety for staff and clients"
       - t: "Thuê thợ ăn chia: hợp đồng và thuế"
+        slug: tho-an-chia-hop-dong-thue
         t_en: "Commission-based staff: contracts and tax"
   - code: giat-ui
     slug: nganh-giat-ui

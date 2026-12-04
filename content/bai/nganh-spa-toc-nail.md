@@ -50,7 +50,7 @@ sources:
 | **Hợp với** | Người đã có tay nghề, khéo tay, giao tiếp tốt, có khách quen |
 | **Không hợp với** | Người định làm dịch vụ tiêm, phun xăm sau vài buổi học ngắn |
 
-## 2. Bạn đang làm dịch vụ nhóm nào?
+## 2. Bạn đang làm dịch vụ nhóm nào? {#nhom-dich-vu}
 
 Đây là câu hỏi quan trọng nhất của ngành. **[Đánh giá chuyên môn]**, đối chiếu với các văn bản ở mục Căn cứ pháp lý:
 

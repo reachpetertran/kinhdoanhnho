@@ -51,7 +51,7 @@ sources:
 | **Suits** | Skilled, careful, sociable people with some regular clients |
 | **Does not suit** | People planning injections or tattooing after a short course |
 
-## 2. Which group are your services in?
+## 2. Which group are your services in? {#nhom-dich-vu}
 
 **[Expert judgement]**, checked against the documents in the legal basis:
 
