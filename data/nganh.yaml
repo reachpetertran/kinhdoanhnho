@@ -91,6 +91,7 @@ sectors:
       - t: "Hợp đồng thuê và đăng ký cư trú cho người thuê"
         t_en: "Tenancy contracts and residence registration for tenants"
   - code: nong-san
+    slug: nganh-nong-san-dac-san
     name: "Nông sản, đặc sản"
     name_en: "Farm produce and local specialities"
     plan:
@@ -101,6 +102,7 @@ sectors:
       - t: "Nông dân tự bán sản phẩm của mình có phải nộp thuế?"
         t_en: "Do farmers selling their own produce pay tax?"
   - code: gia-su
+    slug: nganh-gia-su-lop-hoc-them
     name: "Gia sư, lớp học thêm"
     name_en: "Tutoring and extra classes"
     plan:
@@ -111,6 +113,7 @@ sectors:
       - t: "Định giá buổi học và giữ học viên"
         t_en: "Pricing lessons and keeping students"
   - code: in-an
+    slug: nganh-in-an-photocopy
     name: "In ấn, photocopy"
     name_en: "Printing and photocopying"
     plan:
@@ -121,6 +124,7 @@ sectors:
       - t: "In ấn có cần giấy phép không"
         t_en: "Do printing services need a licence?"
   - code: giao-hang
+    slug: nganh-giao-hang
     name: "Giao hàng, chở hàng"
     name_en: "Delivery"
     plan:
