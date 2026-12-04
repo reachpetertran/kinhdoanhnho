@@ -203,6 +203,7 @@ modules:
       - Pick a trade that fits your money, skills and where you live.
     lessons:
       - t: "Cách đọc bảng điểm ngành: vốn, rủi ro, cạnh tranh, kỹ năng, mở rộng"
+        slug: cach-doc-bang-diem-nganh
         t_en: "How to read the sector scorecard: capital, risk, competition, skills, growth"
         pillar: nganh
     sectors: true

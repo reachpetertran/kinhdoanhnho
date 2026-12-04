@@ -3,6 +3,7 @@
 # KHÔNG ghi số vốn/biên lợi nhuận ở đây: các con số đó chỉ đăng trong bài, sau khi có báo giá thực tế.
 sectors:
   - code: quan-an
+    slug: nganh-quan-an
     name: "Quán ăn, quán nhỏ"
     name_en: "Small eatery"
     plan:
@@ -13,6 +14,7 @@ sectors:
       - t: "Bếp tại nhà: giữ vệ sinh, an toàn thực phẩm"
         t_en: "Cooking at home for sale: hygiene and food safety"
   - code: ca-phe
+    slug: nganh-ca-phe
     name: "Quán cà phê"
     name_en: "Coffee shop"
     plan:
@@ -23,6 +25,7 @@ sectors:
       - t: "Thuê mặt bằng làm quán cà phê: điều khoản cần soát"
         t_en: "Renting premises for a café: clauses to check"
   - code: tap-hoa
+    slug: nganh-tap-hoa
     name: "Tạp hóa, cửa hàng nhỏ"
     name_en: "Grocery / corner shop"
     plan:
@@ -33,6 +36,7 @@ sectors:
       - t: "Máy tính tiền và hóa đơn cho tạp hóa"
         t_en: "Cash registers and invoices for a grocery"
   - code: ban-online
+    slug: nganh-ban-hang-online
     name: "Bán hàng online"
     name_en: "Selling online"
     plan:
