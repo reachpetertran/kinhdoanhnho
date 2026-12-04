@@ -203,10 +203,27 @@ def pillar_card(L, p):
             f'<span class="muted small">{e(f(p, "short", L))}</span><br>{tag}</a></li>')
 
 
+def plan_items(L, s):
+    """Bài vệ tinh của ngành: (danh sách <li>, số bài đã đăng)."""
+    out, pub = [], 0
+    for x in s.get("plan", []):
+        sl = local_slug(L, x["slug"]) if x.get("slug") else None
+        if sl and ART_BY[L["code"]][sl].get("status") == "published":
+            out.append(f'<li><a href="{art_url(L, sl)}">{e(ART_BY[L["code"]][sl]["title"])}</a></li>')
+            pub += 1
+        else:
+            out.append(f'<li>{e(f(x, "t", L))} <span class="tag">{L["soon"]}</span></li>')
+    return out, pub
+
+
 def sector_card(L, s, show_plan=False):
     slug = local_slug(L, s["slug"]) if s.get("slug") else None
     if slug and ART_BY[L["code"]][slug].get("status") == "published":
         a = ART_BY[L["code"]][slug]
+        items, pub = plan_items(L, s)
+        if show_plan and pub:
+            return (f'<li><div class="card"><a href="{art_url(L, slug)}"><b>{e(f(s, "name", L))}</b></a>'
+                    f'<span class="muted small">{e(a["short"])}</span><ul class="plan">{"".join(items)}</ul></div></li>')
         return f'<li><a class="card" href="{art_url(L, slug)}"><b>{e(f(s, "name", L))}</b><span class="muted small">{e(a["short"])}</span></a></li>'
     plan = [f(x, "t", L) for x in s.get("plan", [])] if show_plan else None
     return soon_card(L, f(s, "name", L), plan=plan)
@@ -337,7 +354,8 @@ def curriculum(L):
                 c = sector_card(L, s, True)
                 items.append(c)
                 n += 1 + len(s.get("plan", []))
-                done += "soon" not in c
+                done += "card soon" not in c
+                done += plan_items(L, s)[1]
         total += n
         goals = "".join(f"<li>{e(g)}</li>" for g in (m["goals"] if vi else m["goals_en"]))
         toc.append(f'<li><a href="#p{i}">{e(f(m, "title", L))}</a> <span class="muted small">({n} {L["n_arts"]})</span></li>')

@@ -8,10 +8,13 @@ sectors:
     name_en: "Small eatery"
     plan:
       - t: "Vốn và điểm hòa vốn quán ăn nhỏ"
+        slug: von-hoa-von-quan-an
         t_en: "Capital and break-even for a small eatery"
       - t: "Bán qua ứng dụng giao đồ ăn: phí và tiền lời thật"
+        slug: ban-qua-ung-dung-giao-do-an
         t_en: "Selling through food delivery apps: fees and real profit"
       - t: "Bếp tại nhà: giữ vệ sinh, an toàn thực phẩm"
+        slug: bep-tai-nha-ve-sinh-attp
         t_en: "Cooking at home for sale: hygiene and food safety"
   - code: ca-phe
     slug: nganh-ca-phe
@@ -19,10 +22,13 @@ sectors:
     name_en: "Coffee shop"
     plan:
       - t: "Kiosk mang đi hay quán ngồi"
+        slug: kiosk-mang-di-hay-quan-ngoi
         t_en: "Takeaway kiosk or sit-down café"
       - t: "Tính giá vốn một ly"
+        slug: gia-von-mot-ly-ca-phe
         t_en: "Working out the cost of one cup"
       - t: "Thuê mặt bằng làm quán cà phê: điều khoản cần soát"
+        slug: thue-mat-bang-quan-ca-phe
         t_en: "Renting premises for a café: clauses to check"
   - code: tap-hoa
     slug: nganh-tap-hoa
