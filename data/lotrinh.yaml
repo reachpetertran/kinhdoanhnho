@@ -248,20 +248,26 @@ modules:
       - Know how to close properly if the business does not work.
     lessons:
       - t: Dấu hiệu cửa hàng đang lỗ thật
+        slug: dau-hieu-lo-that
         t_en: Signs your shop is really losing money
         pillar: phat-trien
       - t: Khi nào nên mở thêm điểm bán
+        slug: mo-them-diem-ban
         t_en: When to open a second outlet
         pillar: phat-trien
       - t: "Hộ kinh doanh hay công ty TNHH: khi nào nên chuyển?"
+        slug: ho-kinh-doanh-hay-cong-ty
         t_en: "Household business or limited company: when to switch?"
         pillar: phat-trien
       - t: Chuyển hộ kinh doanh thành doanh nghiệp, từng bước
+        slug: chuyen-ho-kinh-doanh-thanh-doanh-nghiep
         t_en: Converting a household business into a company, step by step
         pillar: phat-trien
       - t: "Đóng cửa đúng cách: thuế, hợp đồng, nợ còn lại"
+        slug: dong-cua-dung-cach
         t_en: "Closing properly: tax, contracts and remaining debts"
         pillar: phat-trien
       - t: Nhật ký thay đổi pháp luật cho hộ kinh doanh
+        slug: nhat-ky-thay-doi-phap-luat
         t_en: Legal change log for household businesses
         pillar: phat-trien
