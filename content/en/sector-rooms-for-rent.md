@@ -119,14 +119,18 @@ Screening tenants; clear contracts (rent, deposit, notice, utilities); small rep
 
 ## 6. Sector-specific rules
 
-### 6.1. Fire safety
+### 6.1. Fire safety {#pccc-nha-tro}
+
+Full guide: [Minimum room size and fire safety](/en/articles/rental-rooms-size-fire-safety/).
 
 - Rental rooms are generally treated as homes used for business. **[Expert judgement]** These must have fire-fighting equipment and escape routes (Article 21, Fire Law 2024). **[Verified]** See [fire safety](/en/articles/fire-safety-shop-at-home/).
 - Keep exits clear of bikes, gas bottles and flammables.
 - No sealed metal cages or windows that cannot open. **[Expert judgement]**
 - **HCMC example:** Decision 23/2026/QD-UBND sets minimum criteria: at least 4 m² of floor space per person on average, and an access road wide enough for fire engines, at least 3.5 m. **[Verified]** HCMC only.
 
-### 6.2. Temporary residence and stays
+### 6.2. Temporary residence and stays {#tam-tru-luu-tru}
+
+Full guide: [Tenancy contracts, deposits, electricity and residence registration](/en/articles/tenancy-contract-residence-registration/).
 
 | Task | Who | Note |
 |---|---|---|

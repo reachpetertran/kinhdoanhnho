@@ -39,6 +39,8 @@ sources:
 
 ## 2. Household or commercial machines?
 
+Full guide: [Household or commercial machines](/en/articles/household-or-commercial-washers/).
+
 **[Expert judgement]**
 
 | | Household (7–10 kg) | Small commercial |
@@ -67,6 +69,8 @@ No price survey. **Hypothetical example**:
 | **Total** | **VND 86m** | Excludes rent |
 
 ## 4. Cost per kilo
+
+Full guide with the electricity tariff from 01/11/2026: [Power, water and cost per kilo](/en/articles/laundry-cost-per-kilo/).
 
 The key calculation. **Measure it yourself**: note power and water meters at the start of a day, weigh all laundry, note meters at the end, divide by kilos.
 
@@ -116,7 +120,7 @@ The most common dispute. **[Expert judgement]**
 - **Intake slip:** bag number, weight, special items (whites, wool, designer pieces).
 - **Refuse or note** items likely to fade or shrink, and existing stains.
 - **Post your compensation policy** before accepting clothes.
-- **[Inference]** If you damage clothes through your own fault, customers can claim compensation; your posted policy cannot remove that right. **[To be verified]** exact consumer protection provisions.
+- **[Inference]** If you damage clothes through your own fault, customers can claim compensation; your posted policy cannot remove that right. Legal provisions and how to work out compensation: see [compensating customers for damaged items](/en/articles/laundry-damage-compensation/).
 
 ## 8. Main risks
 

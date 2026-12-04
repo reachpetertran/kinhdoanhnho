@@ -94,10 +94,13 @@ sectors:
     name_en: "Laundry"
     plan:
       - t: "Máy gia đình hay máy công nghiệp"
+        slug: may-giat-gia-dinh-hay-cong-nghiep
         t_en: "Household or commercial machines"
       - t: "Điện, nước và giá thành mỗi ký đồ"
+        slug: dien-nuoc-gia-thanh-moi-ky
         t_en: "Power, water and cost per kilo"
       - t: "Đền bù khi làm hỏng đồ của khách"
+        slug: den-bu-do-giat-hong
         t_en: "Compensating customers for damaged items"
   - code: nha-tro
     slug: nganh-nha-tro
@@ -105,11 +108,13 @@ sectors:
     name_en: "Rooms for rent"
     plan:
       - t: "Diện tích tối thiểu và PCCC cho nhà trọ"
+        slug: dien-tich-pccc-nha-tro
         t_en: "Minimum room size and fire safety for rental rooms"
       - t: "Thuế cho thuê phòng"
         slug: thue-cho-thue-nha-phong-tro  # trỏ sang bài có sẵn (order 27), không viết bài riêng
         t_en: "Tax on renting out rooms"
       - t: "Hợp đồng thuê và đăng ký cư trú cho người thuê"
+        slug: hop-dong-thue-tam-tru-nha-tro
         t_en: "Tenancy contracts and residence registration for tenants"
   - code: nong-san
     slug: nganh-nong-san-dac-san

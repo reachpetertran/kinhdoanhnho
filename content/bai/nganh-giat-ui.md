@@ -38,6 +38,8 @@ sources:
 
 ## 2. Máy gia đình hay máy công nghiệp?
 
+Bài chi tiết: [Chọn máy gia đình hay máy công nghiệp](/bai/may-giat-gia-dinh-hay-cong-nghiep/).
+
 **[Đánh giá chuyên môn]**
 
 | | Máy gia đình (7–10 kg) | Máy công nghiệp nhỏ |
@@ -66,6 +68,8 @@ Trang **chưa khảo sát báo giá**. Bảng là **ví dụ giả định**.
 | **Tổng** | **86 triệu** | Chưa gồm tiền thuê |
 
 ## 4. Giá thành mỗi ký đồ
+
+Bài chi tiết, có biểu giá điện từ 01/11/2026: [Tiền điện, nước và giá thành mỗi ký](/bai/dien-nuoc-gia-thanh-moi-ky/).
 
 Đây là phép tính quan trọng nhất của ngành. Bạn cần **tự đo** ở tiệm của mình.
 
@@ -125,7 +129,7 @@ Trang **chưa khảo sát báo giá**. Bảng là **ví dụ giả định**.
 - **Ghi phiếu nhận đồ:** số túi, số ký, món đặc biệt (áo trắng, đồ len, đồ hiệu).
 - **Từ chối hoặc ghi chú** món dễ phai màu, dễ co, đồ có vết bẩn sẵn.
 - **Niêm yết quy định đền bù** rõ ràng trước khi nhận đồ.
-- **[Suy luận]** Nếu tiệm làm hỏng đồ do lỗi của mình, khách có quyền đòi bồi thường. Quy định đền bù của tiệm không thể loại bỏ quyền này. Xem bài sắp có về khiếu nại, đổi trả. **[Cần kiểm chứng]** điều khoản cụ thể trong luật bảo vệ người tiêu dùng.
+- **[Suy luận]** Nếu tiệm làm hỏng đồ do lỗi của mình, khách có quyền đòi bồi thường. Quy định đền bù của tiệm không thể loại bỏ quyền này. Điều luật cụ thể và cách tính mức đền: xem [bài đền bù khi làm hỏng đồ](/bai/den-bu-do-giat-hong/).
 
 ## 8. Rủi ro lớn nhất
 

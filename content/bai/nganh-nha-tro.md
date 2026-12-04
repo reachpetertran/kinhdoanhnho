@@ -122,14 +122,18 @@ Vốn 190 triệu ÷ 122,5 triệu ≈ **1,6 năm** hoàn vốn, nếu mọi th�
 
 ## 6. Quy định riêng của ngành
 
-### 6.1. An toàn cháy nổ
+### 6.1. An toàn cháy nổ {#pccc-nha-tro}
+
+Bài chi tiết: [Diện tích tối thiểu và PCCC cho nhà trọ](/bai/dien-tich-pccc-nha-tro/).
 
 - Nhà trọ thường được xếp vào nhóm nhà ở kết hợp kinh doanh. **[Đánh giá chuyên môn]** Nhóm này phải có phương tiện chữa cháy, lối thoát nạn (Điều 21 Luật PCCC 2024). **[Đã xác nhận]** Xem [bài PCCC](/bai/pccc-cua-hang-tai-nha/).
 - Không để xe, bình gas, đồ dễ cháy chắn lối thoát.
 - Không thiết kế lồng sắt, cửa sổ hàn kín không mở được. **[Đánh giá chuyên môn]**
 - **Ví dụ TP.HCM:** Quyết định 23/2026/QĐ-UBND đặt tiêu chí tối thiểu cho nhà trọ. Diện tích sàn bình quân từ 4 m²/người. Đường vào phải đủ cho xe chữa cháy, rộng tối thiểu 3,5 m. **[Đã xác nhận]** Chỉ áp dụng tại TP.HCM.
 
-### 6.2. Tạm trú, lưu trú
+### 6.2. Tạm trú, lưu trú {#tam-tru-luu-tru}
+
+Bài chi tiết: [Hợp đồng thuê, tiền cọc, tiền điện và đăng ký tạm trú](/bai/hop-dong-thue-tam-tru-nha-tro/).
 
 | Việc | Ai làm? | Ghi chú |
 |---|---|---|
