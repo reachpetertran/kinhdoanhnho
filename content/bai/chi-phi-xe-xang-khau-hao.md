@@ -13,6 +13,7 @@ summary:
   - "Hà Nội, TP.HCM kiểm định khí thải xe máy từ 01/7/2027; từ 01/01/2028 xe ở hai thành phố này phải đạt Mức 2 trở lên. Hãy tính điều này trước khi mua xe cũ."
 legal:
   - "Quyết định 13/2026/QĐ-TTg quy định lộ trình áp dụng quy chuẩn kỹ thuật quốc gia về khí thải xe mô tô, xe gắn máy tham gia giao thông, ban hành 02/04/2026, hiệu lực 16/05/2026 – còn hiệu lực"
+  - "Nghị quyết 57/2025/NQ-HĐND của HĐND TP Hà Nội quy định thực hiện vùng phát thải thấp, ban hành 26/11/2025, hiệu lực 10/12/2025, thay Nghị quyết 47/2024/NQ-HĐND: khoản 3 Điều 10 (biện pháp với xe máy xăng), Điều 11 (lộ trình) – còn hiệu lực"
   - "Nghị quyết 34/NQ-HĐND ngày 15/06/2026 của HĐND TP Hà Nội và Quyết định 3273/QĐ-UBND ngày 29/06/2026 của UBND TP Hà Nội: Đề án vùng phát thải thấp trong Vành đai 1, thí điểm từ 01/07/2026 – đang thực hiện"
 sources:
   - t: "Cổng PBGDPL Cần Thơ – Quyết định 13/2026/QĐ-TTg (ban hành 02/04/2026, hiệu lực 16/05/2026)"
@@ -20,6 +21,8 @@ sources:
     d: 05/12/2026
   - t: "Đại biểu Nhân dân – Hà Nội và TP Hồ Chí Minh kiểm định khí thải xe mô tô, xe gắn máy từ 01/7/2027 (mức khí thải theo năm sản xuất)"
     u: https://daibieunhandan.vn/ha-noi-va-tp-ho-chi-minh-se-kiem-dinh-khi-thai-xe-mo-to-xe-gan-may-tu-ngay-1-7-2027-10417046.html
+    d: 05/12/2026
+  - t: "Toàn văn Nghị quyết 57/2025/NQ-HĐND TP Hà Nội: Điều 3, 10, 11 (bản tra cứu trên thuvienphapluat.vn)"
     d: 05/12/2026
   - t: "Đại biểu Nhân dân – Đề án vùng phát thải thấp trong Vành đai 1, TP Hà Nội: các giai đoạn"
     u: https://daibieunhandan.vn/de-an-vung-phat-thai-thap-trong-vanh-dai-1-thanh-pho-ha-noi-ho-tro-truoc-han-che-theo-lo-trinh-cong-khai-minh-bach-vi-ha-noi-xanh-sach-dep-10422328.html
@@ -34,7 +37,7 @@ sources:
     u: https://thuvienphapluat.vn/hoi-dap-phap-luat/gia-xang-ron95-petrolimex-ngay-842026-bao-nhieu-tien-1-lit-xang-138086254.html
     d: 05/12/2026
 upcoming: |
-  Hà Nội mở rộng vùng phát thải thấp sang **giai đoạn 2 từ 01/01/2027** (các phường Hoàn Kiếm, Cửa Nam). Báo chí đưa tin xe máy xăng chở hàng, chở khách công nghệ bị hạn chế trong khu vực này. **Phạm vi, khung giờ cụ thể: cần kiểm chứng** theo văn bản của UBND TP Hà Nội.
+  Hà Nội mở rộng vùng phát thải thấp thí điểm sang **giai đoạn 2 từ 01/01/2027** (các phường Hoàn Kiếm, Cửa Nam). Theo Nghị quyết 57/2025/NQ-HĐND, xe máy xăng chạy ứng dụng **bị cấm lưu thông** trong vùng phát thải thấp. Mốc áp dụng biện pháp này trong từng khu vực theo đề án: **cần kiểm chứng**.
 ---
 
 ## 1. Kết luận nhanh
@@ -112,9 +115,16 @@ Theo Quyết định 13/2026/QĐ-TTg **[Đã xác nhận]**:
 
 - Thí điểm từ 01/7/2026 tại khu vực 1, 2 phường Hoàn Kiếm. Khu vực 1 cấm mọi xe cơ giới từ 19 giờ đến 24 giờ thứ Sáu, thứ Bảy, Chủ nhật **[Đã xác nhận]**.
 - Từ 01/01/2027 mở rộng sang khu vực 3, thuộc các phường Hoàn Kiếm và Cửa Nam. Từ 2028 mở rộng toàn Vành đai 1 **[Đã xác nhận]**.
-- Mức hạn chế với xe máy xăng chở hàng kinh doanh trong giai đoạn 2: **[Cần kiểm chứng]** theo văn bản của thành phố.
+- Nghị quyết 57/2025/NQ-HĐND quy định trong vùng phát thải thấp **[Đã xác nhận]**:
+  - Xe máy xăng **kinh doanh trên ứng dụng** kết nối vận tải: **cấm lưu thông**.
+  - Xe máy xăng khác: cấm theo khung giờ. Ngoài giờ cấm, xe phải đạt quy chuẩn khí thải theo lộ trình.
+- Lộ trình chung **[Đã xác nhận]**:
+  - Đến hết 2027: thí điểm một số khu vực trong Vành đai 1.
+  - 2028–2029: Vành đai 1 và một phần Vành đai 2.
+  - Từ 2030: Vành đai 3 trở vào.
+- Mốc cụ thể từng biện pháp trong từng khu vực do đề án quy định: **[Cần kiểm chứng]** với Quyết định 3273/QĐ-UBND.
 
-**[Suy luận]** Shipper chạy nhiều trong nội đô Hà Nội nên cân nhắc xe điện khi thay xe. Tính chi phí xe điện bằng cùng bảng: điện sạc hoặc thuê pin, hao mòn, khấu hao pin và xe.
+**[Suy luận]** Shipper chạy ứng dụng trong nội đô Hà Nội nên tính chuyển sang xe điện khi thay xe. Vùng cấm sẽ rộng dần đến Vành đai 3 năm 2030. Tính chi phí xe điện bằng cùng bảng: điện sạc hoặc thuê pin, hao mòn, khấu hao pin và xe.
 
 ## 6. Checklist
 

@@ -15,6 +15,7 @@ legal:
   - "Nghị định 68/2026/NĐ-CP, ban hành và hiệu lực 05/03/2026, khoản 1, 2 Điều 11: tổ chức quản lý nền tảng khai thay, khấu trừ, nộp thay thuế cho cá nhân kinh doanh trên nền tảng – còn hiệu lực, đã được sửa đổi"
   - "Nghị định 168/2025/NĐ-CP về đăng ký doanh nghiệp, ban hành 30/06/2025, hiệu lực 01/07/2025: khoản 3 Điều 82 (buôn chuyến, kinh doanh lưu động, làm dịch vụ có thu nhập thấp không phải đăng ký hộ kinh doanh, trừ ngành nghề có điều kiện; UBND tỉnh quy định mức thu nhập thấp) – còn hiệu lực, đã được sửa đổi"
   - "Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực 01/01/2025: khoản 2 Điều 47 (UBND tỉnh quy định việc dùng xe mô tô, xe gắn máy, xe thô sơ để kinh doanh vận chuyển hành khách, hàng hóa tại địa phương) – còn hiệu lực, đã được sửa đổi bởi Luật 118/2025/QH15"
+  - "Nghị quyết 57/2025/NQ-HĐND của HĐND TP Hà Nội về vùng phát thải thấp, ban hành 26/11/2025, hiệu lực 10/12/2025: điểm c, d khoản 3 Điều 10 – còn hiệu lực"
 sources:
   - t: "Bộ Tài chính – Hỏi đáp chính sách: trường hợp không phải đăng ký hộ kinh doanh (khoản 3 Điều 82 Nghị định 168/2025/NĐ-CP)"
     u: https://portal.mof.gov.vn/hoidapcstc/home/cthoidap/162205
@@ -89,6 +90,8 @@ Cách làm: ghi 2 tuần cho mỗi cách, tính lại bằng số của bạn.
 ### 4.2. Quy định của tỉnh về xe máy chở hàng kinh doanh
 
 UBND tỉnh quy định việc dùng xe mô tô, xe gắn máy, xe thô sơ để kinh doanh chở hàng hóa tại địa phương **[Đã xác nhận]**. Nhiều tỉnh đã ban hành quyết định riêng. Hãy hỏi UBND xã hoặc Sở Xây dựng tỉnh bạn **[Đánh giá chuyên môn]**.
+
+**Hà Nội:** trong vùng phát thải thấp, xe máy xăng chạy ứng dụng bị cấm lưu thông. Xe máy xăng tự nhận đơn bị cấm theo khung giờ **[Đã xác nhận]**. Xem [chi phí xe, mục 5](/bai/chi-phi-xe-xang-khau-hao/).
 
 ### 4.3. Thuế
 

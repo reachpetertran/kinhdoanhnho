@@ -15,9 +15,9 @@ summary:
 legal:
   - "Decree 67/2023/ND-CP on compulsory motor vehicle third-party liability insurance, issued and effective 06/09/2023: Article 4, Article 6 (limits), Article 13 (claim file), Annex I (premiums) – in force, amended by Decree 220/2026/ND-CP (issued 22/06/2026, effective 01/07/2026, mainly on construction insurance)"
   - "Law on Road Traffic Order and Safety No. 36/2024/QH15, effective 01/01/2025: Article 9(6) (no holding or operating a phone while the vehicle is moving), Article 33(5) (loads on motorbikes and mopeds) – in force, amended by Law 118/2025/QH15"
-  - "Decree 168/2024/ND-CP on road traffic penalties, issued 26/12/2024, effective 01/01/2025: Article 7 (motorbikes, mopeds), Article 18 (no insurance certificate) – in force"
+  - "Decree 168/2024/ND-CP on road traffic penalties, issued 26/12/2024, effective 01/01/2025: Article 7(4) (phone use on motorbikes), Article 18(2)(a), (b) (no or not carrying insurance certificate) – in force"
   - "Law on Social Insurance No. 41/2024/QH15, effective 01/07/2025: voluntary social insurance – in force; amending law passed by the National Assembly on 21/11/2026 – not yet in force"
-  - "Law amending the Law on Occupational Safety and Health, passed 21/11/2026, effective 01/03/2027 – not yet in force (number not yet found)"
+  - "Law No. 57/2026/QH16 amending the Law on Occupational Safety and Health, passed 21/11/2026, effective 01/03/2027: reporting and investigating accidents of people working without a labour contract – not yet in force"
 sources:
   - t: "CafeF – Compulsory motorbike insurance payouts in 2026 (Articles 6, 12, 13 of Decree 67/2023) (Vietnamese)"
     u: https://cafef.vn/tat-ca-nguoi-dan-dang-di-xe-may-chu-y-muc-boi-thuong-bao-hiem-bat-buoc-moi-nhat-2026-188260728055117848.chn
@@ -52,11 +52,15 @@ sources:
   - t: "Dai bieu Nhan dan – National Assembly passes 3 labour and social insurance laws (21/11/2026) (Vietnamese)"
     u: https://daibieunhandan.vn/quoc-hoi-thong-qua-3-luat-bo-sung-quyen-loi-cho-nguoi-lao-dong-10444433.html
     d: 05/12/2026
+  - t: "Full text of Decree 168/2024/ND-CP: Article 7(4), Article 18(2) (thuvienphapluat.vn copy) (Vietnamese)"
+    d: 05/12/2026
+  - t: "Full text of Law 57/2026/QH16 amending the Occupational Safety and Health Law: Article 1(9), (10); Article 2 (thuvienphapluat.vn copy) (Vietnamese)"
+    d: 05/12/2026
   - t: "Tap chi Nguoi Lao dong – Amended Occupational Safety and Health Law passed (effective 01/03/2027) (Vietnamese)"
     u: https://tcnnld.vn/news/detail/74140/100-dai-bieu-Quoc-hoi-co-mat-bieu-quyet-tan-thanh-thong-qua-Luat-sua-doi-bo-sung-mot-so-dieu-cua-Luat-An-toan-ve-sinh-lao-dong.html
     d: 05/12/2026
 upcoming: |
-  On 21/11/2026 the National Assembly passed amendments to the Social Insurance Law and the Occupational Safety and Health Law; the latter takes effect **01/03/2027**. Whether delivery riders and app drivers join compulsory insurance: **to be verified once the full text is out**. The Ministry of Finance is separately reviewing compulsory motorbike insurance.
+  **Law 57/2026/QH16** amending the Occupational Safety and Health Law takes effect **01/03/2027**. It does not add delivery riders to compulsory insurance. The amended Social Insurance Law (passed 21/11/2026): **full text to be verified**. The Ministry of Finance is separately reviewing compulsory motorbike insurance.
 ---
 
 *Quotes from Vietnamese law are unofficial translations; the Vietnamese text prevails.*
@@ -78,7 +82,8 @@ upcoming: |
 - Rumours said compulsory motorbike insurance was scrapped. In fact, the repealed text was Circular 04/2021/TT-BTC, which guided an old decree. Decree 67/2023 is still in force **[Verified]**.
 - Limits: up to **150 million VND per person per accident** for injury or death; property damage caused by a motorbike up to **50 million VND per accident** **[Verified]**.
 - Premium: about **55,000–60,000 VND a year** depending on the bike, before VAT **[To be verified]** against the original Annex I.
-- Riding without the certificate: fine of **200,000–300,000 VND** **[To be verified]** (Article 18, Decree 168/2024).
+- No valid certificate: fine of **200,000–300,000 VND** (Article 18(2)(b), Decree 168/2024) **[Verified]**.
+- Riding a motorbike for transport business **without carrying** the certificate: same fine (point a) **[Verified]**. Keep the electronic copy on your phone.
 
 **Important:** this insurance **does not pay you** if you are hurt or your bike is damaged. It pays other people.
 
@@ -96,7 +101,9 @@ App riders: ask whether the platform offers accident cover and when it pays **[T
 ### Compulsory social insurance: where things stand
 
 - In June 2026, the Ministry of Home Affairs did not take up proposals to add app drivers and delivery riders to compulsory social insurance **[Verified]**.
-- On 21/11/2026, the National Assembly passed amendments to the Social Insurance Law and the Occupational Safety and Health Law **[Verified]**. Whether riders are covered: **[To be verified]** once the full text is out.
+- On 21/11/2026, the National Assembly passed Law 57/2026/QH16 amending the Occupational Safety and Health Law, effective 01/03/2027 **[Verified]**. It does **not** add riders to compulsory insurance **[Verified]**.
+- Under it, if someone working **without a labour contract** dies or is seriously injured, the family or whoever finds them must **report at once to the commune People's Committee** **[Verified]**. The commune records it and reports to the province.
+- The amended Social Insurance Law was passed the same day. Whether it covers riders: **[To be verified]** once the full text is out.
 
 **[Inference]** Do not wait for the law. Buy health and accident cover as soon as you start riding.
 
@@ -108,7 +115,7 @@ App riders: ask whether the platform offers accident cover and when it pays **[T
 | Same, causing an accident | 10 – 14 million VND fine, 10 points | **[Verified]** |
 | Phone on a mount, not held or operated while moving | The law only bans holding or operating it while riding | **[Verified]** |
 | Load sticking out | At most 0.3 m each side and 0.5 m behind the rack; no higher than 2 m from the road | **[Verified]** |
-| No TPL insurance | 200,000 – 300,000 VND | **[To be verified]** |
+| No valid TPL insurance | 200,000 – 300,000 VND | **[Verified]** |
 
 **[Expert judgement]** To check a new order, stop fully somewhere safe. Never tap while the light is about to turn green.
 
@@ -126,7 +133,7 @@ App riders: ask whether the platform offers accident cover and when it pays **[T
 ## 6. After an accident
 
 1. **People first:** call 115 if anyone is hurt.
-2. **Report to the police** where it happened if people are hurt or there is a dispute.
+2. **Report to the police** where it happened if people are hurt or there is a dispute. If someone working dies or is seriously injured, also report to the **commune People's Committee** **[Verified]** (from 01/03/2027).
 3. **Photograph** the scene, vehicle positions, plates, papers and witnesses.
 4. **Notify the insurer** on the number on your certificate.
 5. **Keep** hospital bills, prescriptions and repair invoices – your claim file **[Expert judgement]**.

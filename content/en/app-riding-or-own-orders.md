@@ -16,6 +16,7 @@ legal:
   - "Decree 68/2026/ND-CP, issued and effective 05/03/2026, Article 11(1) and (2): platform operators declare, withhold and pay tax on behalf of individuals doing business on the platform – in force, amended"
   - "Decree 168/2025/ND-CP on enterprise registration, issued 30/06/2025, effective 01/07/2025: Article 82(3) (itinerant traders, mobile sellers and low-income service providers need not register a household business, except in conditional trades; provinces set the low-income level) – in force, amended"
   - "Law on Road Traffic Order and Safety No. 36/2024/QH15, effective 01/01/2025: Article 47(2) (provinces regulate the use of motorbikes, mopeds and non-motorised vehicles to carry passengers and goods for business locally) – in force, amended by Law 118/2025/QH15"
+  - "Hanoi Resolution 57/2025/NQ-HDND on low-emission zones, issued 26/11/2025, effective 10/12/2025: Article 10(3)(c), (d) – in force"
 sources:
   - t: "Ministry of Finance – Policy Q&A: cases where household business registration is not required (Article 82(3), Decree 168/2025/ND-CP) (Vietnamese)"
     u: https://portal.mof.gov.vn/hoidapcstc/home/cthoidap/162205
@@ -92,6 +93,8 @@ Track each option for two weeks and redo the sums with your own numbers.
 ### 4.2. Provincial rules on carrying goods by motorbike
 
 Provinces regulate the use of motorbikes, mopeds and non-motorised vehicles to carry goods for business locally **[Verified]**. Many have issued their own decisions. Ask your commune People's Committee or the provincial Department of Construction **[Expert judgement]**.
+
+**Hanoi:** inside low-emission zones, petrol motorbikes working on apps are banned; other petrol motorbikes are banned during set hours **[Verified]**. See [vehicle costs, section 5](/en/articles/vehicle-fuel-depreciation/).
 
 ### 4.3. Tax
 

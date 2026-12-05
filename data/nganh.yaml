@@ -157,6 +157,7 @@ sectors:
         slug: gia-thanh-moi-trang-chi-phi-muc
         t_en: "Cost per page and ink"
       - t: "In ấn có cần giấy phép không"
+        slug: in-an-co-can-giay-phep
         t_en: "Do printing services need a licence?"
   - code: giao-hang
     slug: nganh-giao-hang

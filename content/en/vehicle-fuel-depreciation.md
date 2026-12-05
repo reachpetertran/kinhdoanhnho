@@ -14,6 +14,7 @@ summary:
   - Hanoi and Ho Chi Minh City start motorbike emissions testing on 01/07/2027; from 01/01/2028 bikes there must meet Level 2 or above. Factor this in before buying an old bike.
 legal:
   - "Decision 13/2026/QD-TTg on the roadmap for national technical regulations on emissions of motorcycles and mopeds in use, issued 02/04/2026, effective 16/05/2026 – in force"
+  - "Hanoi People's Council Resolution 57/2025/NQ-HDND on implementing low-emission zones, issued 26/11/2025, effective 10/12/2025, replacing Resolution 47/2024/NQ-HDND: Article 10(3) (measures for petrol motorbikes), Article 11 (roadmap) – in force"
   - "Hanoi People's Council Resolution 34/NQ-HDND of 15/06/2026 and Hanoi People's Committee Decision 3273/QD-UBND of 29/06/2026: low-emission zone within Ring Road 1, pilot from 01/07/2026 – being implemented"
 sources:
   - t: "Can Tho legal information portal – Decision 13/2026/QD-TTg (issued 02/04/2026, effective 16/05/2026) (Vietnamese)"
@@ -21,6 +22,8 @@ sources:
     d: 05/12/2026
   - t: "Dai bieu Nhan dan – Hanoi and HCMC to test motorbike emissions from 01/07/2027 (levels by production year) (Vietnamese)"
     u: https://daibieunhandan.vn/ha-noi-va-tp-ho-chi-minh-se-kiem-dinh-khi-thai-xe-mo-to-xe-gan-may-tu-ngay-1-7-2027-10417046.html
+    d: 05/12/2026
+  - t: "Full text of Hanoi Resolution 57/2025/NQ-HDND: Articles 3, 10, 11 (thuvienphapluat.vn copy) (Vietnamese)"
     d: 05/12/2026
   - t: "Dai bieu Nhan dan – Hanoi Ring Road 1 low-emission zone: phases (Vietnamese)"
     u: https://daibieunhandan.vn/de-an-vung-phat-thai-thap-trong-vanh-dai-1-thanh-pho-ha-noi-ho-tro-truoc-han-che-theo-lo-trinh-cong-khai-minh-bach-vi-ha-noi-xanh-sach-dep-10422328.html
@@ -35,7 +38,7 @@ sources:
     u: https://thuvienphapluat.vn/hoi-dap-phap-luat/gia-xang-ron95-petrolimex-ngay-842026-bao-nhieu-tien-1-lit-xang-138086254.html
     d: 05/12/2026
 upcoming: |
-  Hanoi's low-emission zone enters **phase 2 on 01/01/2027** (Hoan Kiem and Cua Nam wards). Press reports say petrol motorbikes used for app rides and deliveries will be restricted there. **Exact scope and hours: to be verified** against city documents.
+  Hanoi's pilot low-emission zone enters **phase 2 on 01/01/2027** (Hoan Kiem and Cua Nam wards). Under Resolution 57/2025/NQ-HDND, petrol motorbikes working on ride and delivery apps are **banned** inside low-emission zones. When this applies in each area follows the zone plan: **to be verified**.
 ---
 
 ## 1. Quick answer
@@ -113,9 +116,13 @@ Under Decision 13/2026/QD-TTg **[Verified]**:
 
 - Pilot from 01/07/2026 in areas 1 and 2 of Hoan Kiem ward. Area 1 bans all motor vehicles from 19:00 to 24:00 on Fridays, Saturdays and Sundays **[Verified]**.
 - From 01/01/2027 it extends to area 3, covering Hoan Kiem and Cua Nam wards. From 2028 it covers all of Ring Road 1 **[Verified]**.
-- How far phase 2 restricts petrol motorbikes delivering for business: **[To be verified]** against city documents.
+- Resolution 57/2025/NQ-HDND sets these rules inside low-emission zones **[Verified]**:
+  - Petrol motorbikes **working on transport apps**: **banned**.
+  - Other petrol motorbikes: banned during set hours; outside them, bikes must meet emission standards on the official roadmap.
+- Overall roadmap: pilot areas inside Ring Road 1 until end-2027; Ring Road 1 and parts within Ring Road 2 in 2028–2029; everything within Ring Road 3 from 2030 **[Verified]**.
+- Exact dates for each measure in each area are set by the zone plan: **[To be verified]** against Decision 3273/QD-UBND.
 
-**[Inference]** Riders working mostly in central Hanoi should consider an electric bike when replacing. Cost it with the same table: charging or battery rental, wear, battery and bike depreciation.
+**[Inference]** App riders working in central Hanoi should plan to switch to an electric bike when replacing. The ban area grows to Ring Road 3 by 2030. Cost it with the same table: charging or battery rental, wear, battery and bike depreciation.
 
 ## 6. Checklist
 

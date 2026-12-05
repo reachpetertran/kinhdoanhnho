@@ -14,9 +14,9 @@ summary:
 legal:
   - "Nghị định 67/2023/NĐ-CP về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới, ban hành và hiệu lực 06/09/2023: Điều 4, Điều 6 (giới hạn trách nhiệm), Điều 13 (hồ sơ bồi thường), Phụ lục I (phí) – còn hiệu lực, đã được sửa đổi bởi Nghị định 220/2026/NĐ-CP (ban hành 22/06/2026, hiệu lực 01/07/2026, chủ yếu sửa phần bảo hiểm xây dựng)"
   - "Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực 01/01/2025: khoản 6 Điều 9 (cấm dùng tay cầm, thao tác điện thoại khi xe đang chạy), khoản 5 Điều 33 (xếp hàng trên xe mô tô, xe gắn máy) – còn hiệu lực, đã được sửa đổi bởi Luật 118/2025/QH15"
-  - "Nghị định 168/2024/NĐ-CP xử phạt vi phạm hành chính về trật tự, an toàn giao thông đường bộ, ban hành 26/12/2024, hiệu lực 01/01/2025: Điều 7 (xe mô tô, xe gắn máy), Điều 18 (thiếu chứng nhận bảo hiểm) – còn hiệu lực"
+  - "Nghị định 168/2024/NĐ-CP xử phạt vi phạm hành chính về trật tự, an toàn giao thông đường bộ, ban hành 26/12/2024, hiệu lực 01/01/2025: khoản 4 Điều 7 (dùng điện thoại khi lái xe máy), điểm a, b khoản 2 Điều 18 (không có, không mang chứng nhận bảo hiểm) – còn hiệu lực"
   - "Luật Bảo hiểm xã hội số 41/2024/QH15, hiệu lực 01/07/2025: bảo hiểm xã hội tự nguyện – còn hiệu lực; Luật sửa đổi, bổ sung một số điều được Quốc hội thông qua 21/11/2026 – chưa có hiệu lực"
-  - "Luật sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động, thông qua 21/11/2026, hiệu lực 01/03/2027 – chưa có hiệu lực (số hiệu chưa tra được)"
+  - "Luật số 57/2026/QH16 sửa đổi, bổ sung một số điều của Luật An toàn, vệ sinh lao động, thông qua 21/11/2026, hiệu lực 01/03/2027: khai báo, điều tra tai nạn của người làm việc không theo hợp đồng lao động – chưa có hiệu lực"
 sources:
   - t: "CafeF – Mức bồi thường bảo hiểm bắt buộc xe máy 2026 (Điều 6, 12, 13 Nghị định 67/2023)"
     u: https://cafef.vn/tat-ca-nguoi-dan-dang-di-xe-may-chu-y-muc-boi-thuong-bao-hiem-bat-buoc-moi-nhat-2026-188260728055117848.chn
@@ -51,11 +51,15 @@ sources:
   - t: "Đại biểu Nhân dân – Quốc hội thông qua 3 luật về lao động, bảo hiểm xã hội (21/11/2026)"
     u: https://daibieunhandan.vn/quoc-hoi-thong-qua-3-luat-bo-sung-quyen-loi-cho-nguoi-lao-dong-10444433.html
     d: 05/12/2026
+  - t: "Toàn văn Nghị định 168/2024/NĐ-CP: khoản 4 Điều 7, khoản 2 Điều 18 (bản tra cứu trên thuvienphapluat.vn)"
+    d: 05/12/2026
+  - t: "Toàn văn Luật 57/2026/QH16 sửa đổi Luật An toàn, vệ sinh lao động: Điều 1 khoản 9, 10; Điều 2 (bản tra cứu trên thuvienphapluat.vn)"
+    d: 05/12/2026
   - t: "Tạp chí Người Lao động – Quốc hội thông qua Luật sửa đổi Luật An toàn, vệ sinh lao động (hiệu lực 01/3/2027)"
     u: https://tcnnld.vn/news/detail/74140/100-dai-bieu-Quoc-hoi-co-mat-bieu-quyet-tan-thanh-thong-qua-Luat-sua-doi-bo-sung-mot-so-dieu-cua-Luat-An-toan-ve-sinh-lao-dong.html
     d: 05/12/2026
 upcoming: |
-  Quốc hội đã thông qua (21/11/2026) Luật sửa đổi Luật Bảo hiểm xã hội và Luật An toàn, vệ sinh lao động; luật an toàn, vệ sinh lao động có hiệu lực **01/03/2027**. Có đưa shipper, tài xế công nghệ vào diện bảo hiểm bắt buộc hay không: **cần kiểm chứng khi có toàn văn**. Bộ Tài chính đang rà soát riêng quy định bảo hiểm bắt buộc với xe máy.
+  **Luật 57/2026/QH16** sửa Luật An toàn, vệ sinh lao động có hiệu lực **01/03/2027**. Luật này không đưa shipper vào diện bảo hiểm bắt buộc. Luật sửa đổi Luật Bảo hiểm xã hội (thông qua 21/11/2026): **cần kiểm chứng toàn văn**. Bộ Tài chính đang rà soát riêng quy định bảo hiểm bắt buộc với xe máy.
 ---
 
 ## 1. Kết luận nhanh
@@ -75,7 +79,8 @@ upcoming: |
 - Có tin "bỏ bảo hiểm xe máy bắt buộc". Thực tế, văn bản bị bãi bỏ là Thông tư 04/2021/TT-BTC, hướng dẫn nghị định cũ. Nghị định 67/2023 vẫn còn hiệu lực **[Đã xác nhận]**.
 - Giới hạn trả: tối đa **150 triệu đồng mỗi người mỗi vụ** về sức khỏe, tính mạng. Thiệt hại tài sản do xe máy gây ra tối đa **50 triệu đồng mỗi vụ** **[Đã xác nhận]**.
 - Phí: khoảng **55.000–60.000 đ/năm** tùy loại xe, chưa gồm VAT **[Cần kiểm chứng]** với Phụ lục I gốc.
-- Không có giấy chứng nhận khi chạy: phạt **200.000–300.000 đ** **[Cần kiểm chứng]** điều khoản (Điều 18 Nghị định 168/2024).
+- Không có giấy chứng nhận còn hiệu lực: phạt **200.000–300.000 đ** (điểm b khoản 2 Điều 18 Nghị định 168/2024) **[Đã xác nhận]**.
+- Xe máy chạy kinh doanh vận tải mà **không mang theo** giấy chứng nhận: cùng mức phạt (điểm a) **[Đã xác nhận]**. Giữ bản điện tử trong điện thoại cho chắc.
 
 **Quan trọng:** bảo hiểm này **không trả cho bạn** khi bạn bị thương hay xe bạn hỏng. Nó trả cho người khác.
 
@@ -93,7 +98,9 @@ Chạy cho ứng dụng: hỏi nền tảng có chương trình bảo hiểm tai
 ### Bảo hiểm xã hội bắt buộc: tình hình
 
 - Tháng 6/2026, Bộ Nội vụ chưa tiếp thu đề xuất đưa tài xế công nghệ, shipper vào diện bảo hiểm xã hội bắt buộc **[Đã xác nhận]**.
-- Ngày 21/11/2026, Quốc hội thông qua Luật sửa đổi Luật Bảo hiểm xã hội và Luật An toàn, vệ sinh lao động **[Đã xác nhận]**. Có mở rộng cho shipper không: **[Cần kiểm chứng]** khi có toàn văn.
+- Ngày 21/11/2026, Quốc hội thông qua Luật 57/2026/QH16 sửa Luật An toàn, vệ sinh lao động, hiệu lực 01/3/2027 **[Đã xác nhận]**. Luật này **không** đưa shipper vào bảo hiểm bắt buộc **[Đã xác nhận]**.
+- Luật này có quy định cho người làm việc **không theo hợp đồng lao động**. Khi người đó bị tai nạn chết hoặc bị thương nặng, gia đình hoặc người phát hiện **khai báo ngay với UBND xã** nơi xảy ra **[Đã xác nhận]**. UBND xã lập biên bản, báo cáo cơ quan cấp tỉnh.
+- Luật sửa đổi Luật Bảo hiểm xã hội cũng thông qua cùng ngày. Có mở rộng cho shipper không: **[Cần kiểm chứng]** khi có toàn văn.
 
 **[Suy luận]** Trong lúc chờ, đừng đợi luật. Tự mua bảo hiểm y tế, tai nạn ngay khi bắt đầu chạy.
 
@@ -105,7 +112,7 @@ Chạy cho ứng dụng: hỏi nền tảng có chương trình bảo hiểm tai
 | Như trên, gây tai nạn | Phạt 10 – 14 triệu đồng, trừ 10 điểm | **[Đã xác nhận]** |
 | Gắn điện thoại trên giá đỡ, không cầm, không thao tác khi chạy | Luật chỉ cấm cầm hoặc thao tác khi đang lái | **[Đã xác nhận]** |
 | Xếp hàng quá giá đèo hàng | Không quá 0,3 m mỗi bên, 0,5 m phía sau; cao không quá 2 m tính từ mặt đường | **[Đã xác nhận]** |
-| Không có bảo hiểm TNDS | 200.000 – 300.000 đ | **[Cần kiểm chứng]** |
+| Không có bảo hiểm TNDS còn hiệu lực | 200.000 – 300.000 đ | **[Đã xác nhận]** |
 
 **[Đánh giá chuyên môn]** Muốn xem đơn mới, hãy dừng hẳn ở chỗ an toàn. Đừng bấm khi đèn đỏ sắp chuyển xanh.
 
@@ -123,7 +130,7 @@ Chạy cho ứng dụng: hỏi nền tảng có chương trình bảo hiểm tai
 ## 6. Khi gặp tai nạn
 
 1. **Lo người trước:** gọi cấp cứu 115 nếu có người bị thương.
-2. **Báo công an** nơi xảy ra nếu có thiệt hại về người hoặc tranh chấp.
+2. **Báo công an** nơi xảy ra nếu có thiệt hại về người hoặc tranh chấp. Người chết hoặc bị thương nặng khi đang làm việc: báo thêm **UBND xã** **[Đã xác nhận]** (từ 01/3/2027).
 3. **Chụp ảnh** hiện trường, vị trí xe, biển số, giấy tờ, người làm chứng.
 4. **Báo ngay cho công ty bảo hiểm** theo số trên giấy chứng nhận.
 5. **Giữ giấy tờ** viện phí, đơn thuốc, hóa đơn sửa xe. Đây là hồ sơ để đòi bồi thường **[Đánh giá chuyên môn]**.
