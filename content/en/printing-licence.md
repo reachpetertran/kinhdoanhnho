@@ -20,6 +20,8 @@ sources:
   - t: "Caselaw – Consolidated Document 02/VBHN-BTTTT of 01/03/2023 (Decree on printing): Articles 2, 25, 26, 30 (Vietnamese)"
     u: https://caselaw.vn/van-ban-phap-luat/461784-van-ban-hop-nhat-so-02-vbhn-btttt-ngay-01-03-2023-cua-bo-truong-bo-thong-tin-va-truyen-thong-hop-nhat-nghi-dinh-quy-dinh-ve-hoat-dong-in
     d: 05/12/2026
+  - t: "Full text of Decree 60/2014/ND-CP, original 2014 version: Articles 2, 25, 26, 30 (thuvienphapluat.vn copy) (Vietnamese)"
+    d: 05/12/2026
   - t: "Hoatieu – Copy-shop declaration form (Vietnamese)"
     u: https://hoatieu.vn/bieu-mau/mau-to-khai-hoat-dong-co-so-dich-vu-photocopy-4958
     d: 05/12/2026
@@ -42,7 +44,7 @@ upcoming: |
 | Copying, printing documents, scanning, binding, laminating | Household business registration + **copy-service declaration** | **[Verified]** |
 | Adding a colour copier or printer with colour copy | **Declare before use** to the provincial authority | **[Verified]** |
 | Printing publications, newspapers, stamps, packaging, valuable papers | A **printing establishment**: separate licence or registration | **[Verified]** |
-| Photo, T-shirt, card or business-card printing | Whether within printing rules | **[To be verified]** |
+| Photo, T-shirt, card or business-card printing | "Printed products" under Article 2 of Decree 60/2014; small-shop procedure unclear | **[Verified]** / **[To be verified]** |
 
 **[Inference]** For a copy shop, the "licence" is really a **declaration**. You do not wait for approval, but you must file on time.
 
@@ -62,6 +64,8 @@ upcoming: |
 - **Buying** a registered colour copier: file a transfer with the provincial committee that confirmed it **[Verified]**.
 - **Disposal:** written notice to where it was declared **[Verified]**.
 
+**When reading older material:** the original 2014 text of Decree 60/2014 banned colour copiers from business use. The 2023 consolidated text removed that limit. The registration confirmation form now offers "for production and business" as a purpose **[Verified]**.
+
 See [new or second-hand machines](/en/articles/printers-copiers-new-or-used/).
 
 ## 4. A copy shop's duties
@@ -72,7 +76,7 @@ Under Article 26 of Decree 60/2014 **[Verified]**:
 - **Report promptly** to the authority any copy found to breach the law's prohibitions. See [sector guide, section 7](/en/articles/sector-printing-copying/).
 - The person in charge is **responsible** for the shop's activities.
 
-**Annual reports:** copy shops run as enterprises must report yearly. Whether household businesses must: **[To be verified]**.
+**Annual reports:** there is a yearly "copy-service activity report" form covering 01/01–31/12 **[Verified]**. Whether household businesses must file it: **[To be verified]**. Ask when you file the declaration.
 
 ## 5. Example timeline (hypothetical)
 

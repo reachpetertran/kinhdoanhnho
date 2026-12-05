@@ -17,12 +17,15 @@ legal:
   - "Decree 168/2025/ND-CP on enterprise registration, issued 30/06/2025, effective 01/07/2025: Article 82(3) (itinerant traders, mobile sellers and low-income service providers need not register a household business, except in conditional trades; provinces set the low-income level) – in force, amended"
   - "Law on Road Traffic Order and Safety No. 36/2024/QH15, effective 01/01/2025: Article 47(2) (provinces regulate the use of motorbikes, mopeds and non-motorised vehicles to carry passengers and goods for business locally) – in force, amended by Law 118/2025/QH15"
   - "Hanoi Resolution 57/2025/NQ-HDND on low-emission zones, issued 26/11/2025, effective 10/12/2025: Article 10(3)(c), (d) – in force"
+  - "Civil Code No. 91/2015/QH13, issued 24/11/2015, effective 01/01/2017: Articles 530–541 (contracts for carriage of goods) – in force"
 sources:
   - t: "Ministry of Finance – Policy Q&A: cases where household business registration is not required (Article 82(3), Decree 168/2025/ND-CP) (Vietnamese)"
     u: https://portal.mof.gov.vn/hoidapcstc/home/cthoidap/162205
     d: 05/12/2026
   - t: "VBPL – Decision 04/2025/QD-UBND of (former) Binh Thuan province detailing Article 47(2) of the Road Traffic Order and Safety Law (example of one province) (Vietnamese)"
     u: https://vbpl.vn/FileData/TW/Lists/vbpq/Attachments/174703/VanBanGoc_04qdqp.signed.signed.pdf
+    d: 05/12/2026
+  - t: "Full text of the 2015 Civil Code: Articles 530–541 (thuvienphapluat.vn copy) (Vietnamese)"
     d: 05/12/2026
   - t: "Kinh Doanh Nhỏ – Delivery: capital, risks, who should try"
     u: https://kinhdoanhnho.com/en/articles/sector-delivery/
@@ -120,7 +123,15 @@ Put it in writing – even a confirmed Zalo message **[Expert judgement]**:
 | Customer refuses | Who pays the return trip |
 | COD | When and how it is paid back |
 
-Compensation for damaged or lost goods under the Civil Code's carriage contract rules: **[To be verified]** – which articles apply.
+The Civil Code treats this as a **contract for carriage of goods** **[Verified]**:
+- It can be oral, written or formed by conduct (Article 531). Messages are good evidence.
+- You must deliver in full, safely and on time. If you lose or damage goods you compensate, unless agreed otherwise (Article 534(5), Article 541(1)).
+- You do **not** compensate if the shop itself guards the goods en route (Article 536(3)), or in force majeure (Article 541(3)).
+- The shop must pack as agreed and give you the necessary information about the goods (Articles 532, 536).
+- You may **refuse** banned, dangerous or toxic goods (Article 535(4)).
+- If nobody is there to receive: you may leave the goods in storage and tell the shop at once; the shop pays reasonable storage costs (Article 538(3)).
+
+**[Inference]** The law allows "other agreements", so state a maximum compensation in writing, especially for valuable goods.
 
 ## 5. Combining both
 
@@ -144,7 +155,7 @@ Compensation for damaged or lost goods under the Civil Code's carriage contract 
 - **Spending COD money**, then coming up short at the end of the day.
 - **Not counting waiting time**, so income per hour looks higher than it is.
 - **Relying on one app** – one block and your income is gone.
-- **Carrying goods of unclear origin**, which can bring legal trouble.
+- **Carrying goods of unclear origin**, which can bring legal trouble. You may refuse banned or dangerous goods.
 - **No agreement on damage**, then arguments when something breaks.
 
 *General information only, not legal or tax advice. Check with the tax office or the commune People's Committee where you do business.*

@@ -58,7 +58,7 @@ upcoming: |
 | Photocopy, in tài liệu cho khách, scan, đóng gáy, ép plastic | **Khai báo hoạt động cơ sở dịch vụ photocopy** **[Đã xác nhận]** |
 | Dùng máy photocopy màu, máy in có chức năng photocopy màu | **Đăng ký trước khi sử dụng** **[Đã xác nhận]** |
 | In xuất bản phẩm, báo, tạp chí, tem, bao bì, giấy tờ có mệnh giá | Là "cơ sở in", có điều kiện và thủ tục riêng **[Đã xác nhận]**. Ngoài phạm vi bài này |
-| In ảnh, in áo, in thiệp, danh thiếp | **[Cần kiểm chứng]** có thuộc phạm vi hoạt động in theo Nghị định 60/2014 không |
+| In ảnh, in áo, in thiệp, danh thiếp | Theo Điều 2 Nghị định 60/2014, sản phẩm in làm trên mọi loại vật liệu, gồm cả tài liệu của cá nhân và "sản phẩm in khác" **[Đã xác nhận]**. Thủ tục riêng cho tiệm nhỏ: **[Cần kiểm chứng]** |
 
 Hoạt động in là ngành sản xuất, kinh doanh có điều kiện (Điều 3 Nghị định 60/2014). **[Đã xác nhận]**
 

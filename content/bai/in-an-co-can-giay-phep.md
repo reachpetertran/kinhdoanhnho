@@ -19,6 +19,8 @@ sources:
   - t: "Caselaw – Văn bản hợp nhất 02/VBHN-BTTTT ngày 01/03/2023 (Nghị định về hoạt động in): Điều 2, 25, 26, 30"
     u: https://caselaw.vn/van-ban-phap-luat/461784-van-ban-hop-nhat-so-02-vbhn-btttt-ngay-01-03-2023-cua-bo-truong-bo-thong-tin-va-truyen-thong-hop-nhat-nghi-dinh-quy-dinh-ve-hoat-dong-in
     d: 05/12/2026
+  - t: "Toàn văn Nghị định 60/2014/NĐ-CP, bản gốc năm 2014: Điều 2, 25, 26, 30 (bản tra cứu trên thuvienphapluat.vn)"
+    d: 05/12/2026
   - t: "Hoatieu – Mẫu tờ khai hoạt động cơ sở dịch vụ photocopy"
     u: https://hoatieu.vn/bieu-mau/mau-to-khai-hoat-dong-co-so-dich-vu-photocopy-4958
     d: 05/12/2026
@@ -39,7 +41,7 @@ upcoming: |
 | Photocopy, in tài liệu cho khách, scan, đóng gáy, ép plastic | Đăng ký hộ kinh doanh + **khai báo hoạt động cơ sở dịch vụ photocopy** | **[Đã xác nhận]** |
 | Thêm máy photocopy màu, máy in có chức năng photocopy màu | **Khai báo trước khi dùng** với cơ quan cấp tỉnh | **[Đã xác nhận]** |
 | In xuất bản phẩm, báo, tạp chí, tem, bao bì, giấy tờ có mệnh giá | Là **cơ sở in**: giấy phép hoặc đăng ký hoạt động in riêng | **[Đã xác nhận]** |
-| In ảnh, in áo, in thiệp, danh thiếp | Có thuộc phạm vi hoạt động in không | **[Cần kiểm chứng]** |
+| In ảnh, in áo, in thiệp, danh thiếp | Là "sản phẩm in" theo Điều 2 Nghị định 60/2014; thủ tục riêng cho tiệm nhỏ chưa rõ | **[Đã xác nhận]** / **[Cần kiểm chứng]** |
 
 **[Suy luận]** Với tiệm photocopy, "giấy phép" thực chất là **khai báo**. Khai báo không phải chờ cấp phép, nhưng phải làm đúng hạn.
 
@@ -59,6 +61,8 @@ upcoming: |
 - **Mua lại** máy màu đã đăng ký: làm hồ sơ chuyển nhượng với UBND cấp tỉnh nơi đã xác nhận **[Đã xác nhận]**.
 - **Thanh lý:** báo bằng văn bản cho nơi đã khai báo **[Đã xác nhận]**.
 
+**Lưu ý khi đọc tài liệu cũ:** bản gốc Nghị định 60/2014 từng cấm dùng máy photocopy màu để kinh doanh. Văn bản hợp nhất năm 2023 đã bỏ giới hạn này. Mẫu giấy xác nhận đăng ký máy màu nay có lựa chọn "phục vụ sản xuất kinh doanh" **[Đã xác nhận]**.
+
 Chi tiết khi mua máy: xem [mua máy mới hay máy cũ](/bai/may-in-photocopy-moi-hay-cu/).
 
 ## 4. Trách nhiệm của tiệm photocopy
@@ -69,7 +73,7 @@ Theo Điều 26 Nghị định 60/2014 **[Đã xác nhận]**:
 - **Báo kịp thời** cho cơ quan quản lý khi phát hiện bản sao có nội dung vi phạm quy định cấm của pháp luật. Xem [bài ngành, mục 7](/bai/nganh-in-an-photocopy/).
 - Người đứng đầu tiệm **chịu trách nhiệm** về hoạt động của tiệm.
 
-**Báo cáo định kỳ:** cơ sở photocopy là doanh nghiệp phải báo cáo năm. Hộ kinh doanh có phải báo cáo không: **[Cần kiểm chứng]**.
+**Báo cáo định kỳ:** có mẫu "Báo cáo hoạt động cơ sở dịch vụ photocopy" tính theo năm, từ 01/01 đến 31/12 **[Đã xác nhận]**. Hộ kinh doanh có phải nộp không: **[Cần kiểm chứng]**. Hỏi luôn khi nộp tờ khai.
 
 ## 5. Ví dụ thời gian chuẩn bị (ví dụ giả định)
 

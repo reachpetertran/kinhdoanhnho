@@ -16,12 +16,15 @@ legal:
   - "Nghị định 168/2025/NĐ-CP về đăng ký doanh nghiệp, ban hành 30/06/2025, hiệu lực 01/07/2025: khoản 3 Điều 82 (buôn chuyến, kinh doanh lưu động, làm dịch vụ có thu nhập thấp không phải đăng ký hộ kinh doanh, trừ ngành nghề có điều kiện; UBND tỉnh quy định mức thu nhập thấp) – còn hiệu lực, đã được sửa đổi"
   - "Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực 01/01/2025: khoản 2 Điều 47 (UBND tỉnh quy định việc dùng xe mô tô, xe gắn máy, xe thô sơ để kinh doanh vận chuyển hành khách, hàng hóa tại địa phương) – còn hiệu lực, đã được sửa đổi bởi Luật 118/2025/QH15"
   - "Nghị quyết 57/2025/NQ-HĐND của HĐND TP Hà Nội về vùng phát thải thấp, ban hành 26/11/2025, hiệu lực 10/12/2025: điểm c, d khoản 3 Điều 10 – còn hiệu lực"
+  - "Bộ luật Dân sự số 91/2015/QH13, ban hành 24/11/2015, hiệu lực 01/01/2017: Điều 530–541 (hợp đồng vận chuyển tài sản) – còn hiệu lực"
 sources:
   - t: "Bộ Tài chính – Hỏi đáp chính sách: trường hợp không phải đăng ký hộ kinh doanh (khoản 3 Điều 82 Nghị định 168/2025/NĐ-CP)"
     u: https://portal.mof.gov.vn/hoidapcstc/home/cthoidap/162205
     d: 05/12/2026
   - t: "VBPL – Quyết định 04/2025/QĐ-UBND tỉnh Bình Thuận (cũ) quy định chi tiết khoản 2 Điều 47 Luật Trật tự, an toàn giao thông đường bộ (ví dụ một tỉnh)"
     u: https://vbpl.vn/FileData/TW/Lists/vbpq/Attachments/174703/VanBanGoc_04qdqp.signed.signed.pdf
+    d: 05/12/2026
+  - t: "Toàn văn Bộ luật Dân sự 2015: Điều 530–541 (bản tra cứu trên thuvienphapluat.vn)"
     d: 05/12/2026
   - t: "Kinh Doanh Nhỏ – Ngành giao hàng, chở hàng: vốn, rủi ro, ai nên làm"
     u: https://kinhdoanhnho.com/bai/nganh-giao-hang/
@@ -117,7 +120,15 @@ Viết ra, dù chỉ là tin nhắn Zalo có xác nhận **[Đánh giá chuyên 
 | Khách không nhận | Ai trả tiền chiều về |
 | Tiền thu hộ | Trả lúc nào, bằng cách nào |
 
-Bồi thường khi làm hỏng, mất hàng theo hợp đồng vận chuyển trong Bộ luật Dân sự: **[Cần kiểm chứng]** điều khoản áp dụng.
+Bộ luật Dân sự gọi đây là **hợp đồng vận chuyển tài sản** **[Đã xác nhận]**:
+- Hợp đồng có thể bằng lời nói, văn bản hoặc hành vi cụ thể (Điều 531). Tin nhắn là bằng chứng tốt.
+- Bạn phải giao đủ, an toàn, đúng hạn. Làm mất, làm hỏng hàng thì bồi thường, trừ khi có thỏa thuận khác (khoản 5 Điều 534, khoản 1 Điều 541).
+- Bạn **không phải** bồi thường trong hai trường hợp. Một: cửa hàng tự trông coi hàng trên đường (khoản 3 Điều 536). Hai: bất khả kháng (khoản 3 Điều 541).
+- Cửa hàng phải đóng gói đúng quy cách đã thỏa thuận, cho biết thông tin cần thiết về hàng (Điều 532, Điều 536).
+- Bạn được **từ chối** chở hàng cấm giao dịch, hàng nguy hiểm, độc hại (khoản 4 Điều 535).
+- Khách không có mặt: có thể gửi giữ hàng và báo ngay cho cửa hàng. Cửa hàng chịu chi phí gửi giữ hợp lý (khoản 3 Điều 538).
+
+**[Suy luận]** Luật cho phép "thỏa thuận khác". Vì vậy hãy ghi mức đền tối đa trong tin nhắn, nhất là với hàng đắt tiền.
 
 ## 5. Kết hợp cả hai
 
@@ -141,7 +152,7 @@ Bồi thường khi làm hỏng, mất hàng theo hợp đồng vận chuyển t
 - **Tiêu lẫn tiền thu hộ**, cuối ngày thiếu tiền trả cửa hàng.
 - **Không ghi giờ chờ đơn**, tưởng thu nhập mỗi giờ cao hơn thật.
 - **Phụ thuộc một ứng dụng**, bị khóa tài khoản là mất hết thu nhập.
-- **Nhận hàng không rõ nguồn gốc** để giao, có thể dính trách nhiệm pháp lý.
+- **Nhận hàng không rõ nguồn gốc** để giao, có thể dính trách nhiệm pháp lý. Bạn có quyền từ chối hàng cấm, hàng nguy hiểm.
 - **Không thỏa thuận đền bù** trước, hàng vỡ thì tranh cãi.
 
 *Thông tin tham khảo, không thay thế tư vấn pháp lý hay thuế. Hãy đối chiếu với cơ quan thuế hoặc UBND xã nơi bạn kinh doanh.*

@@ -59,7 +59,7 @@ upcoming: |
 | Photocopying, printing customer documents, scanning, binding, laminating | **Declare the copy service establishment** **[Verified]** |
 | Colour copiers or printers with colour-copy functions | **Register before use** **[Verified]** |
 | Printing publications, newspapers, stamps, packaging, valuable papers | A "printing establishment" with separate conditions **[Verified]**. Outside this guide |
-| Photo printing, T-shirts, cards, business cards | **[To be verified]** whether within the scope of Decree 60/2014 |
+| Photo printing, T-shirts, cards, business cards | Under Article 2 of Decree 60/2014, printed products can be on any material, including personal documents and "other printed products" **[Verified]**. Procedure for a small shop: **[To be verified]** |
 
 Printing is a conditional production and business activity (Article 3, Decree 60/2014). **[Verified]**
 

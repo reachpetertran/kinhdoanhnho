@@ -114,6 +114,8 @@ From **01/01/2027**, Circular 63/2026/TT-BKHCN puts printers and copiers on the 
 - **Disposing of** a colour copier requires written notice to where it was declared **[Verified]**.
 - The exact receiving office today (Department of Culture or other): **[To be verified]** in your province.
 
+The original Decree 60/2014 banned colour copiers from business use. The 2023 consolidated text removed that limit **[Verified]**. Ignore old guides online.
+
 **[Inference]** When buying a used colour copier, ask the seller for a copy of the old registration confirmation. Without it, the transfer is hard.
 
 ## 6. Checklist

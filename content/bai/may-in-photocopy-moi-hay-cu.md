@@ -111,6 +111,8 @@ Từ **01/01/2027**, Thông tư 63/2026/TT-BKHCN có hiệu lực. Nhóm máy in
 - Khi **thanh lý** máy màu, phải báo bằng văn bản cho nơi đã khai báo **[Đã xác nhận]**.
 - Cơ quan nhận hồ sơ cụ thể hiện nay (Sở Văn hóa hay đơn vị khác): **[Cần kiểm chứng]** tại tỉnh bạn.
 
+Bản gốc Nghị định 60/2014 từng cấm dùng máy photocopy màu để kinh doanh. Văn bản hợp nhất 2023 đã bỏ giới hạn này **[Đã xác nhận]**. Đừng theo hướng dẫn cũ trên mạng.
+
 **[Suy luận]** Mua lại máy màu, hãy xin người bán bản giấy xác nhận đăng ký cũ. Thiếu giấy này, thủ tục chuyển nhượng sẽ khó.
 
 ## 6. Checklist
