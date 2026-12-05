@@ -99,7 +99,7 @@ Chạy cho ứng dụng: hỏi nền tảng có chương trình bảo hiểm tai
 
 - Tháng 6/2026, Bộ Nội vụ chưa tiếp thu đề xuất đưa tài xế công nghệ, shipper vào diện bảo hiểm xã hội bắt buộc **[Đã xác nhận]**.
 - Ngày 21/11/2026, Quốc hội thông qua Luật 57/2026/QH16 sửa Luật An toàn, vệ sinh lao động, hiệu lực 01/3/2027 **[Đã xác nhận]**. Luật này **không** đưa shipper vào bảo hiểm bắt buộc **[Đã xác nhận]**.
-- Luật này có quy định cho người làm việc **không theo hợp đồng lao động**. Khi người đó bị tai nạn chết hoặc bị thương nặng, gia đình hoặc người phát hiện **khai báo ngay với UBND xã** nơi xảy ra **[Đã xác nhận]**. UBND xã lập biên bản, báo cáo cơ quan cấp tỉnh.
+- Luật này có quy định cho người làm việc **không theo hợp đồng lao động**. Khi người đó chết hoặc bị thương nặng do tai nạn, người nhà hoặc người phát hiện **báo ngay UBND xã** nơi xảy ra **[Đã xác nhận]**. UBND xã lập biên bản, báo cáo cơ quan cấp tỉnh.
 - Luật sửa đổi Luật Bảo hiểm xã hội cũng thông qua cùng ngày. Có mở rộng cho shipper không: **[Cần kiểm chứng]** khi có toàn văn.
 
 **[Suy luận]** Trong lúc chờ, đừng đợi luật. Tự mua bảo hiểm y tế, tai nạn ngay khi bắt đầu chạy.
