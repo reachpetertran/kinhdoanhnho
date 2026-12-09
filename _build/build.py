@@ -63,14 +63,14 @@ LANGS = {
     "vi": dict(
         code="vi", pre="", name="Kinh Doanh Nhỏ", tag="Tự học mở hộ kinh doanh – vốn nhỏ, làm đúng luật, giữ được tiền",
         p=dict(cur="lo-trinh/", pil="chu-de/", sec="nganh-nghe/", arts="bai/", about="gioi-thieu/", disc="mien-tru/"),
-        nav=["Lộ trình", "Chủ đề", "Ngành nghề", "Tất cả bài", "Giới thiệu", "Miễn trừ"],
+        nav=["Lộ trình", "Chủ đề", "Ngành nghề", "Tất cả bài", "Giới thiệu", "Miễn trừ"], home_nav="Trang chủ",
         bar="Luật thuế và đăng ký hộ kinh doanh thay đổi nhiều từ 2025–2026. Mỗi bài ghi rõ ngày kiểm tra gần nhất.",
         bar_link="Cách đọc nhãn →", switch="English", skip="Bỏ qua, tới nội dung",
         foot1="– trang tự học miễn phí, phi lợi nhuận, không đăng nhập, không quảng cáo, không theo dõi. Người biên soạn: Peter Tran.",
         foot2='Thông tin trên trang để <b>tham khảo</b>, không thay thế tư vấn pháp lý hay thuế cho từng trường hợp. Hãy đối chiếu với cơ quan thuế hoặc UBND xã nơi bạn kinh doanh. Xem <a href="{disc}">miễn trừ trách nhiệm</a>.',
         foot3="Học thêm miễn phí:", foot4="Nội dung tự viết:", foot5="Văn bản pháp luật trích dẫn không thuộc đối tượng bảo hộ quyền tác giả.",
         lic="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.vi",
-        n_arts="bài", soon="Sắp có", draft="Nháp – chưa đăng", checked="Đúng đến ngày", by="Biên soạn: Peter Tran",
+        n_arts="bài", read="Đọc bài", soon="Sắp có", draft="Nháp – chưa đăng", checked="Đúng đến ngày", by="Biên soạn: Peter Tran",
         summary="Tóm tắt", legal="Căn cứ pháp lý", upcoming="Sắp thay đổi", sources="Nguồn", open="mở", accessed="tra cứu",
         report="Thấy thông tin sai hoặc đã cũ? Hãy báo cho người biên soạn để sửa. Bài này không thay thế tư vấn pháp lý hay thuế.",
         crumb_arts="Bài", crumb_pil="Chủ đề", crumb_sec="Ngành nghề",
@@ -81,14 +81,14 @@ LANGS = {
     "en": dict(
         code="en", pre="en/", name="Kinh Doanh Nhỏ", tag="Small business self-study for Vietnam – start small, stay legal, keep your cash",
         p=dict(cur="en/roadmap/", pil="en/topics/", sec="en/sectors/", arts="en/articles/", about="en/about/", disc="en/disclaimer/"),
-        nav=["Roadmap", "Topics", "Sectors", "All articles", "About", "Disclaimer"],
+        nav=["Roadmap", "Topics", "Sectors", "All articles", "About", "Disclaimer"], home_nav="Home",
         bar="Vietnam's household business tax and registration rules changed a lot in 2025–2026. Every article shows the date it was last checked.",
         bar_link="About the labels →", switch="Tiếng Việt", skip="Skip to content",
         foot1="– a free, non-profit self-study site. No login, no ads, no tracking. Compiled by Peter Tran.",
         foot2='This site is for <b>general information</b> only and is not legal or tax advice for any individual case. Check with the tax office or the commune People\'s Committee where you do business. See the <a href="{disc}">disclaimer</a>.',
         foot3="Learn more for free:", foot4="Original content:", foot5="Quoted legal texts are not subject to copyright under Vietnamese law. English quotations of Vietnamese law are unofficial translations; the Vietnamese text prevails.",
         lic="https://creativecommons.org/licenses/by-nc-sa/4.0/",
-        n_arts="articles", soon="Coming soon", draft="Draft – not published", checked="Checked on", by="Compiled by Peter Tran",
+        n_arts="articles", read="Read", soon="Coming soon", draft="Draft – not published", checked="Checked on", by="Compiled by Peter Tran",
         summary="In short", legal="Legal basis", upcoming="Coming changes", sources="Sources", open="open", accessed="accessed",
         report="Spotted something wrong or out of date? Please tell the editor. This article is not legal or tax advice.",
         crumb_arts="Articles", crumb_pil="Topics", crumb_sec="Sectors",
@@ -124,12 +124,14 @@ def local_slug(L, vi_slug):
     return s if s and s in ART_BY[L["code"]] else None
 
 
-def page(L, path, title, body, alt, desc=""):
+def page(L, path, title, body, alt, desc="", band=""):
     depth = 0 if path in ("", "404.html") else path.strip("/").count("/") + 1
     r = "/" if path == "404.html" and not PREVIEW else "../" * depth
     idx = "index.html" if PREVIEW else ""
-    nav = "".join(f'<a href="{r}{h}{idx}"{" aria-current=page" if path.startswith(h) and h else ""}>{l}</a>'
-                  for h, l in zip(L["p"].values(), L["nav"]))
+    # Đầu trang một hàng như daynentang/anuongvandong: Trang chủ + 5 mục; "Miễn trừ" chuyển xuống chân trang
+    items = [(L["pre"], L["home_nav"])] + [(h, l) for (k, h), l in zip(L["p"].items(), L["nav"]) if k != "disc"]
+    nav = "".join(f'<a href="{r}{h}{idx}"{" aria-current=page" if (path == h if h == L["pre"] else path.startswith(h)) else ""}>{l}</a>'
+                  for h, l in items)
     home = r + L["pre"] + idx
     body = (body.replace("{{R}}", r).replace("{{I}}", idx).replace("{home}", home)
             .replace("{cur}", r + L["p"]["cur"] + idx).replace("{disc}", r + L["p"]["disc"] + idx))
@@ -153,12 +155,12 @@ def page(L, path, title, body, alt, desc=""):
 <meta property="og:image" content="{SITE}/assets/logo-1024.png">
 </head><body>
 <a class="skip" href="#main">{L['skip']}</a>
-<div class="sos"><div class="wrap"><span>{L['bar']}</span><a href="{r}{L['p']['about']}{idx}#nhan">{L['bar_link']}</a></div></div>
-<header class="top"><div class="wrap top-in">
-<a class="brand" href="{home}"><img class="logo" src="{r}assets/logo-icon.svg" alt="" width="40" height="40"><span>{L['name']}<small>{L['tag']}</small></span></a>
-<nav class="nav" aria-label="Menu">{nav}</nav>{switch}</div></header>
-<main id="main"><div class="wrap">{body}</div></main>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="{home}"><img src="{r}assets/logo-icon.svg" alt="" width="38" height="38"><span>kinhdoanhnho.com</span></a>
+<nav class="nav" aria-label="Menu">{nav}{switch}</nav></div></header>
+<main id="main"{' class="co-dai"' if band else ''}>{band.replace("{{R}}", r).replace("{{I}}", idx)}<div class="wrap">{body}</div></main>
 <footer><div class="wrap">
+<p class="foot-links"><a href="{r}{L['p']['about']}{idx}">{L['nav'][4]}</a> · <a href="{r}{L['p']['disc']}{idx}">{L['nav'][5]}</a> · <a href="{r}{L['p']['about']}{idx}#nhan">{L['bar_link'].rstrip(' →')}</a></p>
 <p><b>{L['name']}</b> {L['foot1']}</p>
 <p>{L['foot2'].replace('{disc}', r + L['p']['disc'] + idx)}</p>
 <p>{L['foot3']} {sis}</p>
@@ -171,7 +173,10 @@ def page(L, path, title, body, alt, desc=""):
 
 def card(L, a):
     t = f'<span class="tag chk">{L["draft"]}</span>' if a.get("status") != "published" else ""
-    return f'<li><a class="card" href="{art_url(L, a["slug"])}"><b>{e(a["title"])}</b>{t}<span class="muted small">{e(a["short"])}</span></a></li>'
+    p = next((x for x in PILLARS if x["code"] == a.get("pillar")), None)
+    chip = f'<span class="chip-cd">{e(f(p, "name", L))}</span>' if p else ""
+    return (f'<li><a class="card" href="{art_url(L, a["slug"])}">{chip}<b>{e(a["title"])}</b>{t}'
+            f'<span class="muted small">{e(a["short"])}</span><span class="doc-them">{L["read"]} →</span></a></li>')
 
 
 def soon_card(L, title, sub="", plan=None):
@@ -256,17 +261,20 @@ HOME = {
 def home(L):
     H = HOME[L["code"]]
     latest = sorted(ART[L["code"]], key=lambda a: a.get("order", 99))[:6]
-    lat = (f'<h2>{"Bài mới" if L["code"] == "vi" else "Latest articles"}</h2><ul class="cards">{"".join(card(L, a) for a in latest)}</ul>'
+    lat = (f'<h2>{"Bài mới" if L["code"] == "vi" else "Latest articles"}</h2><ul class="cards grid">{"".join(card(L, a) for a in latest)}</ul>'
            if latest else f'<p class="note">{L["empty"]}</p>')
-    body = f"""<section class="hero"><img class="hero-badge" src="{{{{R}}}}assets/logo.svg" alt="{H['logo_alt']}" width="190" height="203">
+    pic = (hinh_nen.kinhdoanhnho() if L["code"] == "vi" else
+           f'<figure class="huy-hieu"><img src="{{{{R}}}}assets/logo.svg" alt="{H["logo_alt"]}" width="300" height="320"></figure>')
+    band = f"""<section class="band hero-nen"><div class="rong">
+<div><p class="eyebrow">{L['bar']} <a href="{{{{R}}}}{L['p']['about']}{{{{I}}}}#nhan">{L['bar_link']}</a></p>
 <h1>{H['h1']}</h1><p class="lead">{H['lead']}</p>
-<p><a class="btn" href="{{{{R}}}}{L['p']['cur']}{{{{I}}}}">{H['b1']}</a><a class="btn alt" href="{{{{R}}}}{L['p']['sec']}{{{{I}}}}">{H['b2']}</a></p></section>
-{hinh_nen.kinhdoanhnho() if L["code"] == "vi" else ""}
-{lat}
+<p class="cta"><a class="btn" href="{{{{R}}}}{L['p']['cur']}{{{{I}}}}">{H['b1']}</a><a class="btn ghost" href="{{{{R}}}}{L['p']['sec']}{{{{I}}}}">{H['b2']}</a></p></div>
+<div class="hero-hinh">{pic}</div></div></section>"""
+    body = f"""{lat}
 <h2>{H['h_pil']}</h2><ul class="cards grid">{"".join(pillar_card(L, p) for p in PILLARS)}</ul>
 <h2>{H['h_sec']}</h2><p>{H['sec_lead']}</p><ul class="cards grid">{"".join(sector_card(L, s) for s in SECTORS)}</ul>
-<h2>{H['h_rule']}</h2>{H['rules']}"""
-    page(L, L["pre"], L["name"], body, "en/" if L["code"] == "vi" else "")
+<h2>{H['h_rule']}</h2><div class="quy-tac">{H['rules']}</div>"""
+    page(L, L["pre"], L["name"], body, "en/" if L["code"] == "vi" else "", band=band)
 
 
 def pillars(L):
@@ -328,7 +336,7 @@ def articles(L):
         alt = f'{o["p"]["arts"]}{pair}/' if pair and pair in ART_BY[o["code"]] else None
         body = f"""<p class="crumb"><a href="{{{{R}}}}{L['p']['arts']}{{{{I}}}}">{L['crumb_arts']}</a> › {crumb}</p>{draft}
 <h1>{e(a["title"])}</h1>
-<p class="meta">{L['checked']} {e(a["checked"])} · {L['by']}</p>
+<p class="chips"><span class="chip ok">{L['checked']} {e(a["checked"])}</span><a class="chip" href="{{{{R}}}}{L["p"]["pil"]}{p["code"]}/{{{{I}}}}">{e(f(p, "name", L))}</a><span class="chip">{L['by']}</span></p>
 <div class="sum"><b>{L['summary']}</b><ul>{"".join(f"<li>{e(x)}</li>" for x in a["summary"])}</ul></div>
 {legal}
 {md(a["body"])}
