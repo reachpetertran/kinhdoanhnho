@@ -1,3 +1,4 @@
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(__file__)); import hinh_nen
 #!/usr/bin/env python3
 """Bộ sinh trang tĩnh song ngữ cho kinhdoanhnho.com (cùng mô hình với trachnhiemxahoi.com).
 
@@ -260,6 +261,7 @@ def home(L):
     body = f"""<section class="hero"><img class="hero-badge" src="{{{{R}}}}assets/logo.svg" alt="{H['logo_alt']}" width="190" height="203">
 <h1>{H['h1']}</h1><p class="lead">{H['lead']}</p>
 <p><a class="btn" href="{{{{R}}}}{L['p']['cur']}{{{{I}}}}">{H['b1']}</a><a class="btn alt" href="{{{{R}}}}{L['p']['sec']}{{{{I}}}}">{H['b2']}</a></p></section>
+{hinh_nen.kinhdoanhnho() if L["code"] == "vi" else ""}
 {lat}
 <h2>{H['h_pil']}</h2><ul class="cards grid">{"".join(pillar_card(L, p) for p in PILLARS)}</ul>
 <h2>{H['h_sec']}</h2><p>{H['sec_lead']}</p><ul class="cards grid">{"".join(sector_card(L, s) for s in SECTORS)}</ul>
