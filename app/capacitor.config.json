@@ -1,0 +1,13 @@
+{
+  "appId": "com.kinhdoanhnho.app",
+  "appName": "Kinh Doanh Nhỏ",
+  "webDir": "www",
+  "android": {
+    "androidScheme": "https",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SystemBars": { "insetsHandling": "css" }
+  }
+}
