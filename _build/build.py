@@ -475,6 +475,9 @@ def main():
     if not PREVIEW:
         leaked = [a["slug"] for k in ART for a in ART[k] if a.get("status") != "published"]
         assert not leaked, f"Bài nháp lọt ra public: {leaked}"
+    if not PREVIEW:
+        import lessons_json
+        lessons_json.run(OUT)
     print(f"OK -> {OUT.name}/ : {len(ART['vi'])} bài VI, {len(ART['en'])} bài EN")
 
 

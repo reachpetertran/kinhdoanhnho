@@ -1,0 +1,791 @@
+{
+ "phien_ban": "v1",
+ "site": "kinhdoanhnho.com",
+ "giay_phep": "CC BY-NC-SA 4.0",
+ "so_bai": 87,
+ "bai": [
+  {
+   "id": "thue-ho-kinh-doanh-2026",
+   "khoa": "thue",
+   "tieu_de": "Thuế hộ kinh doanh từ 2026: ngưỡng 1 tỷ và những việc phải làm",
+   "mo_ta": "Doanh thu cả năm từ 1 tỷ đồng trở xuống thì không nộp thuế GTGT, TNCN, nhưng vẫn phải thông báo doanh thu. Trên 1 tỷ thì khai thuế theo quý và dùng hóa đơn điện tử.",
+   "url": "https://kinhdoanhnho.com/bai/thue-ho-kinh-doanh-2026/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/household-business-tax-2026/"
+  },
+  {
+   "id": "dang-ky-ho-kinh-doanh",
+   "khoa": "phap-ly",
+   "tieu_de": "Đăng ký hộ kinh doanh sau sáp nhập: nộp ở đâu, cần gì",
+   "mo_ta": "Hồ sơ chỉ gồm giấy đề nghị theo mẫu, nộp cho cơ quan đăng ký kinh doanh cấp xã hoặc nộp online. Có kết quả trong 3 ngày làm việc. Mỗi người chỉ được đăng ký một hộ kinh doanh.",
+   "url": "https://kinhdoanhnho.com/bai/dang-ky-ho-kinh-doanh/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/registering-household-business/"
+  },
+  {
+   "id": "tach-tien-hai-ngan",
+   "khoa": "quan-ly-tien",
+   "tieu_de": "Tách tiền kinh doanh và tiền nhà: quy tắc hai ngăn",
+   "mo_ta": "Để tiền bán hàng và tiền chi tiêu gia đình ở hai nơi khác nhau, tự trả lương cố định cho mình. Quy tắc đơn giản này giúp bạn biết quán lời hay lỗ thật.",
+   "url": "https://kinhdoanhnho.com/bai/tach-tien-hai-ngan/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/two-pocket-rule/"
+  },
+  {
+   "id": "truoc-khi-mo-nam-cau-tu-hoi",
+   "khoa": "kiem-chung",
+   "tieu_de": "Trước khi mở: năm câu tự hỏi về tiền, thời gian và rủi ro",
+   "mo_ta": "Trả lời thật năm câu hỏi này trước khi bỏ tiền. Nếu có câu chưa trả lời được, hãy làm nhỏ hơn hoặc lùi lại.",
+   "url": "https://kinhdoanhnho.com/bai/truoc-khi-mo-nam-cau-tu-hoi/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/five-questions-before-you-start/"
+  },
+  {
+   "id": "ban-thu-truoc-khi-thue-mat-bang",
+   "khoa": "kiem-chung",
+   "tieu_de": "Bán thử trước khi thuê mặt bằng",
+   "mo_ta": "Bán thử một sản phẩm trong 4–8 tuần, với số vốn nhỏ, để biết khách có mua thật không trước khi ký hợp đồng thuê.",
+   "url": "https://kinhdoanhnho.com/bai/ban-thu-truoc-khi-thue-mat-bang/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/sell-small-before-renting/"
+  },
+  {
+   "id": "hoi-khach-dung-cach",
+   "khoa": "kiem-chung",
+   "tieu_de": "Hỏi khách đúng cách: đừng hỏi “có mua không”",
+   "mo_ta": "Người được hỏi thường trả lời cho bạn vui. Hãy hỏi về việc họ đã làm, đã mua, đã trả bao nhiêu, thay vì hỏi họ có thích ý tưởng của bạn không.",
+   "url": "https://kinhdoanhnho.com/bai/hoi-khach-dung-cach/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/talking-to-customers/"
+  },
+  {
+   "id": "gia-von-gia-ban-tien-loi",
+   "khoa": "quan-ly-tien",
+   "tieu_de": "Giá vốn, giá bán và tiền lời trên mỗi đơn",
+   "mo_ta": "Tính xem mỗi món bán ra thật sự còn lại bao nhiêu tiền, sau khi trừ nguyên liệu, bao bì và phí. Đây là con số nền cho mọi phép tính sau.",
+   "url": "https://kinhdoanhnho.com/bai/gia-von-gia-ban-tien-loi/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/unit-cost-price-profit/"
+  },
+  {
+   "id": "diem-hoa-von",
+   "khoa": "quan-ly-tien",
+   "tieu_de": "Tính điểm hòa vốn bằng một bảng tính",
+   "mo_ta": "Điểm hòa vốn là số đơn phải bán mỗi tháng để không lời không lỗ. Chỉ cần ba con số và một phép chia.",
+   "url": "https://kinhdoanhnho.com/bai/diem-hoa-von/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/break-even-point/"
+  },
+  {
+   "id": "quy-du-phong",
+   "khoa": "quan-ly-tien",
+   "tieu_de": "Quỹ dự phòng: cần để riêng bao nhiêu tháng chi phí",
+   "mo_ta": "Quỹ dự phòng là tiền để riêng, chỉ dùng khi doanh thu không đủ trả chi phí. Có quỹ này, bạn có thời gian sửa sai thay vì phải đóng cửa vội.",
+   "url": "https://kinhdoanhnho.com/bai/quy-du-phong/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/cash-reserve/"
+  },
+  {
+   "id": "chon-mat-bang-hop-dong-thue",
+   "khoa": "phap-ly",
+   "tieu_de": "Chọn mặt bằng và đọc hợp đồng thuê: điều khoản cần soát",
+   "mo_ta": "Trước khi đặt cọc, hãy kiểm tra người cho thuê có quyền cho thuê không, mặt bằng có hợp với ngành của bạn không, và đọc kỹ các điều khoản về cọc, tăng giá, chấm dứt hợp đồng.",
+   "url": "https://kinhdoanhnho.com/bai/chon-mat-bang-hop-dong-thue/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/choosing-premises-lease/"
+  },
+  {
+   "id": "so-thu-chi-moi-ngay",
+   "khoa": "quan-ly-tien",
+   "tieu_de": "Sổ thu chi 10 phút mỗi ngày",
+   "mo_ta": "Mỗi tối dành 10 phút ghi tiền vào, tiền ra và hàng lấy về nhà. Hộ có doanh thu từ 1 tỷ trở xuống vẫn phải ghi sổ doanh thu theo mẫu S1a-HKD.",
+   "url": "https://kinhdoanhnho.com/bai/so-thu-chi-moi-ngay/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/daily-cash-book/"
+  },
+  {
+   "id": "tu-tra-luong-cho-minh",
+   "khoa": "quan-ly-tien",
+   "tieu_de": "Tự trả lương cho mình",
+   "mo_ta": "Lương của chủ quán là một khoản chi phí cố định, trả đều từ ngăn kinh doanh. Mức lương nên dựa trên tiền lời trung bình 3 tháng, không dựa trên tháng bán đắt nhất.",
+   "url": "https://kinhdoanhnho.com/bai/tu-tra-luong-cho-minh/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/paying-yourself/"
+  },
+  {
+   "id": "hang-ton-kho",
+   "khoa": "quan-ly-tien",
+   "tieu_de": "Hàng tồn, hàng hỏng và tiền bị “chôn” trong kho",
+   "mo_ta": "Hàng nằm trên kệ là tiền chưa quay về. Đếm hàng định kỳ, bán hàng nhập trước ra trước, nhập ít mà nhiều lần, và xả hàng chậm trước khi hết hạn.",
+   "url": "https://kinhdoanhnho.com/bai/hang-ton-kho/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/stock-and-spoilage/"
+  },
+  {
+   "id": "vay-von-tin-dung-den",
+   "khoa": "quan-ly-tien",
+   "tieu_de": "Vay vốn kinh doanh: nguồn vay chính thức và dấu hiệu tín dụng đen",
+   "mo_ta": "Chỉ vay khi biết rõ tiền vay dùng vào việc gì và trả bằng tiền nào. Ưu tiên ngân hàng và Ngân hàng Chính sách xã hội. Cho vay giữa người với người không được quá 20%/năm.",
+   "url": "https://kinhdoanhnho.com/bai/vay-von-tin-dung-den/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/borrowing-and-loan-sharks/"
+  },
+  {
+   "id": "ho-kinh-doanh-va-cong-ty",
+   "khoa": "phap-ly",
+   "tieu_de": "Hộ kinh doanh là gì, ai được đăng ký, khác công ty ra sao",
+   "mo_ta": "Hộ kinh doanh là cách đơn giản nhất để kinh doanh hợp pháp, nhưng chủ hộ chịu trách nhiệm bằng toàn bộ tài sản. Công ty giới hạn rủi ro hơn, đổi lại sổ sách và thủ tục nặng hơn.",
+   "url": "https://kinhdoanhnho.com/bai/ho-kinh-doanh-va-cong-ty/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/household-business-vs-company/"
+  },
+  {
+   "id": "nganh-nghe-co-dieu-kien",
+   "khoa": "phap-ly",
+   "tieu_de": "Ngành nghề kinh doanh có điều kiện và giấy phép con",
+   "mo_ta": "Có Giấy chứng nhận hộ kinh doanh chưa chắc đã được bán. Ăn uống, rượu, thuốc lá, gas, cầm đồ, karaoke, nhà nghỉ, xoa bóp… phải đáp ứng thêm điều kiện riêng, nhiều ngành cần giấy phép con.",
+   "url": "https://kinhdoanhnho.com/bai/nganh-nghe-co-dieu-kien/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/conditional-trades-permits/"
+  },
+  {
+   "id": "pccc-cua-hang-tai-nha",
+   "khoa": "phap-ly",
+   "tieu_de": "Phòng cháy, chữa cháy cho cửa hàng tại nhà",
+   "mo_ta": "Nhà vừa ở vừa bán hàng phải có bình chữa cháy, lối thoát nạn thông thoáng, biển báo và ngăn cách khu chứa hàng dễ cháy với chỗ ở. Bán hàng dễ cháy nổ thì cấm ngủ trong khu kinh doanh.",
+   "url": "https://kinhdoanhnho.com/bai/pccc-cua-hang-tai-nha/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/fire-safety-shop-at-home/"
+  },
+  {
+   "id": "an-toan-thuc-pham-quan-an",
+   "khoa": "phap-ly",
+   "tieu_de": "Quán ăn nhỏ có cần giấy chứng nhận an toàn thực phẩm?",
+   "mo_ta": "Quán ăn có cửa hàng cố định, đã đăng ký hộ kinh doanh, nhìn chung phải có giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm. Xe đẩy, gánh hàng thức ăn đường phố thì không cần giấy, nhưng vẫn phải giữ điều kiện vệ sinh.",
+   "url": "https://kinhdoanhnho.com/bai/an-toan-thuc-pham-quan-an/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/food-safety-small-eatery/"
+  },
+  {
+   "id": "bien-hieu-via-he-tieng-on",
+   "khoa": "phap-ly",
+   "tieu_de": "Biển hiệu, vỉa hè, tiếng ồn: những lỗi cửa hàng nhỏ hay gặp",
+   "mo_ta": "Biển hiệu ghi đúng tên trên giấy đăng ký và không quá khổ. Bày hàng, kê bàn ra vỉa hè khi chưa được phép bị phạt 2–3 triệu đồng. Mở loa to có thể bị phạt bất kỳ giờ nào trong ngày.",
+   "url": "https://kinhdoanhnho.com/bai/bien-hieu-via-he-tieng-on/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/signs-pavements-noise/"
+  },
+  {
+   "id": "tam-ngung-thay-doi-cham-dut",
+   "khoa": "phap-ly",
+   "tieu_de": "Tạm ngừng, thay đổi, chấm dứt hộ kinh doanh",
+   "mo_ta": "Thay đổi địa chỉ, ngành nghề, vốn thì báo trong 10 ngày. Nghỉ từ 15 ngày trở lên thì báo trước ít nhất 3 ngày làm việc, mỗi lần tối đa 1 năm. Muốn đóng hẳn thì trả hết nợ và thuế trước, rồi nộp thông báo chấm dứt.",
+   "url": "https://kinhdoanhnho.com/bai/tam-ngung-thay-doi-cham-dut/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/pausing-changing-closing/"
+  },
+  {
+   "id": "thong-bao-doanh-thu-duoi-1-ty",
+   "khoa": "thue",
+   "tieu_de": "Thông báo doanh thu cho hộ dưới 1 tỷ, từng bước",
+   "mo_ta": "Hộ có doanh thu cả năm từ 1 tỷ đồng trở xuống không nộp thuế, nhưng phải nộp Thông báo doanh thu (mẫu 01/TKN-CNKD) đúng hạn. Doanh thu năm 2026 báo chậm nhất 31/01/2027.",
+   "url": "https://kinhdoanhnho.com/bai/thong-bao-doanh-thu-duoi-1-ty/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/reporting-revenue-under-1-billion/"
+  },
+  {
+   "id": "khai-thue-quy-tren-1-ty",
+   "khoa": "thue",
+   "tieu_de": "Hộ trên 1 tỷ: khai thuế theo quý và chọn cách tính thuế",
+   "mo_ta": "Doanh thu cả năm trên 1 tỷ thì khai và nộp thuế theo quý, hạn là ngày cuối tháng đầu quý sau. Từ 1 đến 3 tỷ được chọn tính TNCN trên doanh thu hoặc trên thu nhập, giữ 2 năm.",
+   "url": "https://kinhdoanhnho.com/bai/khai-thue-quy-tren-1-ty/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/quarterly-returns-over-1-billion/"
+  },
+  {
+   "id": "hoa-don-dien-tu-may-tinh-tien",
+   "khoa": "thue",
+   "tieu_de": "Hóa đơn điện tử và máy tính tiền cho hộ kinh doanh",
+   "mo_ta": "Doanh thu cả năm trên 1 tỷ thì bắt buộc dùng hóa đơn điện tử có mã hoặc hóa đơn từ máy tính tiền kết nối cơ quan thuế. Vượt 1 tỷ giữa năm thì đăng ký trong 30 ngày. Dưới 1 tỷ thì tự nguyện.",
+   "url": "https://kinhdoanhnho.com/bai/hoa-don-dien-tu-may-tinh-tien/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/e-invoices-cash-registers/"
+  },
+  {
+   "id": "ban-tren-san-tmdt-thue",
+   "khoa": "thue",
+   "tieu_de": "Bán trên sàn thương mại điện tử: sàn trừ thuế ra sao, khi nào được hoàn",
+   "mo_ta": "Sàn có chức năng đặt hàng và thanh toán sẽ trừ thuế trên từng đơn, ví dụ hàng hóa 1% GTGT và 0,5% TNCN. Cả năm từ 1 tỷ trở xuống thì số bị trừ được hoàn hoặc bù trừ ngay trên Thông báo doanh thu.",
+   "url": "https://kinhdoanhnho.com/bai/ban-tren-san-tmdt-thue/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/marketplace-tax-withholding/"
+  },
+  {
+   "id": "ban-qua-mang-xa-hoi-tu-khai-thue",
+   "khoa": "thue",
+   "tieu_de": "Bán qua Facebook, Zalo, livestream: tự khai thuế thế nào",
+   "mo_ta": "Bán qua mạng xã hội mà khách chuyển khoản thẳng cho bạn thì không ai trừ thuế thay. Bạn tự cộng doanh thu, tự khai theo đúng nhóm, như hộ bán tại cửa hàng.",
+   "url": "https://kinhdoanhnho.com/bai/ban-qua-mang-xa-hoi-tu-khai-thue/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/social-media-selling-tax/"
+  },
+  {
+   "id": "so-sach-can-giu",
+   "khoa": "thue",
+   "tieu_de": "Sổ sách cần giữ: chứng minh doanh thu và chi phí",
+   "mo_ta": "Từ 2026 hộ kinh doanh ghi sổ theo Thông tư 152/2025. Hộ không chịu thuế dùng sổ doanh thu S1a-HKD; hộ tính thuế trên thu nhập cần 4 sổ. Giữ sổ, hóa đơn, chứng từ ít nhất 5 năm.",
+   "url": "https://kinhdoanhnho.com/bai/so-sach-can-giu/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/records-to-keep/"
+  },
+  {
+   "id": "thue-cho-thue-nha-phong-tro",
+   "khoa": "thue",
+   "tieu_de": "Cho thuê nhà, phòng trọ phải nộp thuế gì",
+   "mo_ta": "Tiền cho thuê cả năm từ 1 tỷ trở xuống thì không nộp thuế, nhưng phải thông báo doanh thu (mẫu 01/BĐS). Trên 1 tỷ thì GTGT 5% trên toàn bộ tiền thuê và TNCN 5% trên phần vượt 1 tỷ.",
+   "url": "https://kinhdoanhnho.com/bai/thue-cho-thue-nha-phong-tro/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/tax-on-renting-rooms/"
+  },
+  {
+   "id": "thue-nguoi-lam-hop-dong-luong-toi-thieu",
+   "khoa": "lao-dong",
+   "tieu_de": "Thuê người làm: hợp đồng, thử việc, lương tối thiểu vùng",
+   "mo_ta": "Thuê người làm từ đủ 1 tháng thì phải ký hợp đồng lao động bằng văn bản. Lương không được thấp hơn lương tối thiểu vùng; mức này tăng từ 01/01/2027.",
+   "url": "https://kinhdoanhnho.com/bai/thue-nguoi-lam-hop-dong-luong-toi-thieu/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/hiring-staff-contracts-minimum-wage/"
+  },
+  {
+   "id": "dong-bhxh-cho-nhan-vien",
+   "khoa": "lao-dong",
+   "tieu_de": "Đóng BHXH cho nhân viên khi nào là bắt buộc",
+   "mo_ta": "Hợp đồng lao động từ đủ 1 tháng thì phải đóng BHXH, BHYT, BHTN cho người làm. Chủ đóng 21,5%, người làm đóng 10,5% trên lương ghi trong hợp đồng. Đăng ký trong 30 ngày.",
+   "url": "https://kinhdoanhnho.com/bai/dong-bhxh-cho-nhan-vien/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/staff-social-insurance/"
+  },
+  {
+   "id": "chu-ho-kinh-doanh-dong-bhxh",
+   "khoa": "lao-dong",
+   "tieu_de": "Chủ hộ kinh doanh có phải đóng BHXH? Lộ trình đến 2029",
+   "mo_ta": "Từ 2026, chủ hộ có doanh thu năm trên 1 tỷ đồng phải đóng BHXH bắt buộc (29,5% gồm BHYT). Hộ từ 1 tỷ trở xuống được đóng tự nguyện. Từ 01/7/2029, mọi chủ hộ có đăng ký đều bắt buộc.",
+   "url": "https://kinhdoanhnho.com/bai/chu-ho-kinh-doanh-dong-bhxh/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/owner-social-insurance/"
+  },
+  {
+   "id": "nguoi-nha-phu-lao-dong-duoi-18",
+   "khoa": "lao-dong",
+   "tieu_de": "Nhờ người nhà phụ, nhận người dưới 18 tuổi: luật nói gì",
+   "mo_ta": "Người nhà phụ giúp không lương thường không phải quan hệ lao động; trả lương và giao việc thì phải làm như thuê người. Nhận người dưới 18 tuổi cần đồng ý bằng văn bản của cha mẹ, giới hạn giờ và loại việc.",
+   "url": "https://kinhdoanhnho.com/bai/nguoi-nha-phu-lao-dong-duoi-18/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/family-helpers-under-18/"
+  },
+  {
+   "id": "an-toan-lao-dong-cua-hang-nho",
+   "khoa": "lao-dong",
+   "tieu_de": "An toàn khi làm việc trong cửa hàng nhỏ",
+   "mo_ta": "Hộ kinh doanh có thuê người cũng phải bảo đảm an toàn, vệ sinh lao động. Khi có tai nạn, chủ phải sơ cứu, trả chi phí y tế, trả đủ lương trong thời gian điều trị. Phòng ngừa rẻ hơn nhiều.",
+   "url": "https://kinhdoanhnho.com/bai/an-toan-lao-dong-cua-hang-nho/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/workplace-safety-small-shop/"
+  },
+  {
+   "id": "cach-doc-bang-diem-nganh",
+   "khoa": "nganh",
+   "tieu_de": "Cách đọc bảng điểm ngành: vốn, rủi ro, cạnh tranh, kỹ năng, mở rộng",
+   "mo_ta": "Mỗi bài ngành trên trang có một bảng điểm 5 tiêu chí, thang 1–5. Bài này giải thích cách chấm, cách đọc và cách tự chấm lại cho đúng hoàn cảnh của bạn.",
+   "url": "https://kinhdoanhnho.com/bai/cach-doc-bang-diem-nganh/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/sector-scorecard-guide/"
+  },
+  {
+   "id": "nganh-quan-an",
+   "khoa": "nganh",
+   "tieu_de": "Ngành quán ăn nhỏ: vốn, rủi ro, ai nên làm",
+   "mo_ta": "Quán ăn dễ mở nhưng khó giữ. Bài này phân tích vốn ước tính, chi phí hằng tháng, giấy tờ riêng của ngành, lý do quán đóng cửa và ai nên, ai không nên mở quán.",
+   "url": "https://kinhdoanhnho.com/bai/nganh-quan-an/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/sector-small-eatery/"
+  },
+  {
+   "id": "nganh-ca-phe",
+   "khoa": "nganh",
+   "tieu_de": "Ngành quán cà phê: vốn, rủi ro, ai nên làm",
+   "mo_ta": "Quán cà phê là ngành nhiều người muốn mở nhất nhưng cạnh tranh rất đông. Bài này so sánh kiosk mang đi và quán ngồi, tính vốn, chi phí, tiền bản quyền nhạc, và ai nên, ai không nên làm.",
+   "url": "https://kinhdoanhnho.com/bai/nganh-ca-phe/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/sector-coffee-shop/"
+  },
+  {
+   "id": "nganh-tap-hoa",
+   "khoa": "nganh",
+   "tieu_de": "Ngành tạp hóa, cửa hàng nhỏ: vốn, rủi ro, ai nên làm",
+   "mo_ta": "Tạp hóa ít rủi ro hơn quán ăn nhưng lời trên mỗi món mỏng và tiền nằm trong hàng tồn. Bài này phân tích vốn, công nợ, giấy tờ khi bán thuốc lá, rượu, và ai nên mở tiệm.",
+   "url": "https://kinhdoanhnho.com/bai/nganh-tap-hoa/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/sector-grocery/"
+  },
+  {
+   "id": "nganh-ban-hang-online",
+   "khoa": "nganh",
+   "tieu_de": "Ngành bán hàng online: vốn, rủi ro, ai nên làm",
+   "mo_ta": "Bán online cần ít vốn để bắt đầu nhưng cạnh tranh rất đông, phí sàn và quảng cáo ăn vào lời. Bài này phân tích vốn, tiền lời thật mỗi đơn, quy định mới của Luật Thương mại điện tử và ai nên làm.",
+   "url": "https://kinhdoanhnho.com/bai/nganh-ban-hang-online/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/sector-selling-online/"
+  },
+  {
+   "id": "nganh-sua-xe-may",
+   "khoa": "nganh",
+   "tieu_de": "Ngành sửa xe máy: vốn, rủi ro, ai nên làm",
+   "mo_ta": "Tiệm sửa xe máy cần tay nghề nhiều hơn cần vốn. Bài này phân tích vốn, tiền công, phụ tùng, cách xử lý dầu nhớt thải đúng luật, và ai nên, ai không nên mở tiệm.",
+   "url": "https://kinhdoanhnho.com/bai/nganh-sua-xe-may/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/sector-motorbike-repair/"
+  },
+  {
+   "id": "nganh-spa-toc-nail",
+   "khoa": "nganh",
+   "tieu_de": "Ngành tóc, nail, spa: vốn, rủi ro, ai nên làm",
+   "mo_ta": "Cắt tóc, làm móng, chăm sóc da thông thường mở được với vốn nhỏ nếu có tay nghề. Dịch vụ can thiệp vào cơ thể như tiêm, phun xăm, giảm béo thì cần giấy phép và điều kiện riêng. Bài này giúp bạn biết mình đang ở nhóm nào.",
+   "url": "https://kinhdoanhnho.com/bai/nganh-spa-toc-nail/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/sector-hair-nails-spa/"
+  },
+  {
+   "id": "nganh-giat-ui",
+   "khoa": "nganh",
+   "tieu_de": "Ngành giặt ủi: vốn, rủi ro, ai nên làm",
+   "mo_ta": "Giặt ủi dễ học, ít giấy tờ, nhưng lời phụ thuộc vào giá điện, nước và số ký đồ mỗi ngày. Bài này tính giá thành mỗi ký, chọn máy, và cách xử lý khi làm hỏng đồ của khách.",
+   "url": "https://kinhdoanhnho.com/bai/nganh-giat-ui/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/sector-laundry/"
+  },
+  {
+   "id": "nganh-nha-tro",
+   "khoa": "nganh",
+   "tieu_de": "Ngành nhà trọ, phòng cho thuê: vốn, rủi ro, ai nên làm",
+   "mo_ta": "Cho thuê phòng trọ có thu nhập đều nếu bạn đã có nhà hoặc đất. Xây mới thì vốn rất lớn. Bài này tính tiền lời thật, nêu quy định PCCC, đăng ký tạm trú, thông báo lưu trú và ai nên làm.",
+   "url": "https://kinhdoanhnho.com/bai/nganh-nha-tro/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/sector-rooms-for-rent/"
+  },
+  {
+   "id": "nganh-nong-san-dac-san",
+   "khoa": "nganh",
+   "tieu_de": "Ngành nông sản, đặc sản: vốn, rủi ro, ai nên làm",
+   "mo_ta": "Bán nông sản, đặc sản quê nhà cần ít vốn và dễ bán online. Nhưng hàng tươi dễ hư, giá lên xuống, và hàng đóng gói phải ghi nhãn đúng. Bài này phân biệt tự trồng bán với mua đi bán lại, vì thuế khác nhau.",
+   "url": "https://kinhdoanhnho.com/bai/nganh-nong-san-dac-san/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/sector-farm-produce/"
+  },
+  {
+   "id": "nganh-gia-su-lop-hoc-them",
+   "khoa": "nganh",
+   "tieu_de": "Ngành gia sư, lớp học thêm: vốn, rủi ro, ai nên làm",
+   "mo_ta": "Dạy kèm, mở lớp tại nhà cần rất ít vốn nhưng cần chuyên môn thật. Từ 2025, mở lớp dạy thêm có thu tiền ngoài nhà trường phải đăng ký kinh doanh. Giáo viên đang dạy ở trường còn có giới hạn riêng. Bài này giúp bạn biết mình thuộc trường hợp nào.",
+   "url": "https://kinhdoanhnho.com/bai/nganh-gia-su-lop-hoc-them/",
+   "kiem_ngay": "2026-12-05",
+   "url_en": "https://kinhdoanhnho.com/en/articles/sector-tutoring/"
+  },
+  {
+   "id": "nganh-in-an-photocopy",
+   "khoa": "nganh",
+   "tieu_de": "Ngành in ấn, photocopy: vốn, rủi ro, ai nên làm",
+   "mo_ta": "Tiệm photocopy, in nhanh cần máy móc vừa phải và vị trí gần trường học, cơ quan. Hoạt động in là ngành có điều kiện. Tiệm photocopy phải khai báo hoạt động, máy photocopy màu phải đăng ký. Bài này tính giá thành mỗi trang và nêu các việc phải làm.",
+   "url": "https://kinhdoanhnho.com/bai/nganh-in-an-photocopy/",
+   "kiem_ngay": "2026-12-05",
+   "url_en": "https://kinhdoanhnho.com/en/articles/sector-printing-copying/"
+  },
+  {
+   "id": "nganh-giao-hang",
+   "khoa": "nganh",
+   "tieu_de": "Ngành giao hàng, chở hàng: vốn, rủi ro, ai nên làm",
+   "mo_ta": "Giao hàng bằng xe máy gần như không cần vốn nếu đã có xe. Nhưng tiền xăng, hao mòn xe và tai nạn ăn vào thu nhập. Bài này tính thu nhập thật, so sánh chạy cho ứng dụng với tự nhận đơn, và nêu thuế, bảo hiểm.",
+   "url": "https://kinhdoanhnho.com/bai/nganh-giao-hang/",
+   "kiem_ngay": "2026-12-05",
+   "url_en": "https://kinhdoanhnho.com/en/articles/sector-delivery/"
+  },
+  {
+   "id": "dinh-gia-ban",
+   "khoa": "kiem-chung",
+   "tieu_de": "Định giá bán: đừng chỉ nhìn giá đối thủ",
+   "mo_ta": "Giá bán phải trả đủ giá vốn, chi phí cố định, phí và để lại tiền lời. Giá của quán bên cạnh chỉ dùng để kiểm tra lần cuối, không dùng để bắt đầu.",
+   "url": "https://kinhdoanhnho.com/bai/dinh-gia-ban/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/pricing-beyond-competitors/"
+  },
+  {
+   "id": "quang-ba-chi-phi-thap",
+   "khoa": "kiem-chung",
+   "tieu_de": "Quảng bá chi phí thấp cho cửa hàng nhỏ",
+   "mo_ta": "Bắt đầu từ người sống và làm việc quanh cửa hàng, dùng các kênh miễn phí, rồi mới thử quảng cáo trả tiền với số tiền nhỏ. Luôn đo xem mỗi khách mới tốn bao nhiêu.",
+   "url": "https://kinhdoanhnho.com/bai/quang-ba-chi-phi-thap/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/low-cost-promotion/"
+  },
+  {
+   "id": "giu-khach-quen",
+   "khoa": "kiem-chung",
+   "tieu_de": "Giữ khách quen quan trọng hơn tìm khách mới",
+   "mo_ta": "Một khách quen mua đều đặn mang lại nhiều tiền lời hơn nhiều khách chỉ ghé một lần. Bài này cách tính giá trị một khách quen, năm việc giữ khách, và cách lưu số điện thoại khách đúng luật.",
+   "url": "https://kinhdoanhnho.com/bai/giu-khach-quen/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/keeping-regular-customers/"
+  },
+  {
+   "id": "khieu-nai-doi-tra",
+   "khoa": "phap-ly",
+   "tieu_de": "Khiếu nại, đổi trả: quyền của khách và nghĩa vụ của bạn",
+   "mo_ta": "Hàng lỗi, dịch vụ không đúng cam kết thì khách có quyền đòi sửa, đổi, trả tiền hoặc bồi thường. Khách đổi ý thì tùy chính sách bạn đã công bố. Dù trường hợp nào, phải tiếp nhận khiếu nại và báo đã nhận trong 3 ngày làm việc.",
+   "url": "https://kinhdoanhnho.com/bai/khieu-nai-doi-tra/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/complaints-and-returns/"
+  },
+  {
+   "id": "dau-hieu-lo-that",
+   "khoa": "phat-trien",
+   "tieu_de": "Dấu hiệu cửa hàng đang lỗ thật",
+   "mo_ta": "Có tiền trong két chưa chắc là có lời. Tính đủ công của chính bạn, khấu hao máy móc, hàng hỏng và nợ nhà cung cấp, rồi mới biết cửa hàng lời hay lỗ.",
+   "url": "https://kinhdoanhnho.com/bai/dau-hieu-lo-that/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/signs-of-real-losses/"
+  },
+  {
+   "id": "mo-them-diem-ban",
+   "khoa": "phat-trien",
+   "tieu_de": "Khi nào nên mở thêm điểm bán",
+   "mo_ta": "Chỉ mở điểm thứ hai khi điểm đầu có lời thật ổn định và chạy được khi bạn vắng mặt. Bạn cũng phải đủ tiền mà không vay hết. Một hộ kinh doanh được có nhiều địa điểm, nhưng phải thông báo cho cơ quan thuế.",
+   "url": "https://kinhdoanhnho.com/bai/mo-them-diem-ban/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/opening-a-second-outlet/"
+  },
+  {
+   "id": "ho-kinh-doanh-hay-cong-ty",
+   "khoa": "phat-trien",
+   "tieu_de": "Hộ kinh doanh hay công ty TNHH: khi nào nên chuyển?",
+   "mo_ta": "Chuyển lên công ty khi lý do là rủi ro nợ, khách hàng lớn hay người góp vốn, không chỉ vì ưu đãi thuế. Hãy tính thuế và chi phí kế toán bằng số thật của mình trước khi quyết.",
+   "url": "https://kinhdoanhnho.com/bai/ho-kinh-doanh-hay-cong-ty/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/household-or-company/"
+  },
+  {
+   "id": "chuyen-ho-kinh-doanh-thanh-doanh-nghiep",
+   "khoa": "phat-trien",
+   "tieu_de": "Chuyển hộ kinh doanh thành doanh nghiệp, từng bước",
+   "mo_ta": "Nộp hồ sơ đăng ký doanh nghiệp ở cấp tỉnh, kèm bản sao giấy đăng ký hộ. Có giấy chứng nhận doanh nghiệp là hộ phải ngừng bán ngay. Cơ quan nhà nước tự làm thủ tục chấm dứt hộ sau khi thuế xác nhận.",
+   "url": "https://kinhdoanhnho.com/bai/chuyen-ho-kinh-doanh-thanh-doanh-nghiep/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/converting-to-a-company/"
+  },
+  {
+   "id": "dong-cua-dung-cach",
+   "khoa": "phat-trien",
+   "tieu_de": "Đóng cửa đúng cách: thuế, hợp đồng, nợ còn lại",
+   "mo_ta": "Đóng cửa không chỉ là treo biển nghỉ. Làm theo thứ tự - hàng tồn, khách, nhân viên, mặt bằng, nợ, rồi thuế và giấy đăng ký. Nợ của hộ vẫn là nợ của chủ hộ, kể cả sau khi đóng.",
+   "url": "https://kinhdoanhnho.com/bai/dong-cua-dung-cach/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/closing-properly/"
+  },
+  {
+   "id": "nhat-ky-thay-doi-phap-luat",
+   "khoa": "phat-trien",
+   "tieu_de": "Nhật ký thay đổi pháp luật cho hộ kinh doanh",
+   "mo_ta": "Danh sách các văn bản pháp luật mới ảnh hưởng đến hộ kinh doanh, xếp theo ngày hiệu lực, kèm bài liên quan trên trang. Có cả các thay đổi sắp tới và dự thảo đang theo dõi.",
+   "url": "https://kinhdoanhnho.com/bai/nhat-ky-thay-doi-phap-luat/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/legal-change-log/"
+  },
+  {
+   "id": "von-hoa-von-quan-an",
+   "khoa": "nganh",
+   "tieu_de": "Vốn và điểm hòa vốn quán ăn nhỏ",
+   "mo_ta": "Tính vốn quán ăn theo ba nhóm, rồi tính số suất phải bán mỗi ngày để không lỗ. Ví dụ quán bún 35.000 đồng cho thấy tiền thuê mặt bằng làm số suất hòa vốn tăng gần gấp đôi.",
+   "url": "https://kinhdoanhnho.com/bai/von-hoa-von-quan-an/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/eatery-capital-break-even/"
+  },
+  {
+   "id": "ban-qua-ung-dung-giao-do-an",
+   "khoa": "nganh",
+   "tieu_de": "Bán qua ứng dụng giao đồ ăn: phí và tiền lời thật",
+   "mo_ta": "Ứng dụng giao đồ ăn mang thêm khách nhưng lấy phần lớn tiền lời. Bài này tách từng khoản phí trên một đơn, cách ứng dụng trừ thuế, và cách đặt giá trên ứng dụng để không bán lỗ.",
+   "url": "https://kinhdoanhnho.com/bai/ban-qua-ung-dung-giao-do-an/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/food-delivery-apps/"
+  },
+  {
+   "id": "bep-tai-nha-ve-sinh-attp",
+   "khoa": "nganh",
+   "tieu_de": "Bếp tại nhà: giữ vệ sinh, an toàn thực phẩm",
+   "mo_ta": "Nấu tại nhà để bán mang đi hoặc qua ứng dụng là cách vào ngành ít vốn. Bài này nói khi nào cần giấy chứng nhận an toàn thực phẩm, cách tách bếp bán hàng khỏi sinh hoạt gia đình, và năm thói quen giữ thức ăn an toàn.",
+   "url": "https://kinhdoanhnho.com/bai/bep-tai-nha-ve-sinh-attp/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/home-kitchen-food-safety/"
+  },
+  {
+   "id": "kiosk-mang-di-hay-quan-ngoi",
+   "khoa": "nganh",
+   "tieu_de": "Kiosk mang đi hay quán ngồi",
+   "mo_ta": "So sánh bằng số một kiosk cà phê mang đi và một quán ngồi 40 m². Quán ngồi bán giá cao hơn, nhưng cần vốn gấp khoảng 6 lần và phải bán gần 60 ly mỗi ngày mới hòa vốn.",
+   "url": "https://kinhdoanhnho.com/bai/kiosk-mang-di-hay-quan-ngoi/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/takeaway-kiosk-or-sit-down/"
+  },
+  {
+   "id": "gia-von-mot-ly-ca-phe",
+   "khoa": "nganh",
+   "tieu_de": "Tính giá vốn một ly cà phê",
+   "mo_ta": "Cân từng thành phần, đổi ra tiền mỗi gram, cộng hao hụt và bao bì. Bài này có bảng tính mẫu cho ba món, và cho thấy vì sao ly cà phê sữa 20.000 đồng có thể chỉ lời vài trăm đồng khi tính đủ chi phí cố định.",
+   "url": "https://kinhdoanhnho.com/bai/gia-von-mot-ly-ca-phe/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/cost-of-one-cup/"
+  },
+  {
+   "id": "thue-mat-bang-quan-ca-phe",
+   "khoa": "nganh",
+   "tieu_de": "Thuê mặt bằng làm quán cà phê: điều khoản cần soát",
+   "mo_ta": "Quán cà phê tốn nhiều tiền sửa sang, nên hợp đồng thuê phải đủ dài để thu hồi vốn và phải ghi rõ phần cải tạo. Bài này nêu tám điều khoản riêng cho quán cà phê, kèm ví dụ so sánh hai bản hợp đồng.",
+   "url": "https://kinhdoanhnho.com/bai/thue-mat-bang-quan-ca-phe/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/renting-premises-for-a-cafe/"
+  },
+  {
+   "id": "nhap-hang-cong-no-tap-hoa",
+   "khoa": "nganh",
+   "tieu_de": "Nhập hàng và công nợ với nhà phân phối",
+   "mo_ta": "Tạp hóa lời mỏng nên cách nhập hàng và trả tiền quyết định có lời hay không. Bài này so sánh trả ngay lấy chiết khấu với nợ 30 ngày, cách ghi sổ nợ hai chiều, và giấy tờ nhập hàng cần giữ.",
+   "url": "https://kinhdoanhnho.com/bai/nhap-hang-cong-no-tap-hoa/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/buying-stock-and-supplier-credit/"
+  },
+  {
+   "id": "hang-can-han-hang-ton-tap-hoa",
+   "khoa": "nganh",
+   "tieu_de": "Hàng cận hạn và hàng tồn ở tiệm tạp hóa",
+   "mo_ta": "Hàng hết hạn là tiền mất trắng. Bài này hướng dẫn xếp hàng hết hạn trước ra trước, mốc nào thì xả, cách giảm giá cho trung thực, và vì sao xả lỗ một ít vẫn hơn để hàng hết hạn.",
+   "url": "https://kinhdoanhnho.com/bai/hang-can-han-hang-ton-tap-hoa/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/near-expiry-and-slow-stock/"
+  },
+  {
+   "id": "may-tinh-tien-hoa-don-tap-hoa",
+   "khoa": "nganh",
+   "tieu_de": "Máy tính tiền và hóa đơn cho tạp hóa",
+   "mo_ta": "Tạp hóa lời ít nhưng doanh thu dễ vượt 1 tỷ đồng một năm, khi đó bắt buộc có hóa đơn điện tử. Bài này giúp tính xem tiệm của bạn có gần mốc đó không, và các bước chuẩn bị phần mềm bán hàng, máy quét mã vạch, máy in bill.",
+   "url": "https://kinhdoanhnho.com/bai/may-tinh-tien-hoa-don-tap-hoa/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/cash-registers-and-invoices-grocery/"
+  },
+  {
+   "id": "chon-san-hay-mang-xa-hoi",
+   "khoa": "nganh",
+   "tieu_de": "Bán trên sàn hay qua mạng xã hội",
+   "mo_ta": "Sàn có sẵn khách và lo thanh toán, vận chuyển, nhưng thu phí cao và cạnh tranh giá gắt. Mạng xã hội phí thấp hơn, giữ được khách, nhưng phải tự tìm khách và tự khai thuế. Bài này so sánh bằng số và gợi ý chọn theo loại hàng.",
+   "url": "https://kinhdoanhnho.com/bai/chon-san-hay-mang-xa-hoi/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/marketplace-or-social-media/"
+  },
+  {
+   "id": "phi-san-loi-that-moi-don",
+   "khoa": "nganh",
+   "tieu_de": "Phí sàn và tiền lời thật mỗi đơn",
+   "mo_ta": "Sàn thu nhiều loại phí, tính theo phần trăm giá bán, và đổi biểu phí nhiều lần trong năm 2026. Bài này tách từng khoản trên một đơn áo 150.000 đồng, đưa công thức giá bán tối thiểu, và cho thấy vì sao đua giá trên sàn rất dễ lỗ.",
+   "url": "https://kinhdoanhnho.com/bai/phi-san-loi-that-moi-don/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/platform-fees-real-profit/"
+  },
+  {
+   "id": "doi-tra-hoan-hang-bom-hang",
+   "khoa": "nganh",
+   "tieu_de": "Đổi trả, hoàn hàng và hàng bị bom",
+   "mo_ta": "Bán online luôn có đơn bị trả lại hoặc khách không nhận. Bài này phân biệt ba trường hợp - hàng lỗi, khách đổi ý, khách bom hàng - quyền và nghĩa vụ của bạn, cách giảm tỷ lệ bom, và vì sao không nên đăng thông tin khách lên mạng.",
+   "url": "https://kinhdoanhnho.com/bai/doi-tra-hoan-hang-bom-hang/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/returns-refunds-failed-deliveries/"
+  },
+  {
+   "id": "hoc-nghe-sua-xe-may",
+   "khoa": "nganh",
+   "tieu_de": "Học nghề sửa xe máy và chứng chỉ: học ở đâu, có bắt buộc không?",
+   "mo_ta": "Mở tiệm sửa xe máy không cần chứng chỉ, nhưng cần tay nghề thật. Bài này so sánh ba đường học nghề, quyền của người học việc ở tiệm, và chứng chỉ kỹ năng nghề quốc gia có ích gì.",
+   "url": "https://kinhdoanhnho.com/bai/hoc-nghe-sua-xe-may/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/motorbike-repair-training/"
+  },
+  {
+   "id": "do-nghe-mo-tiem-sua-xe",
+   "khoa": "nganh",
+   "tieu_de": "Đồ nghề tối thiểu để mở tiệm sửa xe máy",
+   "mo_ta": "Đồ nghề chia ba nhóm - phải có từ ngày đầu, mua khi có việc, và chưa cần mua. Bài này kèm bảng ví dụ giả định, cách tính có nên mua máy chẩn đoán, và lưu ý an toàn với máy nén khí, ắc quy, xăng.",
+   "url": "https://kinhdoanhnho.com/bai/do-nghe-mo-tiem-sua-xe/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/motorbike-workshop-tools/"
+  },
+  {
+   "id": "hoa-chat-an-toan-tiem-toc-nail",
+   "khoa": "nganh",
+   "tieu_de": "Hóa chất trong tiệm tóc, nail, spa: an toàn cho thợ và cho khách",
+   "mo_ta": "Thuốc nhuộm, thuốc uốn duỗi, sơn gel, keo, nước rửa móng đều có thể gây dị ứng, bỏng hoặc hại phổi khi dùng sai. Bài này nêu cách mua mỹ phẩm hợp pháp, thử dị ứng, thông gió, đồ bảo hộ và xử lý khi có sự cố.",
+   "url": "https://kinhdoanhnho.com/bai/hoa-chat-an-toan-tiem-toc-nail/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/salon-chemical-safety/"
+  },
+  {
+   "id": "tho-an-chia-hop-dong-thue",
+   "khoa": "nganh",
+   "tieu_de": "Thuê thợ ăn chia ở tiệm tóc, nail, spa: hợp đồng và thuế",
+   "mo_ta": "Trả thợ theo phần trăm doanh thu vẫn có thể là quan hệ lao động. Bài này phân biệt thợ ăn chia, thợ thuê ghế và hợp tác kinh doanh, cách bảo đảm lương tối thiểu, BHXH, và khi nào phải khấu trừ thuế thu nhập cá nhân.",
+   "url": "https://kinhdoanhnho.com/bai/tho-an-chia-hop-dong-thue/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/commission-staff-contracts-tax/"
+  },
+  {
+   "id": "may-giat-gia-dinh-hay-cong-nghiep",
+   "khoa": "nganh",
+   "tieu_de": "Tiệm giặt ủi: chọn máy gia đình hay máy công nghiệp",
+   "mo_ta": "Máy gia đình rẻ nhưng không bền khi chạy cả ngày. Máy công nghiệp bền nhưng đắt và cần điện, nước, sàn chịu lực. Bài này đưa ra cách tính số mẻ mỗi ngày, bảng so sánh, và những câu cần hỏi người bán trước khi mua.",
+   "url": "https://kinhdoanhnho.com/bai/may-giat-gia-dinh-hay-cong-nghiep/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/household-or-commercial-washers/"
+  },
+  {
+   "id": "dien-nuoc-gia-thanh-moi-ky",
+   "khoa": "nganh",
+   "tieu_de": "Tiệm giặt ủi: tiền điện, nước và giá thành mỗi ký đồ",
+   "mo_ta": "Tiền điện là khoản biến đổi lớn nhất của tiệm giặt, nhất là máy sấy. Bài này giải thích tiệm tại nhà bị tính giá điện sinh hoạt hay giá kinh doanh, cách đo điện từng máy, và cách tính giá thành mỗi ký với biểu giá điện từ 01/11/2026.",
+   "url": "https://kinhdoanhnho.com/bai/dien-nuoc-gia-thanh-moi-ky/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/laundry-cost-per-kilo/"
+  },
+  {
+   "id": "den-bu-do-giat-hong",
+   "khoa": "nganh",
+   "tieu_de": "Tiệm giặt ủi làm hỏng, làm mất đồ của khách: đền bù thế nào cho đúng",
+   "mo_ta": "Tiệm giặt có nghĩa vụ giữ gìn đồ khách giao và phải bồi thường nếu làm mất, làm hỏng. Bảng \"đền tối đa 10 lần tiền giặt\" có thể không có giá trị với người tiêu dùng. Bài này hướng dẫn phiếu nhận đồ, cách xử lý khi có sự cố và cách tính một mức đền bù hợp lý.",
+   "url": "https://kinhdoanhnho.com/bai/den-bu-do-giat-hong/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/laundry-damage-compensation/"
+  },
+  {
+   "id": "dien-tich-pccc-nha-tro",
+   "khoa": "nganh",
+   "tieu_de": "Nhà trọ: diện tích tối thiểu và phòng cháy, chữa cháy",
+   "mo_ta": "Chưa có một mức diện tích phòng trọ chung cho cả nước, nhưng một số tỉnh đã đặt mức riêng. Mức 8 m²/người mà nhiều người nghe là điều kiện đăng ký thường trú, không phải tạm trú. Bài này tách rõ hai việc đó và đưa ra checklist PCCC cho dãy trọ nhỏ.",
+   "url": "https://kinhdoanhnho.com/bai/dien-tich-pccc-nha-tro/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/rental-rooms-size-fire-safety/"
+  },
+  {
+   "id": "hop-dong-thue-tam-tru-nha-tro",
+   "khoa": "nganh",
+   "tieu_de": "Nhà trọ: hợp đồng thuê, tiền cọc, tiền điện và đăng ký tạm trú cho người thuê",
+   "mo_ta": "Hợp đồng thuê phòng phải lập thành văn bản nhưng không bắt buộc công chứng. Bài này nêu các điều khoản cần có, cách giữ và trả tiền cọc, mức giá điện được thu, khi nào chủ trọ được lấy lại phòng, và các bước đăng ký tạm trú, báo khi người thuê chuyển đi.",
+   "url": "https://kinhdoanhnho.com/bai/hop-dong-thue-tam-tru-nha-tro/",
+   "kiem_ngay": "2026-12-04",
+   "url_en": "https://kinhdoanhnho.com/en/articles/tenancy-contract-residence-registration/"
+  },
+  {
+   "id": "ghi-nhan-nguon-goc-nong-san",
+   "khoa": "nganh",
+   "tieu_de": "Nông sản, đặc sản: ghi nhãn và nguồn gốc hàng hóa",
+   "mo_ta": "Rau trái tươi bán xá cho khách thì không bắt buộc ghi nhãn. Hàng đóng túi, đóng hộp để bán phải có nhãn tiếng Việt theo Nghị định 37/2026. Bài này giúp bạn biết hàng mình thuộc loại nào và nhãn cần ghi gì. Bài cũng chỉ cách ghi nguồn gốc từng lô, dùng tên vùng cho đúng.",
+   "url": "https://kinhdoanhnho.com/bai/ghi-nhan-nguon-goc-nong-san/",
+   "kiem_ngay": "2026-12-05",
+   "url_en": "https://kinhdoanhnho.com/en/articles/produce-labelling-origin/"
+  },
+  {
+   "id": "dong-goi-giao-dac-san-tuoi",
+   "khoa": "nganh",
+   "tieu_de": "Bán đặc sản online: đóng gói và giao hàng tươi",
+   "mo_ta": "Hàng khô gửi đi xa dễ. Trái cây, rau, hải sản, thịt thì mỗi giờ trên đường là thêm rủi ro hư. Bài này chia hàng thành 4 nhóm theo độ bền và chỉ cách đóng gói từng nhóm. Bài cũng nói cách chọn đường giao, tính hao hụt vào giá, và ai chịu khi hàng hư.",
+   "url": "https://kinhdoanhnho.com/bai/dong-goi-giao-dac-san-tuoi/",
+   "kiem_ngay": "2026-12-05",
+   "url_en": "https://kinhdoanhnho.com/en/articles/shipping-fresh-specialities/"
+  },
+  {
+   "id": "gia-su-tu-do-dang-ky-kinh-doanh",
+   "khoa": "nganh",
+   "tieu_de": "Gia sư tự do có phải đăng ký kinh doanh?",
+   "mo_ta": "Câu trả lời phụ thuộc ba điều: bạn dạy môn gì, ai thu tiền, bạn có đang dạy ở trường không. Bài này chia ra 5 trường hợp, nêu việc cần làm và thuế của từng trường hợp, có ví dụ bằng số.",
+   "url": "https://kinhdoanhnho.com/bai/gia-su-tu-do-dang-ky-kinh-doanh/",
+   "kiem_ngay": "2026-12-05",
+   "url_en": "https://kinhdoanhnho.com/en/articles/freelance-tutor-registration/"
+  },
+  {
+   "id": "mo-lop-hoc-them-tai-nha-thu-tuc",
+   "khoa": "nganh",
+   "tieu_de": "Mở lớp học thêm tại nhà: thủ tục từng bước",
+   "mo_ta": "Mở lớp dạy thêm có thu tiền tại nhà cần 6 bước. Xác định nội dung dạy, đọc quy định của tỉnh, đăng ký hộ kinh doanh. Công khai thông tin trước khi tuyển sinh, chuẩn bị phòng học an toàn, ghi sổ và thông báo doanh thu. Bài này có bảng công khai mẫu và ví dụ chi phí.",
+   "url": "https://kinhdoanhnho.com/bai/mo-lop-hoc-them-tai-nha-thu-tuc/",
+   "kiem_ngay": "2026-12-05",
+   "url_en": "https://kinhdoanhnho.com/en/articles/home-classes-procedures/"
+  },
+  {
+   "id": "dinh-gia-buoi-hoc-giu-hoc-vien",
+   "khoa": "nganh",
+   "tieu_de": "Gia sư, lớp học thêm: định giá buổi học và giữ học viên",
+   "mo_ta": "Giá buổi học nên tính từ dưới lên: chi phí, công của bạn, số học sinh thật sự đi học. Sau đó mới so với giá quanh nhà. Bài có bảng tính giá cho lớp nhóm và kèm một em. Bài cũng có mẫu chính sách học phí và 6 việc giúp giữ học viên.",
+   "url": "https://kinhdoanhnho.com/bai/dinh-gia-buoi-hoc-giu-hoc-vien/",
+   "kiem_ngay": "2026-12-05",
+   "url_en": "https://kinhdoanhnho.com/en/articles/pricing-lessons-keeping-students/"
+  },
+  {
+   "id": "may-in-photocopy-moi-hay-cu",
+   "khoa": "nganh",
+   "tieu_de": "In ấn, photocopy: mua máy mới hay máy cũ",
+   "mo_ta": "Máy cũ rẻ lúc mua, nhưng có thể đắt khi tính cả tiền sửa và những ngày máy nằm. Bài này so sánh chi phí mỗi tháng và chỉ cách thử máy cũ trước khi trả tiền. Bài cũng nêu giấy tờ cần giữ khi mua máy màu.",
+   "url": "https://kinhdoanhnho.com/bai/may-in-photocopy-moi-hay-cu/",
+   "kiem_ngay": "2026-12-05",
+   "url_en": "https://kinhdoanhnho.com/en/articles/printers-copiers-new-or-used/"
+  },
+  {
+   "id": "gia-thanh-moi-trang-chi-phi-muc",
+   "khoa": "nganh",
+   "tieu_de": "In ấn, photocopy: giá thành mỗi trang và chi phí mực",
+   "mo_ta": "Giá thành mỗi trang gồm giấy, mực, linh kiện hao mòn, điện và khấu hao máy. Bài này chỉ cách đo bằng bộ đếm của máy, so sánh mực chính hãng với mực đổ, và đặt giá theo loại tài liệu.",
+   "url": "https://kinhdoanhnho.com/bai/gia-thanh-moi-trang-chi-phi-muc/",
+   "kiem_ngay": "2026-12-05",
+   "url_en": "https://kinhdoanhnho.com/en/articles/cost-per-page-ink/"
+  },
+  {
+   "id": "in-an-co-can-giay-phep",
+   "khoa": "nganh",
+   "tieu_de": "In ấn, photocopy có cần giấy phép không?",
+   "mo_ta": "Tiệm photocopy, in nhanh không cần giấy phép riêng, nhưng phải đăng ký hộ kinh doanh và khai báo hoạt động trước khi mở. Máy photocopy màu phải khai báo riêng. In xuất bản phẩm, bao bì, tem nhãn là cơ sở in, thủ tục khác hẳn.",
+   "url": "https://kinhdoanhnho.com/bai/in-an-co-can-giay-phep/",
+   "kiem_ngay": "2026-12-05",
+   "url_en": "https://kinhdoanhnho.com/en/articles/printing-licence/"
+  },
+  {
+   "id": "chay-ung-dung-hay-tu-nhan-don",
+   "khoa": "nganh",
+   "tieu_de": "Giao hàng: chạy cho ứng dụng hay tự nhận đơn",
+   "mo_ta": "Chạy ứng dụng có đơn ngay, thuế do nền tảng lo, nhưng phí và luật chơi do nền tảng đặt. Tự nhận đơn giữ trọn tiền cước, nhưng phải tự tìm khách, tự giữ tiền thu hộ, tự lo giấy tờ. Bài này so sánh bằng thu nhập thật mỗi giờ.",
+   "url": "https://kinhdoanhnho.com/bai/chay-ung-dung-hay-tu-nhan-don/",
+   "kiem_ngay": "2026-12-05",
+   "url_en": "https://kinhdoanhnho.com/en/articles/app-riding-or-own-orders/"
+  },
+  {
+   "id": "chi-phi-xe-xang-khau-hao",
+   "khoa": "nganh",
+   "tieu_de": "Giao hàng: tính chi phí xe, xăng và khấu hao mỗi km",
+   "mo_ta": "Mỗi km chạy tốn tiền xăng, nhớt, lốp, phanh và một phần giá trị chiếc xe. Bài này tính chi phí mỗi km bằng bảng và cho thấy ảnh hưởng của giá xăng. Bài cũng nhắc lộ trình kiểm định khí thải trước khi mua xe.",
+   "url": "https://kinhdoanhnho.com/bai/chi-phi-xe-xang-khau-hao/",
+   "kiem_ngay": "2026-12-05",
+   "url_en": "https://kinhdoanhnho.com/en/articles/vehicle-fuel-depreciation/"
+  },
+  {
+   "id": "bao-hiem-an-toan-chay-xe",
+   "khoa": "nganh",
+   "tieu_de": "Giao hàng: bảo hiểm và an toàn khi chạy xe",
+   "mo_ta": "Bảo hiểm bắt buộc của xe máy chỉ bồi thường cho người khác, không cho bạn. Người giao hàng tự do hiện chưa có bảo hiểm xã hội bắt buộc. Bài này nêu các loại bảo hiểm nên có và các lỗi giao thông hay gặp. Bài cũng nêu việc cần làm khi gặp tai nạn.",
+   "url": "https://kinhdoanhnho.com/bai/bao-hiem-an-toan-chay-xe/",
+   "kiem_ngay": "2026-12-05",
+   "url_en": "https://kinhdoanhnho.com/en/articles/insurance-road-safety/"
+  }
+ ]
+}
