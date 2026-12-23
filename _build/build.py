@@ -1,4 +1,4 @@
-import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(__file__)); import hinh_nen
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(__file__)); import hinh_nen, quan_nho
 #!/usr/bin/env python3
 """Bộ sinh trang tĩnh song ngữ cho kinhdoanhnho.com (cùng mô hình với trachnhiemxahoi.com).
 
@@ -271,6 +271,7 @@ def home(L):
 <p class="cta"><a class="btn" href="{{{{R}}}}{L['p']['cur']}{{{{I}}}}">{H['b1']}</a><a class="btn ghost" href="{{{{R}}}}{L['p']['sec']}{{{{I}}}}">{H['b2']}</a></p></div>
 <div class="hero-hinh">{pic}</div></div></section>"""
     body = f"""{lat}
+<h2>{quan_nho.T[L['code']]['h_the']}</h2>{quan_nho.the(L['code'])}
 <h2>{H['h_pil']}</h2><ul class="cards grid">{"".join(pillar_card(L, p) for p in PILLARS)}</ul>
 <h2>{H['h_sec']}</h2><p>{H['sec_lead']}</p><ul class="cards grid">{"".join(sector_card(L, s) for s in SECTORS)}</ul>
 <h2>{H['h_rule']}</h2><div class="quy-tac">{H['rules']}</div>"""
@@ -338,7 +339,7 @@ def articles(L):
 <h1>{e(a["title"])}</h1>
 <p class="chips"><span class="chip ok">{L['checked']} {e(a["checked"])}</span><a class="chip" href="{{{{R}}}}{L["p"]["pil"]}{p["code"]}/{{{{I}}}}">{e(f(p, "name", L))}</a><span class="chip">{L['by']}</span></p>
 <div class="sum"><b>{L['summary']}</b><ul>{"".join(f"<li>{e(x)}</li>" for x in a["summary"])}</ul></div>
-{legal}
+{legal}{quan_nho.noi(key, a["slug"] if key == "vi" else a.get("pair"))}
 {md(a["body"])}
 {f'<div class="change"><b>{L["upcoming"]}</b>{md(a["upcoming"])}</div>' if a.get("upcoming") else ""}
 <h2>{L['sources']}</h2><ul class="src">{srcs}</ul>
@@ -457,18 +458,23 @@ def about(L):
     page(L, L["p"]["disc"], L["nav"][5], DISC[L["code"]], o["p"]["disc"])
 
 
+def mo_hinh(L):
+    k = L["code"]
+    page(L, quan_nho.DUONG[k], quan_nho.T[k]["ten"], quan_nho.than(k), quan_nho.DUONG["en" if k == "vi" else "vi"], quan_nho.T[k]["mo"])
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "_build/static", OUT)
     for L in LANGS.values():
-        for fn in (home, curriculum, pillars, sectors, articles, about):
+        for fn in (home, curriculum, pillars, sectors, articles, about, mo_hinh):
             fn(L)
     V, E = LANGS["vi"], LANGS["en"]
     page(V, "404.html", V["t404"], f"<h1>{V['t404']}</h1><p>{V['m404']}</p><p lang='en'>{E['m404'].replace('{home}', '/en/').replace('{cur}', '/en/roadmap/')}</p>", None)
     urls = []
     for L in LANGS.values():
-        urls += [L["pre"]] + list(L["p"].values()) + [f'{L["p"]["pil"]}{p["code"]}/' for p in PILLARS]
+        urls += [L["pre"], quan_nho.DUONG[L["code"]]] + list(L["p"].values()) + [f'{L["p"]["pil"]}{p["code"]}/' for p in PILLARS]
         urls += [f'{L["p"]["arts"]}{a["slug"]}/' for a in ART[L["code"]]]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                     + "".join(f"<url><loc>{SITE}/{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")

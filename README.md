@@ -16,6 +16,7 @@ content/en/*.md        bài tiếng Anh (pair: slug bài tiếng Việt)
 content/nhap/          nháp nhạy cảm – KHÔNG đưa lên GitHub (.gitignore)
 docs/MAU-BAI.md        mẫu bài (front matter + khung)
 _build/build.py        sinh public/ ; --preview sinh preview/ có cả bài nháp
+_build/quan_nho.py     trang mô hình "Thử mở quán nhỏ" (VI, EN); JS ở _build/static/assets/quan-nho.js
 _build/art/logo_art.py sinh logo (phương án A/B/C)
 public/                Cloudflare Pages phục vụ thư mục này
 ```
